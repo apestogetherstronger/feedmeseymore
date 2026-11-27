@@ -81,10 +81,13 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 }
 
 .playlist-brand a { margin-left: auto; font-size: .9rem; }
-.playlist-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); align-items: start; }
-.playlist-player select { margin-bottom: 16px; }
+.playlist-layout { grid-template-columns: minmax(0, 1fr); max-width: 740px; margin: 0 auto; }
+.playlist-countdown { min-height: 152px; margin-bottom: 16px; }
+.playlist-editor { margin-top: 0; color: var(--ink); }
+.playlist-editor summary { font-size: 1.1rem; font-weight: 650; }
+.playlist-editor[open] summary { margin-bottom: 16px; }
+.track-picker-label { margin-top: 17px; }
 .playlist-embed { display: block; margin-bottom: 16px; border: 0; border-radius: 12px; }
-.playlist-label { margin-top: 0; font-size: 1.1rem; }
 .playlist-editor #playlist-help { margin: 0 0 12px; }
 .playlist-editor textarea {
   display: block;
@@ -101,6 +104,5 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 }
 .playlist-editor #playlist-status { margin: 12px 0 0; }
 @media (max-width: 710px) {
-  .playlist-layout { grid-template-columns: minmax(0, 1fr); }
   .playlist-brand a { text-align: right; }
 }

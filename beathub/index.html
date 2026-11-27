@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script type="module" src="./playlist.mjs"></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script type="module" src="./playlist.mjs?v=2"></script>
 </head>
 <body>
   <main class="shell">
@@ -22,19 +22,23 @@
           <h2 id="player-title">Player</h2>
           <span id="queue-position" class="muted" role="status">No tracks loaded</span>
         </div>
-        <label for="queue-tracks">Track</label>
-        <select id="queue-tracks" disabled></select>
+        <div id="track-countdown" class="display playlist-countdown" hidden>
+          <span id="clock" aria-hidden="true">0:05</span>
+          <span id="phase">Player opens after the countdown</span>
+        </div>
         <iframe id="track-player" class="playlist-embed" title="Spotify track player"
           width="100%" height="152" allowfullscreen
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" hidden></iframe>
         <div class="actions">
           <button type="button" id="previous-track" class="secondary" disabled>Previous</button>
-          <button type="button" id="next-track" class="secondary" disabled>Next track</button>
+          <button type="button" id="next-track" class="primary" disabled>Start</button>
+          <button type="button" id="shuffle-playlist" class="secondary">Shuffle</button>
         </div>
       </section>
-      <section class="panel playlist-editor">
-        <label for="base-playlist" class="playlist-label">Base playlist</label>
-        <p id="playlist-help">Paste Spotify track links or URIs, one per line. Tap Play in the Spotify player after selecting a track.</p>
+      <details id="playlist-editor" class="panel playlist-editor">
+        <summary>Base playlist</summary>
+        <label for="base-playlist">Spotify tracks</label>
+        <p id="playlist-help">Paste Spotify track links or URIs, one per line.</p>
         <textarea id="base-playlist" aria-describedby="playlist-help" rows="12" spellcheck="false" wrap="off">
 Who Dat Boy (feat. A$AP Rocky) — Tyler, The Creator | https://open.spotify.com/track/21yRtB6B8EMounImAfHRCP
 Party (feat. A Boogie Wit da Hoodie) — Paulo Londra | https://open.spotify.com/track/5PDoWY5Av2Ba3rWIdY9Ij0
@@ -159,10 +163,11 @@ Recuérdame — Pablo Alborán | https://open.spotify.com/track/5UEtsmhfAtUb1KmP
 </textarea>
         <div class="actions">
           <button type="button" id="load-playlist" class="secondary">Load playlist</button>
-          <button type="button" id="shuffle-playlist" class="primary">Shuffle</button>
         </div>
         <p id="playlist-status" class="muted" role="status"></p>
-      </section>
+        <label for="queue-tracks" class="track-picker-label">Jump to track</label>
+        <select id="queue-tracks" disabled></select>
+      </details>
     </div>
   </main>
 </body>
