@@ -8,7 +8,7 @@ BeatHub plays one randomly positioned 30-second excerpt at a time. Choose a musi
 2. Click **Connect Spotify** and authorize BeatHub in Spotify. BeatHub uses a configured Client ID and Authorization Code with PKCE.
 3. Select a playlist you own or collaborate on. Click **Next song** when the browser player is ready.
 
-If Spotify reports an invalid redirect, register the exact redirect URL displayed under **Spotify setup** with the existing BeatHub app in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard).
+The published app uses `https://apestogetherstronger.github.io/feedmeseymore/beathub.html` as its Spotify redirect URI. If Spotify reports an invalid redirect, compare the URL shown under **Spotify setup** with the exact URL registered in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard).
 
 Spotify playback requires a Premium account. Development-mode Spotify apps require the app owner to be a Premium subscriber. Users other than the app owner may need to be on the app's allowlist. BeatHub shows Spotify song details during playback. It uses a dedicated browser playback device. Spotify start and pause can vary slightly with browser and network latency.
 

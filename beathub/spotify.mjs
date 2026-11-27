@@ -6,7 +6,12 @@ const scopes = [
   'playlist-read-private', 'playlist-read-collaborative',
 ];
 
-export const redirectUri = new URL('.', location.href).href;
+const pageUri = new URL('.', location.href);
+export const redirectUri = pageUri.href === 'https://apestogetherstronger.github.io/feedmeseymore/beathub/'
+  ? new URL('../beathub.html', pageUri).href
+  : pageUri.href;
+
+
 function base64Url(bytes) {
   return btoa(String.fromCharCode(...bytes)).replaceAll('+', '-').replaceAll('/', '_').replaceAll('=', '');
 }
@@ -62,7 +67,7 @@ export async function restoreSession() {
   const query = new URLSearchParams(location.search);
   if (!query.has('code') && !query.has('error')) return Boolean(credentials);
 
-  history.replaceState(null, '', redirectUri);
+  history.replaceState(null, '', pageUri.href);
   const attempt = JSON.parse(sessionStorage.getItem(attemptKey) || 'null');
   sessionStorage.removeItem(attemptKey);
   if (query.has('error')) throw new Error('Spotify sign-in was declined.');
