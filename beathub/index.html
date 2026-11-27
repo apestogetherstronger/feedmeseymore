@@ -6,10 +6,10 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
-  <link rel="stylesheet" href="./style.css?v=5">
-  <script type="module" src="./playlist.mjs?v=4"></script>
+  <link rel="stylesheet" href="./style.css?v=6">
+  <script type="module" src="./playlist.mjs?v=5"></script>
 </head>
-<body>
+<body class="playlist-page">
   <main class="shell">
     <header class="brand playlist-brand">
       <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
@@ -22,10 +22,6 @@
           <h2 id="player-title">Player</h2>
           <span id="queue-position" class="muted" role="status">No tracks loaded</span>
         </div>
-        <div id="track-countdown" class="display playlist-countdown" hidden>
-          <span id="clock" aria-hidden="true">0:05</span>
-          <span id="phase">Player opens after the countdown</span>
-        </div>
         <div id="track-player" class="playlist-embed" hidden></div>
         <div class="actions">
           <button type="button" id="previous-track" class="secondary" disabled>Previous</button>
@@ -33,7 +29,11 @@
           <button type="button" id="shuffle-playlist" class="secondary">Shuffle</button>
         </div>
       </section>
-      <div id="playlist-space" class="playlist-space"></div>
+      <div id="playlist-space" class="playlist-space">
+        <div id="track-countdown" class="playlist-countdown" role="timer" aria-label="Seconds until playback" hidden>
+          <span id="clock">5</span>
+        </div>
+      </div>
       <details id="playlist-editor" class="panel playlist-editor">
         <summary>Base playlist</summary>
         <label for="base-playlist">Spotify tracks</label>

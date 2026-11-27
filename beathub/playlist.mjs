@@ -64,7 +64,6 @@ function hidePlayer() {
   countdownTimer = undefined;
   countdown.hidden = true;
   space.classList.remove('playlist-space-active');
-  player.before(countdown);
   player.hidden = true;
   const previousEmbed = activeEmbed;
   activeEmbed = undefined;
@@ -134,17 +133,14 @@ function updateControls() {
   }
 }
 
-function startTrack(index, scrollToSpace = false) {
+function startTrack(index) {
   const track = queue[index];
   if (!track || countdownTimer !== undefined) return;
 
   hidePlayer();
   currentIndex = index;
   editor.open = false;
-  if (scrollToSpace) {
-    space.classList.add('playlist-space-active');
-    space.append(countdown);
-  }
+  space.classList.add('playlist-space-active');
   countdown.hidden = false;
   const deadline = performance.now() + delayMilliseconds;
   const embed = { track };
@@ -155,12 +151,12 @@ function startTrack(index, scrollToSpace = false) {
     const remaining = deadline - performance.now();
     if (remaining > 0) {
       const seconds = Math.ceil(remaining / 1000);
-      clock.textContent = '0:' + String(seconds).padStart(2, '0');
+      clock.textContent = String(seconds);
       countdownTimer = setTimeout(tick, Math.max(1, remaining - (seconds - 1) * 1000));
       return;
     }
 
-    const keepSpaceInView = scrollToSpace && Math.abs(space.getBoundingClientRect().top) < 48;
+    const keepSpaceInView = Math.abs(space.getBoundingClientRect().top) < 48;
     countdownTimer = undefined;
     countdown.hidden = true;
     updateControls();
@@ -171,10 +167,8 @@ function startTrack(index, scrollToSpace = false) {
 
   tick();
   updateControls();
-  if (scrollToSpace) {
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    space.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
-  }
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  space.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
 }
 
 function applyPlaylist(shouldShuffle = false, save = false) {
@@ -226,10 +220,7 @@ load.addEventListener('click', () => applyPlaylist(false, true));
 shuffle.addEventListener('click', () => applyPlaylist(true, true));
 chooser.addEventListener('change', () => startTrack(chooser.selectedIndex));
 previous.addEventListener('click', () => startTrack(currentIndex - 1));
-next.addEventListener('click', () => {
-  if (currentIndex === null) startTrack(0);
-  else startTrack(currentIndex + 1, true);
-});
+next.addEventListener('click', () => startTrack(currentIndex === null ? 0 : currentIndex + 1));
 input.addEventListener('input', () => {
   status.textContent = 'Load or shuffle to apply your edits.';
 });

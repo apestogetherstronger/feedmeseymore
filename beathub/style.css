@@ -82,10 +82,28 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 
 .playlist-brand a { margin-left: auto; font-size: .9rem; }
 .playlist-layout { grid-template-columns: minmax(0, 1fr); max-width: 740px; margin: 0 auto; }
-.playlist-countdown { min-height: 152px; margin-bottom: 16px; }
+body.playlist-page { container-type: inline-size; }
 .playlist-space { min-height: 32px; }
-.playlist-space-active { display: grid; align-items: start; min-height: 100vh; min-height: 100dvh; }
-.playlist-space-active .playlist-countdown { margin: 20px 0 0; }
+.playlist-space-active {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-block-size: 100vh;
+  min-block-size: 100dvh;
+}
+.playlist-countdown {
+  display: grid;
+  place-items: center;
+  inline-size: 100%;
+  inline-size: 100cqw;
+  min-block-size: inherit;
+}
+.playlist-countdown #clock {
+  font-size: min(85vw, 75vh);
+  font-size: min(85vw, 75dvh);
+  line-height: 1;
+  letter-spacing: 0;
+}
 .playlist-editor { margin-top: 0; color: var(--ink); }
 .playlist-editor summary { font-size: 1.1rem; font-weight: 650; }
 .playlist-editor[open] summary { margin-bottom: 16px; }
