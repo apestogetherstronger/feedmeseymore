@@ -4,7 +4,7 @@ BeatHub plays one randomly positioned 30-second excerpt at a time. Choose a musi
 
 ## Spotify playlists
 
-1. Open BeatHub over HTTPS. For local development, serve the repository with `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`.
+1. Open BeatHub over HTTPS. For local development, run this from the `beathub/` directory: `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`.
 2. In the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard), create or open an app. Select **Web API** and **Web Playback SDK** if prompted. Register the exact redirect URL displayed under **Spotify setup** on the page.
 3. Paste your app's **Client ID** on BeatHub and click **Connect Spotify**. Spotify handles sign-in. BeatHub uses Authorization Code with PKCE and needs only the Client ID.
 4. Select a playlist you own or collaborate on. Click **Next song** when the browser player is ready.
