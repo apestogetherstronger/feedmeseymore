@@ -6,8 +6,8 @@ const scopes = [
   'playlist-read-private', 'playlist-read-collaborative',
 ];
 
-const pageUri = new URL('.', location.href);
-export const redirectUri = pageUri.href === 'https://apestogetherstronger.github.io/feedmeseymore/beathub/'
+const pageUri = new URL('./clips.html', location.href);
+export const redirectUri = new URL('.', pageUri).href === 'https://apestogetherstronger.github.io/feedmeseymore/beathub/'
   ? new URL('../beathub.html', pageUri).href
   : pageUri.href;
 

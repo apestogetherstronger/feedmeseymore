@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Clip player · BeatHub</title>
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script type="module" src="./app.mjs?v=6"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="brand playlist-brand">
+      <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <h1>BeatHub</h1>
+      <a href="./">Playlist player</a>
+    </header>
+
+    <div class="layout">
+      <section class="panel source" aria-labelledby="source-title">
+        <h2 id="source-title">Music source</h2>
+        <p><a href="./papercut.html">Play Papercut by Linkin Park</a></p>
+        <div class="switch" role="group" aria-label="Music source">
+          <button type="button" id="spotify-mode" aria-pressed="true">Spotify</button>
+          <button type="button" id="local-mode" aria-pressed="false">Local audio</button>
+        </div>
+        <div id="spotify-source">
+          <div id="setup">
+            <p>Connect Spotify Premium to pick a playlist you own or collaborate on.</p>
+            <button type="button" id="connect" class="secondary">Connect Spotify</button>
+            <details>
+              <summary>Spotify setup</summary>
+              <p>If Spotify reports an invalid redirect, add this URL to the BeatHub app’s redirect URIs in the <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">Spotify Developer Dashboard</a>.</p>
+              <code id="redirect"></code>
+              <button type="button" id="copy" class="text-button">Copy URL</button>
+            </details>
+          </div>
+          <div id="connected" hidden>
+            <label for="playlist">Your playlists</label>
+            <select id="playlist" disabled><option value="">Choose a playlist</option></select>
+            <p id="playlist-summary" class="muted"></p>
+            <button type="button" id="disconnect" class="text-button">Disconnect Spotify</button>
+          </div>
+        </div>
+        <div id="local-source" hidden>
+          <label class="file-picker" for="files">Choose audio files</label>
+          <input id="files" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.opus,.aac" multiple>
+          <p id="file-summary" class="muted">Choose two or more for a shuffled queue, or one to try it.</p>
+        </div>
+        <p id="source-message" class="message" role="status" hidden></p>
+      </section>
+
+      <section class="panel player" aria-labelledby="player-title">
+        <div class="player-header">
+          <h2 id="player-title">Player</h2>
+          <span id="queue" class="muted">0 tracks</span>
+        </div>
+
+        <div class="display" id="display" data-phase="idle">
+          <div class="waveform" id="waveform" aria-hidden="true"></div>
+          <span id="clock" aria-hidden="true">0:30</span>
+          <span id="phase" role="status">Choose a playlist</span>
+        </div>
+        <progress id="progress" value="0" max="30" aria-label="Clip playback progress"></progress>
+
+        <div id="track" class="track" hidden>
+          <a id="art-link" target="_blank" rel="noopener" hidden><img id="art" alt=""></a>
+          <div class="track-copy">
+            <a id="track-link" target="_blank" rel="noopener" hidden></a>
+            <strong id="local-title" hidden></strong>
+            <span id="track-meta"></span>
+          </div>
+          <span id="spotify-credit" hidden>Spotify</span>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="next" class="primary" disabled>Next song <span aria-hidden="true">↗</span></button>
+          <button type="button" id="stop" class="secondary" disabled>Stop</button>
+          <button type="button" id="reveal" class="secondary" hidden disabled>Reveal song</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

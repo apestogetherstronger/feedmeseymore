@@ -1,10 +1,16 @@
 # BeatHub
 
-BeatHub plays one randomly positioned 30-second excerpt at a time. Choose a music source and press **Next song**. Playback starts after a five-second countdown and pauses when the excerpt ends. The queue is shuffled once per pass through the selection.
+The main page plays Spotify tracks in a single embedded player. Paste links or `spotify:track:` URIs into **Base playlist** and click **Load playlist** to use that order, or **Shuffle** to randomize the playback queue. Play a track using Spotify’s controls. Use **Previous**, **Next track**, or the track picker to move through the queue. The page saves the base list locally when you load or shuffle it. It supports individual track links rather than expanding a Spotify playlist link.
+
+The starter list contains 120 tracks sampled across six genres from the [TidyTuesday Spotify track catalog](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-01-21).
+
+## Clip player
+
+The separate [clip player](./clips.html) plays one randomly positioned 30-second excerpt at a time. Choose a music source and press **Next song**. Playback starts after a five-second countdown and pauses when the excerpt ends. The queue is shuffled once per pass through the selection.
 
 ## Spotify playlists
 
-1. Open BeatHub over HTTPS. For local development, run this from the `beathub/` directory: `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`.
+1. Open the clip player over HTTPS. For local development, run this from the `beathub/` directory: `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/clips.html`.
 2. Click **Connect Spotify** and authorize BeatHub in Spotify. BeatHub uses a configured Client ID and Authorization Code with PKCE.
 3. Select a playlist you own or collaborate on. Click **Next song** when the browser player is ready.
 

@@ -5,7 +5,8 @@
   <meta name="referrer" content="no-referrer">
   <title>BeatHub Spotify callback</title>
   <script>
-    location.replace('./beathub/' + location.search);
+    const target = location.search ? './beathub/clips.html' : './beathub/';
+    location.replace(target + location.search);
   </script>
 </head>
 <body>

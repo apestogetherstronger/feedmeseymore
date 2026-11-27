@@ -1,4 +1,4 @@
-import * as spotify from './spotify.mjs?v=5';
+import * as spotify from './spotify.mjs?v=6';
 import { clipOffset, clipSeconds, delayMilliseconds, shuffled } from './queue.mjs';
 
 const el = id => document.getElementById(id);

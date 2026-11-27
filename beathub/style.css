@@ -79,3 +79,28 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 @media (prefers-reduced-motion: reduce) {
   .display[data-phase="playing"] .waveform i { animation: none; }
 }
+
+.playlist-brand a { margin-left: auto; font-size: .9rem; }
+.playlist-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); align-items: start; }
+.playlist-player select { margin-bottom: 16px; }
+.playlist-embed { display: block; margin-bottom: 16px; border: 0; border-radius: 12px; }
+.playlist-label { margin-top: 0; font-size: 1.1rem; }
+.playlist-editor #playlist-help { margin: 0 0 12px; }
+.playlist-editor textarea {
+  display: block;
+  width: 100%;
+  min-height: 225px;
+  margin-bottom: 14px;
+  padding: 12px;
+  background: #191914;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  resize: vertical;
+  font: .88rem/1.55 ui-monospace, "Cascadia Code", monospace;
+}
+.playlist-editor #playlist-status { margin: 12px 0 0; }
+@media (max-width: 710px) {
+  .playlist-layout { grid-template-columns: minmax(0, 1fr); }
+  .playlist-brand a { text-align: right; }
+}
