@@ -1,4 +1,4 @@
-import * as spotify from './spotify.mjs?v=3';
+import * as spotify from './spotify.mjs?v=4';
 import { clipOffset, clipSeconds, delayMilliseconds, shuffled } from './queue.mjs';
 
 const el = id => document.getElementById(id);
@@ -127,7 +127,7 @@ async function connectPlayer() {
   if (playlists.status === 'fulfilled') {
     for (const playlist of playlists.value) ui.playlist.add(new Option(playlist.name, playlist.id));
   }
-  const error = [device, playlists].find(result => result.status === 'rejected');
+  const error = [playlists, device].find(result => result.status === 'rejected');
   if (mode === 'spotify') {
     if (error) message(error.reason.message, true);
     else message(ui.playlist.options.length < 2 ? 'No owned or collaborative playlists were found.' : '');

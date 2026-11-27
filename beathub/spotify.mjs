@@ -112,7 +112,18 @@ async function api(path, options = {}, token) {
   });
   if (response.status === 401 && !token) return api(path, options, await accessToken(authorization));
   if (response.status === 429) throw new Error('Spotify is temporarily limiting requests. Try again in a moment.');
-  if (response.status === 403) throw new Error('Spotify denied access. Check Premium and the app’s user allowlist.');
+  if (response.status === 403) {
+    const body = await response.json().catch(() => null);
+    const details = [body?.error?.message, body?.error?.reason]
+      .filter(detail => typeof detail === 'string' && detail.trim() && !/^forbidden$/i.test(detail.trim()))
+      .join(' · ');
+    const operation = url.pathname === '/v1/me' ? 'account access'
+      : url.pathname === '/v1/me/playlists' ? 'playlist list access'
+      : url.pathname.startsWith('/v1/playlists/') ? 'access to this playlist'
+      : 'playback control';
+    throw new Error('Spotify denied ' + operation + ' (403). ' +
+      (details || 'Check the Spotify account and the app’s Users Management settings.'));
+  }
   if (response.status === 404) throw new Error('Spotify could not find this playlist or playback device.');
   if (!response.ok) throw new Error('Spotify returned an error. Try again in a moment.');
   return response.status === 204 ? undefined : response.json();
