@@ -1,4 +1,4 @@
-const clientKey = 'beathub.clientId';
+const clientId = 'e989cd30f98446a9aacc3135fbacd673';
 const attemptKey = 'beathub.oauthAttempt';
 const tokenKey = 'beathub.token';
 const scopes = [
@@ -7,20 +7,16 @@ const scopes = [
 ];
 
 export const redirectUri = new URL('.', location.href).href;
-export const savedClientId = () => localStorage.getItem(clientKey) || '';
-
 function base64Url(bytes) {
   return btoa(String.fromCharCode(...bytes)).replaceAll('+', '-').replaceAll('/', '_').replaceAll('=', '');
 }
 
-export async function authorize(clientId) {
-  if (!/^[a-f0-9]{32}$/i.test(clientId)) throw new Error('Enter the Client ID from your Spotify app settings.');
+export async function authorize() {
   if (!globalThis.crypto?.subtle) throw new Error('Open BeatHub over HTTPS or at http://127.0.0.1.');
   const verifier = base64Url(crypto.getRandomValues(new Uint8Array(48)));
   const state = base64Url(crypto.getRandomValues(new Uint8Array(24)));
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier));
-  localStorage.setItem(clientKey, clientId);
-  sessionStorage.setItem(attemptKey, JSON.stringify({ verifier, state, clientId }));
+  sessionStorage.setItem(attemptKey, JSON.stringify({ verifier, state }));
   const query = new URLSearchParams({
     client_id: clientId, redirect_uri: redirectUri, response_type: 'code',
     scope: scopes.join(' '), state, code_challenge_method: 'S256',
@@ -30,6 +26,9 @@ export async function authorize(clientId) {
 }
 
 let credentials = JSON.parse(sessionStorage.getItem(tokenKey) || 'null');
+if (credentials && !credentials.clientId) {
+  credentials.clientId = localStorage.getItem('beathub.clientId') || clientId;
+}
 let refreshRequest;
 
 export function clearSession() {
@@ -47,6 +46,7 @@ async function exchange(fields, previousRefreshToken) {
   if (!response.ok) throw new Error('Spotify authorization failed. Check the redirect URL and reconnect.');
   const result = await response.json();
   return {
+    clientId: fields.client_id,
     accessToken: result.access_token,
     refreshToken: result.refresh_token || previousRefreshToken,
     expires: Date.now() + result.expires_in * 1000,
@@ -69,7 +69,7 @@ export async function restoreSession() {
   if (!attempt || query.get('state') !== attempt.state) throw new Error('Spotify sign-in expired. Try connecting again.');
 
   saveToken(await exchange({
-    client_id: attempt.clientId, grant_type: 'authorization_code',
+    client_id: attempt.clientId || clientId, grant_type: 'authorization_code',
     code: query.get('code'), redirect_uri: redirectUri, code_verifier: attempt.verifier,
   }));
   return true;
@@ -84,7 +84,7 @@ async function accessToken(previousToken) {
   if (!refreshRequest) {
     const current = credentials;
     refreshRequest = exchange({
-      client_id: savedClientId(), grant_type: 'refresh_token', refresh_token: current.refreshToken,
+      client_id: current.clientId, grant_type: 'refresh_token', refresh_token: current.refreshToken,
     }, current.refreshToken).then(token => {
       if (credentials !== current) throw new Error('Spotify disconnected.');
       saveToken(token);

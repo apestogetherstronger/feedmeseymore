@@ -7,7 +7,7 @@
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
   <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
+  <script type="module" src="./app.mjs?v=2"></script>
 </head>
 <body>
   <main class="shell">
@@ -26,19 +26,12 @@
         <div id="spotify-source">
           <div id="setup">
             <p>Connect Spotify Premium to pick a playlist you own or collaborate on.</p>
-            <label for="client-id">Spotify Client ID</label>
-            <input id="client-id" type="text" placeholder="Paste your Client ID" autocomplete="off" spellcheck="false">
             <button type="button" id="connect" class="secondary">Connect Spotify</button>
             <details>
               <summary>Spotify setup</summary>
-              <ol>
-                <li>Create or open an app in the <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">Spotify Developer Dashboard</a>.</li>
-                <li>Enable Web API and Web Playback SDK if prompted. Add this redirect URI exactly:
-                  <code id="redirect"></code>
-                  <button type="button" id="copy" class="text-button">Copy URL</button>
-                </li>
-                <li>Paste the app’s Client ID above.</li>
-              </ol>
+              <p>If Spotify reports an invalid redirect, add this URL to the BeatHub app’s redirect URIs in the <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">Spotify Developer Dashboard</a>.</p>
+              <code id="redirect"></code>
+              <button type="button" id="copy" class="text-button">Copy URL</button>
             </details>
           </div>
           <div id="connected" hidden>

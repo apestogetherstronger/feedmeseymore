@@ -1,9 +1,9 @@
-import * as spotify from './spotify.mjs';
+import * as spotify from './spotify.mjs?v=2';
 import { clipOffset, clipSeconds, delayMilliseconds, shuffled } from './queue.mjs';
 
 const el = id => document.getElementById(id);
 const ui = Object.fromEntries([
-  'spotify-mode', 'local-mode', 'spotify-source', 'local-source', 'setup', 'client-id',
+  'spotify-mode', 'local-mode', 'spotify-source', 'local-source', 'setup',
   'connect', 'redirect', 'copy', 'connected', 'playlist', 'playlist-summary', 'disconnect',
   'files', 'file-summary', 'source-message', 'queue', 'display', 'waveform', 'clock', 'phase',
   'progress', 'track', 'art-link', 'art', 'track-link', 'local-title', 'track-meta',
@@ -23,7 +23,6 @@ let audioContext;
 let activeRound;
 
 ui.redirect.textContent = spotify.redirectUri;
-ui['client-id'].value = spotify.savedClientId();
 for (let index = 0; index < 41; index++) {
   const bar = document.createElement('i');
   bar.style.setProperty('--height', 5 + Math.round(36 * Math.abs(Math.sin(index * 1.55) * Math.cos(index / 8))) + 'px');
@@ -141,7 +140,7 @@ ui['local-mode'].onclick = () => setMode('local');
 ui.connect.onclick = async () => {
   ui.connect.disabled = true;
   try {
-    await spotify.authorize(ui['client-id'].value.trim());
+    await spotify.authorize();
   } catch (error) {
     message(error.message, true);
     ui.connect.disabled = false;
