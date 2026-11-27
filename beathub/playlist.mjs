@@ -4,19 +4,25 @@ const trackReference = /(?:https?:\/\/open\.spotify\.com\/(?:intl-[a-z0-9-]+\/)?
 
 export function parsePlaylist(text) {
   const tracks = [];
+  const lines = [];
   let skipped = 0;
   for (const line of text.split(/\r?\n/)) {
-    if (!line.trim()) continue;
     const links = [...line.matchAll(trackReference)];
     if (!links.length) {
-      skipped++;
+      if (line.trim()) skipped++;
+      lines.push(line);
       continue;
     }
     const prefix = line.slice(0, links[0].index).trim();
     const label = links.length === 1 && prefix.endsWith('|') ? prefix.slice(0, -1).trim() : '';
-    for (const link of links) tracks.push({ id: link[1], label });
+    for (const [index, link] of links.entries()) {
+      const start = index === 0 ? 0 : link.index;
+      const trackText = links.length === 1 ? line : line.slice(start, links[index + 1]?.index).trimEnd();
+      tracks.push({ id: link[1], label, text: trackText });
+      lines.push(null);
+    }
   }
-  return { tracks, skipped };
+  return { tracks, skipped, lines };
 }
 
 const storageKey = 'beathub.basePlaylist';
@@ -27,6 +33,7 @@ const status = document.getElementById('playlist-status');
 const position = document.getElementById('queue-position');
 const chooser = document.getElementById('queue-tracks');
 const editor = document.getElementById('playlist-editor');
+const space = document.getElementById('playlist-space');
 const countdown = document.getElementById('track-countdown');
 const clock = document.getElementById('clock');
 const player = document.getElementById('track-player');
@@ -56,6 +63,8 @@ function hidePlayer() {
   clearTimeout(countdownTimer);
   countdownTimer = undefined;
   countdown.hidden = true;
+  space.classList.remove('playlist-space-active');
+  player.before(countdown);
   player.hidden = true;
   const previousEmbed = activeEmbed;
   activeEmbed = undefined;
@@ -125,13 +134,17 @@ function updateControls() {
   }
 }
 
-function startTrack(index) {
+function startTrack(index, scrollToSpace = false) {
   const track = queue[index];
   if (!track || countdownTimer !== undefined) return;
 
   hidePlayer();
   currentIndex = index;
   editor.open = false;
+  if (scrollToSpace) {
+    space.classList.add('playlist-space-active');
+    space.append(countdown);
+  }
   countdown.hidden = false;
   const deadline = performance.now() + delayMilliseconds;
   const embed = { track };
@@ -147,21 +160,37 @@ function startTrack(index) {
       return;
     }
 
+    const keepSpaceInView = scrollToSpace && Math.abs(space.getBoundingClientRect().top) < 48;
     countdownTimer = undefined;
     countdown.hidden = true;
     updateControls();
     revealEmbed(embed);
+    // Revealing the player adds height above the space.
+    if (keepSpaceInView) space.scrollIntoView({ behavior: 'auto', block: 'start' });
   }
 
   tick();
   updateControls();
+  if (scrollToSpace) {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    space.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+  }
 }
 
 function applyPlaylist(shouldShuffle = false, save = false) {
   hidePlayer();
   currentIndex = null;
-  const { tracks, skipped } = parsePlaylist(input.value);
+  const { tracks, skipped, lines } = parsePlaylist(input.value);
   queue = shouldShuffle ? shuffled(tracks) : tracks;
+  if (shouldShuffle) {
+    let trackIndex = 0;
+    input.value = lines.map(line => line === null ? queue[trackIndex++].text : line).join('\n');
+    input.scrollTop = 0;
+    input.scrollLeft = 0;
+    editor.open = true;
+  } else if (save && tracks.length) {
+    editor.open = false;
+  }
 
   const options = document.createDocumentFragment();
   for (const [index, track] of queue.entries()) {
@@ -169,7 +198,6 @@ function applyPlaylist(shouldShuffle = false, save = false) {
     options.append(new Option(label));
   }
   chooser.replaceChildren(options);
-  if (save && tracks.length) editor.open = false;
   updateControls();
 
   const messages = [];
@@ -198,7 +226,10 @@ load.addEventListener('click', () => applyPlaylist(false, true));
 shuffle.addEventListener('click', () => applyPlaylist(true, true));
 chooser.addEventListener('change', () => startTrack(chooser.selectedIndex));
 previous.addEventListener('click', () => startTrack(currentIndex - 1));
-next.addEventListener('click', () => startTrack(currentIndex === null ? 0 : currentIndex + 1));
+next.addEventListener('click', () => {
+  if (currentIndex === null) startTrack(0);
+  else startTrack(currentIndex + 1, true);
+});
 input.addEventListener('input', () => {
   status.textContent = 'Load or shuffle to apply your edits.';
 });

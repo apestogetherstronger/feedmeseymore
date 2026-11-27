@@ -83,6 +83,9 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .playlist-brand a { margin-left: auto; font-size: .9rem; }
 .playlist-layout { grid-template-columns: minmax(0, 1fr); max-width: 740px; margin: 0 auto; }
 .playlist-countdown { min-height: 152px; margin-bottom: 16px; }
+.playlist-space { min-height: 32px; }
+.playlist-space-active { display: grid; align-items: start; min-height: 100vh; min-height: 100dvh; }
+.playlist-space-active .playlist-countdown { margin: 20px 0 0; }
 .playlist-editor { margin-top: 0; color: var(--ink); }
 .playlist-editor summary { font-size: 1.1rem; font-weight: 650; }
 .playlist-editor[open] summary { margin-bottom: 16px; }
