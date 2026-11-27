@@ -26,6 +26,7 @@ export function parsePlaylist(text) {
 }
 
 const storageKey = 'beathub.basePlaylist';
+const wordsStorageKey = 'beathub.words';
 const input = document.getElementById('base-playlist');
 const load = document.getElementById('load-playlist');
 const shuffle = document.getElementById('shuffle-playlist');
@@ -34,6 +35,11 @@ const position = document.getElementById('queue-position');
 const chooser = document.getElementById('queue-tracks');
 const editor = document.getElementById('playlist-editor');
 const space = document.getElementById('playlist-space');
+const wordsEditor = document.getElementById('words-editor');
+const wordList = document.getElementById('word-list');
+const roundDisplay = document.getElementById('round-display');
+const roundWord = document.getElementById('round-word');
+const vinyl = document.getElementById('round-vinyl');
 const countdown = document.getElementById('track-countdown');
 const clock = document.getElementById('clock');
 const player = document.getElementById('track-player');
@@ -42,6 +48,7 @@ const next = document.getElementById('next-track');
 
 let queue = [];
 let currentIndex = null;
+let wordIndex = 0;
 let countdownTimer;
 let iframeApi;
 let activeEmbed;
@@ -52,9 +59,20 @@ spotifyScript.src = 'https://open.spotify.com/embed/iframe-api/v1';
 spotifyScript.async = true;
 document.head.append(spotifyScript);
 
+// Match the previous bundled list even if its order was shuffled.
+function playlistSignature(value) {
+  const normalized = value.split(/\r?\n/).map(line => line.trim()).filter(Boolean).sort().join('\n');
+  let hash = 2166136261;
+  for (let index = 0; index < normalized.length; index++) {
+    hash = Math.imul(hash ^ normalized.charCodeAt(index), 16777619);
+  }
+  return normalized.length + ':' + (hash >>> 0);
+}
+
 try {
   const saved = localStorage.getItem(storageKey);
-  if (saved !== null) input.value = saved;
+  if (saved !== null && playlistSignature(saved) !== '10648:1720190064') input.value = saved;
+  wordList.value = localStorage.getItem(wordsStorageKey) ?? '';
 } catch {
   // The player also works when the browser disallows persistent storage.
 }
@@ -62,7 +80,9 @@ try {
 function hidePlayer() {
   clearTimeout(countdownTimer);
   countdownTimer = undefined;
+  roundDisplay.hidden = true;
   countdown.hidden = true;
+  vinyl.hidden = true;
   space.classList.remove('playlist-space-active');
   player.hidden = true;
   const previousEmbed = activeEmbed;
@@ -140,7 +160,14 @@ function startTrack(index) {
   hidePlayer();
   currentIndex = index;
   editor.open = false;
+  wordsEditor.open = false;
+  const words = wordList.value.split(',').map(word => word.trim()).filter(Boolean);
+  const word = words[wordIndex] ?? '';
+  wordIndex = words.length ? (wordIndex + 1) % words.length : 0;
+  roundWord.textContent = word;
+  roundWord.hidden = !word;
   space.classList.add('playlist-space-active');
+  roundDisplay.hidden = false;
   countdown.hidden = false;
   const deadline = performance.now() + delayMilliseconds;
   const embed = { track };
@@ -159,6 +186,7 @@ function startTrack(index) {
     const keepSpaceInView = Math.abs(space.getBoundingClientRect().top) < 48;
     countdownTimer = undefined;
     countdown.hidden = true;
+    vinyl.hidden = false;
     updateControls();
     revealEmbed(embed);
     // Revealing the player adds height above the space.
@@ -223,5 +251,13 @@ previous.addEventListener('click', () => startTrack(currentIndex - 1));
 next.addEventListener('click', () => startTrack(currentIndex === null ? 0 : currentIndex + 1));
 input.addEventListener('input', () => {
   status.textContent = 'Load or shuffle to apply your edits.';
+});
+wordList.addEventListener('input', () => {
+  wordIndex = 0;
+  try {
+    localStorage.setItem(wordsStorageKey, wordList.value);
+  } catch {
+    // The word list remains available for this session.
+  }
 });
 applyPlaylist();

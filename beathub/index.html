@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
-  <link rel="stylesheet" href="./style.css?v=6">
-  <script type="module" src="./playlist.mjs?v=5"></script>
+  <link rel="stylesheet" href="./style.css?v=7">
+  <script type="module" src="./playlist.mjs?v=6"></script>
 </head>
 <body class="playlist-page">
   <main class="shell">
@@ -30,8 +30,12 @@
         </div>
       </section>
       <div id="playlist-space" class="playlist-space">
-        <div id="track-countdown" class="playlist-countdown" role="timer" aria-label="Seconds until playback" hidden>
-          <span id="clock">5</span>
+        <div id="round-display" class="playlist-round" hidden>
+          <div id="track-countdown" class="playlist-countdown" role="timer" aria-label="Seconds until playback" hidden>
+            <span id="clock">5</span>
+          </div>
+          <div id="round-vinyl" class="round-vinyl" aria-hidden="true" hidden></div>
+          <p id="round-word" class="round-word" dir="auto" role="status" hidden></p>
         </div>
       </div>
       <details id="playlist-editor" class="panel playlist-editor">
@@ -39,126 +43,151 @@
         <label for="base-playlist">Spotify tracks</label>
         <p id="playlist-help">Paste Spotify track links or URIs, one per line.</p>
         <textarea id="base-playlist" aria-describedby="playlist-help" rows="12" spellcheck="false" wrap="off">
-Who Dat Boy (feat. A$AP Rocky) — Tyler, The Creator | https://open.spotify.com/track/21yRtB6B8EMounImAfHRCP
-Party (feat. A Boogie Wit da Hoodie) — Paulo Londra | https://open.spotify.com/track/5PDoWY5Av2Ba3rWIdY9Ij0
-Bad Company — Five Finger Death Punch | https://open.spotify.com/track/6nULLS7CipGMSzgQDxDpd1
-Everybody&#x27;s Changing — Keane | https://open.spotify.com/track/0yac0FPhLRH9i9lOng3f81
-Think About You — Kygo | https://open.spotify.com/track/3Kuu5vASpXK8oRsxOvau6P
-Ne reviens pas — Gradur | https://open.spotify.com/track/4TnFANpjVwVKWzkxNzIyFH
-Norf Norf — Vince Staples | https://open.spotify.com/track/4uQ7wYsuL0DryknoDc11Hk
-All Around The World (La La La) — R3HAB | https://open.spotify.com/track/02itaCXOdC54J0ISjqqFAp
-RITMO (Bad Boys For Life) — The Black Eyed Peas | https://open.spotify.com/track/6cy3ki60hLwimwIje7tALf
-You&#x27;ll Never Find Me — Korn | https://open.spotify.com/track/0xcF2mC6MktbXOT7kRiXoF
-Long Train Runnin&#x27; — The Doobie Brothers | https://open.spotify.com/track/4nXkbcTj3nyww1cHkw5RAP
-MALA SANTA — Becky G | https://open.spotify.com/track/5e50NiIlOc2YJIftHzoehd
-Famous Hoes — NLE Choppa | https://open.spotify.com/track/35Xf2ABjPzUXKz19akd7Jj
-De Tranquilote — Danny Romero | https://open.spotify.com/track/1IDFcb3cjkj2dhv3UaxX9b
-Home (with Machine Gun Kelly, X Ambassadors &amp; Bebe Rexha) — Machine Gun Kelly | https://open.spotify.com/track/0OI7AFifLSoGzpb8bdBLLV
-Baila Conmigo (feat. Kelly Ruiz) — Dayvi | https://open.spotify.com/track/4Clmg1g8n2yBYG13Z1oSdG
-Ballin&#x27; (with Roddy Ricch) — Mustard | https://open.spotify.com/track/3QzAOrNlsabgbMwlZt7TAY
-Repeat After Me — Dimitri Vegas &amp; Like Mike | https://open.spotify.com/track/1F9xcExF9W7m5BxTdlJLED
-Pretty Little Fears (feat. J. Cole) — 6LACK | https://open.spotify.com/track/4at3d5QWnlibMVN75ECDrp
-Bodak Yellow — Cardi B | https://open.spotify.com/track/6KBYefIoo7KydImq1uUQlL
-On Hold — The xx | https://open.spotify.com/track/5CPqOpKSk0QcJ3dGdaWcRB
-True Colors (feat. Maya Avedis) — XO Cupid | https://open.spotify.com/track/4AMY0oGSt7vZwgxDnHCJBr
-Qué Pena — Maluma | https://open.spotify.com/track/5099x34vBakWpGkHourFxP
-Polimá Westcoast: Bzrp Music Sessions, Vol. 19 — Bizarrap | https://open.spotify.com/track/5WFgOLufm9ZVXwVhFy6OoJ
-I Don&#x27;t Like It, I Love It (feat. Robin Thicke &amp; Verdine White) — Flo Rida | https://open.spotify.com/track/2S5LNtRVRPbXk01yRQ14sZ
-LHNA (with Anuel AA) — RobGz | https://open.spotify.com/track/4n050GO5qafy6WP3aDcnDr
-Landslide — Fleetwood Mac | https://open.spotify.com/track/5ihS6UUlyQAfmp48eSkxuQ
-Afuera — Caifanes | https://open.spotify.com/track/3pJfnBjO3kjudEchcPEDxS
-She&#x27;s Always a Woman — Billy Joel | https://open.spotify.com/track/5RgFlk1fcClZd0Y4SGYhqH
-Livin&#x27; Thing — Electric Light Orchestra | https://open.spotify.com/track/2hdNya0b6Cc2YJ8IyaQIWp
-HIGHEST IN THE ROOM — Travis Scott | https://open.spotify.com/track/3eekarcy7kvN4yt5ZFzltW
-Rest My Chemistry — Interpol | https://open.spotify.com/track/2VbOnf4BivY15wG1GS5Vtv
-Llegaste Tú — CNCO | https://open.spotify.com/track/6tT4Ks1N04Ut0lSQ3xjSaZ
-As Far as Feelings Go — Alle Farben | https://open.spotify.com/track/2kJIiIqbzYVtv2iTpbQts9
-No New Friends (feat. Sia, Diplo, and Labrinth) — Sia | https://open.spotify.com/track/6Dma0t0hOe6Bd6u5YRKF3n
-In Da Club — 50 Cent | https://open.spotify.com/track/7iL6o9tox1zgHpKUfh9vuC
-Hair Down (feat. Kendrick Lamar) — SiR | https://open.spotify.com/track/6sq5mqtS3jwJjvBHALknJH
-In My Feelings — Drake | https://open.spotify.com/track/2G7V7zsVDxg1yRsu7Ew9RJ
-Bubbly — Colbie Caillat | https://open.spotify.com/track/1lkvpmrCaXK8QtliFDcHBO
-Mañana Es Too Late — Jesse &amp; Joy | https://open.spotify.com/track/3AnFYXJMTNJtQUwsJWmTK4
-Bum Bum Tam Tam — MC Fioti | https://open.spotify.com/track/6k2900NjJeVqZM55G3Danu
-idontwannabeyouanymore — Billie Eilish | https://open.spotify.com/track/41zXlQxzTi6cGAjpOXyLYH
-Cry Me a River — Justin Timberlake | https://open.spotify.com/track/7Lf7oSEVdzZqTA0kEDSlS5
-Reprise - Ao Vivo — Sorriso Maroto | https://open.spotify.com/track/4C24fGqRUrz3TyVt4uku2Y
-As Long As You Love Me — Justin Bieber | https://open.spotify.com/track/0pwYLVXVknPSGUQb39cePC
-Feelings — Lauv | https://open.spotify.com/track/1cL3ucXzG2hj3XOUPIWdvZ
-Red Room — Offset | https://open.spotify.com/track/2MJdgSby3DtSS7bUJx2cly
-Stereo Hearts (feat. Adam Levine) — Gym Class Heroes | https://open.spotify.com/track/0qOnSQQF0yzuPWsXrQ9paz
-Lights Down Low — MAX | https://open.spotify.com/track/5A6BJLZArq1MPjsnmcuk5f
-Red Lights — Tiësto | https://open.spotify.com/track/5L2l7mI8J1USMzhsmdjat9
-Moondance - 2013 Remaster — Van Morrison | https://open.spotify.com/track/683b4ikwa62JevCjwrmfg6
-Touch — Little Mix | https://open.spotify.com/track/6oG7bmUn7ws0qYEJ0eEbeG
-Look Back at It — A Boogie Wit da Hoodie | https://open.spotify.com/track/3Ol2xnObFdKV9pmRD2t9x8
-Separate Ways (Worlds Apart) — Journey | https://open.spotify.com/track/4ECNtOnqzxutZkXP4TE3n3
-Go In — Lil Tjay | https://open.spotify.com/track/4YrS33mjBWWchoLJTkAKwt
-Wish You Were Here - 2011 Remastered Version — Pink Floyd | https://open.spotify.com/track/7aE5WXu5sFeNRh3Z05wwu4
-A Palé — ROSALÍA | https://open.spotify.com/track/23zJcKwLf5CeaKVbFhrWgF
-Age of Consent - 2015 Remaster — New Order | https://open.spotify.com/track/2EEinN4Zk8MUv4OQuLsTBj
-Motion Sickness — Phoebe Bridgers | https://open.spotify.com/track/6LxcPUqx6noURdA5qc4BAT
-Sweet Nothing (feat. Florence Welch) — Calvin Harris | https://open.spotify.com/track/24LS4lQShWyixJ0ZrJXfJ5
-Diavla — Chris Viz | https://open.spotify.com/track/1KfrcxnOLyDhd3p4hGrhVe
-Bezerk (feat. A$AP Ferg) — Big Sean | https://open.spotify.com/track/2B9wgj9XzbJZLty03PRbVo
-Déjala Que Vuelva (feat. Manuel Turizo) — Piso 21 | https://open.spotify.com/track/1j6xOGusnyXq3l6IryKF3G
+Patient Zero — Taylor Swift | https://open.spotify.com/track/11hcBLPtbMp4aQI6zGQLub
+פתאום עכשיו פתאום היום — Shlomo Artzi | https://open.spotify.com/track/5qR6DAU5mUa6lqT2dN36LJ
+All That She Wants — Ace of Base | https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9
+Sleeping Satellite — Tasmin Archer | https://open.spotify.com/track/3WSyYBhLZRLbQo2tJgFvSR
+אם תלך — Idan Raichel | https://open.spotify.com/track/5BnZHxXDZ87148wAIo6pgC
+מטריקס — Mor | https://open.spotify.com/track/0e5hr0cMGBhHkWXEoU2I26
+אבי הטחול — רואי אדם | https://open.spotify.com/track/0rVTBbyS7Etl0lI3bpwo0h
+האם להיות בך מאוהב — Aviv Geffen | https://open.spotify.com/track/396NwnQOITfA3WhhgllCm4
+Abracadabra — Steve Miller Band | https://open.spotify.com/track/2E2ZVy2fxslpAUgbb4zu84
+Not Fair — Lily Allen | https://open.spotify.com/track/2PBOI7vYicqDaG9rYbycUO
+Unwritten — Natasha Bedingfield | https://open.spotify.com/track/5x45ULRgVLL68exMoRCcGt
+Vogue — Madonna | https://open.spotify.com/track/27QvYgBk0CHOVHthWnkuWt
+עכשיו אתה חוזר בחזרה — Miri Mesika | https://open.spotify.com/track/5DKk4IfVQOmaL9QFQfQzMk
+שירו של צנחן — להקת פיקוד מרכז | https://open.spotify.com/track/6UHODMjjHhqHEMY5dgtpzY
+Chandelier — Sia | https://open.spotify.com/track/4VrWlk8IQxevMvERoX08iC
+יושבים בבית קפה — Teapacks | https://open.spotify.com/track/5qinDZ5oxdTF4eavKTvfuh
+יש לך — Shlomi Shabat | https://open.spotify.com/track/21Hv5ADsTwUNzzvYanOAj3
+The Sound of Silence — Simon &amp; Garfunkel | https://open.spotify.com/track/3YfS47QufnLDFA71FUsgCM
+באה מאהבה — Yehudit Ravitz | https://open.spotify.com/track/00Zfw35KIAPPvvFTOYCh9Z
+יום ועוד יומיים — Shay Gabso | https://open.spotify.com/track/5IR8i9AE0Z3BRXQhUZ3igu
+Happy Together — The Turtles | https://open.spotify.com/track/1JO1xLtVc8mWhIoE3YaCL0
+כבר לא שמח — נדב חנציס, Ofek Adanek | https://open.spotify.com/track/2CGlVhHnz1LDbZs2u9ezcE
+תרגיל בהתעוררות — Shlomi Shaban, Chava Alberstein | https://open.spotify.com/track/0xCmW9340SREOEjRkJU3ln
+ריקוד המכונה — Mashina | https://open.spotify.com/track/3hdRWmkFbPAgGeCUHXnenG
+Californication — Red Hot Chili Peppers | https://open.spotify.com/track/48UPSzbZjgc449aqz8bxox
+These Boots Are Made For Walkin' — Nancy Sinatra | https://open.spotify.com/track/2p2wGm94N2NRbjrioWPGU8
+החיים היפים — Lehakat HaNachal | https://open.spotify.com/track/6xb2AOmWmlWNNY4t05G9B4
+Take Me To Church — Hozier | https://open.spotify.com/track/3dYD57lRAUcMHufyqn9GcI
+Animals — Maroon 5 | https://open.spotify.com/track/3h4T9Bg8OVSUYa6danHeH5
+החיים שלנו תותים — Hanan Ben Ari | https://open.spotify.com/track/5sDmKgymW1DCuatEZV2z15
+Breakfast In America - Remastered 2010 — Supertramp | https://open.spotify.com/track/4a5pNRjwmzYQuEY1E7O6pj
+Let It Be - Remastered 2009 — The Beatles | https://open.spotify.com/track/7iN1s7xHE4ifF5povM6A48
+כאב של לוחמים — Idan Amedi | https://open.spotify.com/track/3DjIsttgjXGZMO31KiYrGO
 All of Me — John Legend | https://open.spotify.com/track/3U4isOIWM3VvDubwSI3y7a
-We Found Love — Rihanna | https://open.spotify.com/track/0U10zFw4GlBacOy9VDGfGL
-Patience — Guns N&#x27; Roses | https://open.spotify.com/track/7D5n2kpYH2WSqIyEO9MeXf
-Better Not (with Wafia) — Louis The Child | https://open.spotify.com/track/7n1940b6kHcaEewFSZXnXa
-Push My Luck — The Chainsmokers | https://open.spotify.com/track/2a3dopgTF1q4rMVDJ1rwBU
-Culpables — KAROL G | https://open.spotify.com/track/6q8Lb50EtqNeeJXXe8mMAH
-Mr. Brightside — The Killers | https://open.spotify.com/track/7d8GetOsjbxYnlo6Y9e5Kw
-Happy Kids — John De Sohn | https://open.spotify.com/track/3nVJ4tGeLFR6HUiz3e7qAe
-18 and Life — Skid Row | https://open.spotify.com/track/0qgrrDnUUhyxpxbBznUnzg
-Can&#x27;t Get Over You — KVSH | https://open.spotify.com/track/3dTmgecC7MCMbteWjf8Ls7
-Rockin&#x27; in the Free World — Neil Young | https://open.spotify.com/track/4Y7fEQ4PAzhlLnLviRw2P4
-Highway Star - Remastered 2012 — Deep Purple | https://open.spotify.com/track/3uMmllZo1AfoEnVT4ENCD3
-La Boda — Aventura | https://open.spotify.com/track/2jQeX1fMZo5z82w3BviN5x
-Hell on Earth (Front Lines) — Mobb Deep | https://open.spotify.com/track/1RjU7UhRICmdFPKxCucLgq
-Don&#x27;t Check On Me (feat. Justin Bieber &amp; Ink) — Chris Brown | https://open.spotify.com/track/7ILEWkpfdK6AjH2D7jppWk
-One — U2 | https://open.spotify.com/track/3G69vJMWsX6ZohTykad2AU
-Perrengue - Ao Vivo — Gusttavo Lima | https://open.spotify.com/track/5pddmkNwatcLOEqDqj7xEp
-Gucci Gang — Lil Pump | https://open.spotify.com/track/43ZyHQITOjhciSUUNPVRHc
-6AM......... — Dardan | https://open.spotify.com/track/36J10AwMabBYxgNrV2S8gd
-Steady Mobbin — Young Money | https://open.spotify.com/track/3cSuhzV7wKX5diQ8hos78P
-Kemba Walker — Eladio Carrion | https://open.spotify.com/track/38kLHBjtWJaPXcyFhwRVtI
-Porsche — Sidoka | https://open.spotify.com/track/4L0CzdxeWUV9iKGUEFVRMg
-Going Under — Evanescence | https://open.spotify.com/track/3UygY7qW2cvG9Llkay6i1i
-Goodbyes (feat. Young Thug) — Post Malone | https://open.spotify.com/track/0t3ZvGKlmYmVsDzBJAXK8C
-Despacito (Featuring Daddy Yankee) — Luis Fonsi | https://open.spotify.com/track/7CUYHcu0RnbOnMz4RuN07w
-Sorriso (Milano Dateo) — Calcutta | https://open.spotify.com/track/6Rg0AJvt1xa4hR2QH2fUhb
-Slow — SHY Martin | https://open.spotify.com/track/1Ia95g66IhlAJ3qVI4qI8W
-A Thousand Years — Christina Perri | https://open.spotify.com/track/6lanRgr6wXibZr8KgzXxBl
-Solita — Kali Uchis | https://open.spotify.com/track/555ix1gW9A1QtXoVfCPbfB
-Gettin&#x27; Jiggy Wit It — Will Smith | https://open.spotify.com/track/0weAUscowxeqDtpCgtbpgp
-Sun Is Shining — Axwell /\ Ingrosso | https://open.spotify.com/track/4b2tcjrG1qUkSdsqEFP2dB
-Down Like That (feat. Rick Ross, Lil Baby &amp; S-X) — KSI | https://open.spotify.com/track/4etKC4ngPKsQDHUMnYgV3A
-Good Time — Owl City | https://open.spotify.com/track/1kPpge9JDLpcj15qgrPbYX
-Animal — Neon Trees | https://open.spotify.com/track/1fBl642IhJOE5U319Gy2Go
-Ghost Town — Adam Lambert | https://open.spotify.com/track/44aN5xKL3kGHvQ5bXVk6B8
-boyfriend (with Social House) — Ariana Grande | https://open.spotify.com/track/0Ryd8975WihbObpp5cPW1t
-Rake It Up — Yo Gotti | https://open.spotify.com/track/4knL4iPxPOZjQzTUlELGSY
-Drop It — Tujamo | https://open.spotify.com/track/6BwN05qKw4Q8bNoq3rYuz7
-Bonita — Juanes | https://open.spotify.com/track/0gcOnIUKIG6JF56iFUfE0p
-Dynamite — Taio Cruz | https://open.spotify.com/track/2CEgGE6aESpnmtfiZwYlbV
-Save The World — Swedish House Mafia | https://open.spotify.com/track/65hRZOQkVjmBdusz1N7aOv
-Met Gala (feat. Offset) — Gucci Mane | https://open.spotify.com/track/2XaInsPPUkZRkY4uFJ3AHK
-Should&#x27;ve Said It — Camila Cabello | https://open.spotify.com/track/0sHc1EEeOnmgjP6QmsR7px
-RAF — A$AP Mob | https://open.spotify.com/track/6kl1qtQXQsFiIWRBK24Cfp
-Kenny G — Matuê | https://open.spotify.com/track/3MkdA6vwF0ifRl86yzTlJW
-Donde Estan Las Gatas (feat. Nicky Jam) — Daddy Yankee | https://open.spotify.com/track/3Kemg5QPEhEjOiWUFrTkXX
-Abusadamente — MC Gustta | https://open.spotify.com/track/7vgNGxchhqDQWjKjLPTPro
-IDOL — BTS | https://open.spotify.com/track/2AIWoHr9DF6y4KALCBKWQS
-Qué Hay de Malo — Jerry Rivera | https://open.spotify.com/track/4b55fVKJprjWWj4KhKgxMf
-Goodbye (feat. Nicki Minaj &amp; Willy William) — Jason Derulo | https://open.spotify.com/track/5Xn4IyTtW6FUGIUyWjbUHG
-Pour Some Sugar On Me - Remastered 2017 — Def Leppard | https://open.spotify.com/track/0PdM2a6oIjqepoEfcJo0RO
-Best Part (feat. H.E.R.) — Daniel Caesar | https://open.spotify.com/track/1RMJOxR6GRPsBHL8qeC2ux
-Raise Your Glass — P!nk | https://open.spotify.com/track/1gv4xPanImH17bKZ9rOveR
-Don&#x27;t Cha — The Pussycat Dolls | https://open.spotify.com/track/1gZ7i4qxXkHZb1r6eioaAP
-On My Way — Alan Walker | https://open.spotify.com/track/4n7jnSxVLd8QioibtTDBDq
-Enjoy the Silence - Single Mix — Depeche Mode | https://open.spotify.com/track/1YwNlWLf8auhazSQUDQLFU
-Recuérdame — Pablo Alborán | https://open.spotify.com/track/5UEtsmhfAtUb1KmPGougtO
+I Gotta Feeling — Black Eyed Peas | https://open.spotify.com/track/1JEsBoCgrdy4Xmu2E6aSj7
+I Should Have Known Better - Remastered 2009 — The Beatles | https://open.spotify.com/track/3pU1CUgPiFfxPCpscwIwQR
+עיר נמל — Eyal Golan | https://open.spotify.com/track/6NUzJGlQORUv6NjUwcefr8
+Dizzy — Tommy Roe | https://open.spotify.com/track/3jJKKhg0t4HpdfNDyGiZDy
+The Logical Song - Remastered 2010 — Supertramp | https://open.spotify.com/track/6mHOcVtsHLMuesJkswc0GZ
+Poupée de cire, poupée de son — France Gall | https://open.spotify.com/track/7i4WaTC7Xp6SY49aCdcVia
+דמעות — Eyal Golan | https://open.spotify.com/track/1GuNDT1kKVLGf7duF0lM4N
+שני משוגעים — Omer Adam | https://open.spotify.com/track/0qH6stYoiSWErrzIvkiN1W
+נתתי לך בית — Ofek Adanek | https://open.spotify.com/track/3p5NEImV6ChytYLOD3FMkQ
+It's a Sin - 2018 Remaster — Pet Shop Boys | https://open.spotify.com/track/5fy4vfEtv6lzqLx2Mt7stF
+Big in Japan — Alphaville | https://open.spotify.com/track/3BZGi1yUqQyCNC868AqUGG
+יאללה לך הביתה מוטי — Sarit Hadad | https://open.spotify.com/track/7jbmHNja5Ifm14GCKa3CFO
+Alone Again (Naturally) — Gilbert O'Sullivan | https://open.spotify.com/track/7vRKYisLptnPqvPikZJKQ7
+כל מה שתרצי — Rami Kleinstein, Hamoatza | https://open.spotify.com/track/0k3NuB3I2qLaZvrrrcMAvz
+תרקוד — Shlomo Artzi | https://open.spotify.com/track/6KVoYCUBcJcNJHAgRenfEj
+מה אברך — Lehakat Heyl Hayam | https://open.spotify.com/track/4NAts5vLoJITCYBheIUp8g
+Great Expectation — SIENNA SPIRO | https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe
+Private Investigations — Dire Straits | https://open.spotify.com/track/5KVak7r5YKcnkmARc0hy0Q
+תראי זה אני — Synergia | https://open.spotify.com/track/4iqFehpPJlAw8vU80QmyLa
+ציירי לך שפם — Noar Shulaim | https://open.spotify.com/track/0LUGBbUeMaIc7z2ZQAIp9j
+לראות אותה היום — T-Slam | https://open.spotify.com/track/1gbmG8alrljzmr6Ta0byg8
+מה נשתנה — Yigal Bashan | https://open.spotify.com/track/7JbUceqg98Q9kqYp6rUTlu
+Hotel California - 2013 Remaster — Eagles | https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv
+You're Beautiful — James Blunt | https://open.spotify.com/track/0vg4WnUWvze6pBOJDTq99k
+אהבה קצרה — Meir Banai | https://open.spotify.com/track/2JgH4aj4Afie8gZa4T6vmG
+(Everything I Do) I Do It For You — Bryan Adams | https://open.spotify.com/track/1Eb90nmqTrxylKFhcUzW8P
+היום היום — Pikud Merkaz Trio, Dorit Reuveni | https://open.spotify.com/track/68dEHvfubTXY4TdBayQShV
+מתוק כשמרלי — Eliad | https://open.spotify.com/track/3D7Cd9b5t4UMogXcmD3FUX
+אורות — Avraham Tal | https://open.spotify.com/track/1Wq3yyNg0arlNd8fEruYF1
+שניים — Shlomo Artzi, Rita | https://open.spotify.com/track/158476d5pkvrdjgWyVvAJC
+Bad Romance — Lady Gaga | https://open.spotify.com/track/7oBxxv6C5ttINeFHzOVwS4
+One Day — Matisyahu | https://open.spotify.com/track/5JlqbEj7Bbh2RdZgcO5kJE
+נגמר — Idan Amedi | https://open.spotify.com/track/2Yfd4lEjv3Ah7lLHEAYX50
+המגפיים של ברוך — Kaveret | https://open.spotify.com/track/3Nc7GfiHjrdIpDQcisMYMf
+Stan — Eminem, Dido | https://open.spotify.com/track/0zIckkQ6ZRos7IdoNPakAw
+הקיץ האחרון — Shfiut Zmanit | https://open.spotify.com/track/5XR3l0Hjqd8hNF41ymFG3n
+I Can't Stop Loving You — Ray Charles | https://open.spotify.com/track/79nJj5dMyTsUzKvN5jUXsJ
+Blinding Lights — The Weeknd | https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b
+The Ballad Of John And Yoko - Remastered 2009 — The Beatles | https://open.spotify.com/track/0iwo02NoGqyooxs81iEkz3
+Say Something — A Great Big World, Christina Aguilera | https://open.spotify.com/track/6Vc5wAMmXdKIAM7WUoEb7N
+גלגל ענק — חלב ודבש, Gali Atari | https://open.spotify.com/track/1vgT99ZVku4fUjaGhISM2D
+Beautiful Day — U2 | https://open.spotify.com/track/0gzqZ9d1jIKo9psEIthwXe
+More Than Words — Extreme | https://open.spotify.com/track/1gVgkQFOKa8Wc1HYsJtPdH
+La Isla Bonita — Madonna | https://open.spotify.com/track/2Iib2MV3ECFJAourgP9dlY
+Gangsta's Paradise — Coolio, L.V. | https://open.spotify.com/track/1DIXPcTDzTj8ZMHt3PDt8p
+I'm Not In Love — 10cc | https://open.spotify.com/track/5HQEmiV2lKnSO6qa2fsR7x
+לכל אחד יש — Shlomi Shabat, Lior Narkis | https://open.spotify.com/track/1sm4a8jowfbPHI4yTOQ5wH
+חי — Ofra Haza | https://open.spotify.com/track/7CatCiW8BrIXSDw7JS5ICg
+על כפיו יביא — Rivka Zohar | https://open.spotify.com/track/3xTtlEPbjYQ0qSkeBgXbcX
+Loser — Tame Impala | https://open.spotify.com/track/7bxaFZ1O3cHkgLKMsdC3xR
+מחכים למשיח - Remastered 2025 — Shalom Hanoch | https://open.spotify.com/track/1awbIRXX6xRQ5CupUGNrvs
+Losing My Religion — R.E.M. | https://open.spotify.com/track/31AOj9sFz2gM0O3hMARRBx
+Visions - 2005 Remaster — Cliff Richard | https://open.spotify.com/track/4N18qCEyDLju8rDqPnoDDW
+TiK ToK — Kesha | https://open.spotify.com/track/3IL9TPElS6uk1tgiKEUVie
+(You're The) Devil in Disguise — Elvis Presley | https://open.spotify.com/track/0D1pEisM3QkiacGXJe5dmd
+Let's Twist Again — Chubby Checker | https://open.spotify.com/track/1INWPr855fwWdAOeecbu0W
+לא קונה אותי — Mor | https://open.spotify.com/track/5Ix2aNOllVyb7gsyu8aQag
+מסע — Eliad | https://open.spotify.com/track/5qx9himItVS5oSCkTQ4X8T
+Sugar, Sugar — The Archies | https://open.spotify.com/track/3joeQA8GGsVOf2lfgsGAtq
+סליחות — Yehudit Ravitz | https://open.spotify.com/track/20oy7EZyjvH3xvm7r1HAqK
+אנחנו נשארים בארץ — Yigal Bashan, Kmo Tzoani, Uzi Hitman, Yonatan Miller | https://open.spotify.com/track/1YQ2mutdAptVKtJr2sZYnj
+With Or Without You - Remastered 2007 — U2 | https://open.spotify.com/track/5JGEAz15LkPoOtFHttDtVs
+Goodbye Yellow Brick Road - Remastered 2014 — Elton John | https://open.spotify.com/track/4IRHwIZHzlHT1FQpRa5RdE
+זה כל הקסם — Nimrod Lev, Orly Perl | https://open.spotify.com/track/0NnecF2AT3b6qCJHOIATJ3
+ג'סיקה — Ethnix | https://open.spotify.com/track/0jDVIo7tXoU9RinLbiSIQX
+Paparazzi — Lady Gaga | https://open.spotify.com/track/13YOT5khQlex9rqjpVUiBR
+אריק — Shlomi Shaban | https://open.spotify.com/track/0X7tpkr57wqcLMCZXULrfX
+גולגול מנקות — young buta | https://open.spotify.com/track/08TzEYPXq76AsuS0d4wdxv
+Zombie — The Cranberries | https://open.spotify.com/track/1RSf4PIZomN5xGb2Arat9X
+Imagine - Remastered 2010 — John Lennon | https://open.spotify.com/track/7pKfPomDEeI4TPT6EOYjn9
+Ma Baker - Radio Edit — Boney M., Sash! | https://open.spotify.com/track/1z8AitPdsJj3HVa1R7WLOm
+זיקוקים — Moshe Perez | https://open.spotify.com/track/49ajPBLv4OergB7G0EfcfN
+שחור לבן — young buta | https://open.spotify.com/track/0cxApO2rc8mZL4WbTPx0ja
+אבניבי — Izhar Cohan | https://open.spotify.com/track/1njC0GQXuhxnplvR9DK6NZ
+Moon River — Henry Mancini, Amy Dickson, Chris Walden | https://open.spotify.com/track/7LV6zplB8WnpSD8TGRyMUw
+everything i wanted — Billie Eilish | https://open.spotify.com/track/3ZCTVFBt2Brf31RLEnCkWJ
+There Must Be an Angel (Playing with My Heart) — Eurythmics, Annie Lennox, Dave Stewart | https://open.spotify.com/track/2hbA72TFulrNGTEBUMAnzG
+פאפית — Odeya | https://open.spotify.com/track/1RGW8pkRNuu09XDdxPF5cm
+לצפון באהבה — Lehakat Pikud Tzafon | https://open.spotify.com/track/3CgYZqkbm5SjQVxjwVF9AE
+Nothing Else Matters - Remastered 2021 — Metallica | https://open.spotify.com/track/7s1xIVKnVj4hhsO607RC8k
+מצטער — Adam | https://open.spotify.com/track/5mFKikRPeeqavldqGkUM6N
+ואת — Harel Skaat | https://open.spotify.com/track/2tWpGexLmGbQbWE22dh9nr
+קומראן — Ofek Adanek | https://open.spotify.com/track/3xODXJxwLBfne8LoD4PNtk
+Watermelon Sugar — Harry Styles | https://open.spotify.com/track/6UelLqGlWMcVH1E5c4H7lY
+מתוק מתוק — Lehakat Pikud Tzafon | https://open.spotify.com/track/0QCRrwtmGxKA7RBaMNV5Vp
+שביל הבריחה — Rita | https://open.spotify.com/track/1E5fBKwn2qRqrCUxnqKzSs
+You Are Not Alone — Michael Jackson | https://open.spotify.com/track/3AoeaZs8dFemFJr3JdzOL0
+Maps — Maroon 5 | https://open.spotify.com/track/0tJGzJjUVlEsn8s3Mn32Jb
+Woman in Love — Barbra Streisand | https://open.spotify.com/track/1pTGc8pwyo6xtgXBKCBcFn
+You're My Heart, You're My Soul — Modern Talking | https://open.spotify.com/track/6jmNxPA5i0pnaSJ5u3TCz0
+זה אני — Eyal Golan | https://open.spotify.com/track/3xLpx2p3TdfREJu5o0NZtt
+בלילה — Idan Raichel | https://open.spotify.com/track/5RXqRJ78tXUm54Y9pmo8yp
+positions — Ariana Grande | https://open.spotify.com/track/35mvY5S1H3J2QZyna3TFe0
+Without You — Harry Nilsson | https://open.spotify.com/track/6MrILERJLA3Jcq0E9poZsp
+Viva Las Vegas — Elvis Presley | https://open.spotify.com/track/5Q7ayTarb9Tpmkik5cVMug
+The Fate of Ophelia — Taylor Swift | https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W
+תפוחים ותמרים — Rami Kleinstein, Hamoatza | https://open.spotify.com/track/3DHZLmyvG9oaA9SVh7ezcj
+קאט לדבר הבא — נדב חנציס | https://open.spotify.com/track/4Nx17F3hhny6jw0CMOUQ65
+יום שישי — Benzin | https://open.spotify.com/track/2FSBbbVSOernxzABZDq3Na
+איך שהיא רוקדת — Eden Hason, Ofek Adanek, Agam Buhbut | https://open.spotify.com/track/7rsFhMtLmAIc9ylVXaspcY
+Memories — Maroon 5 | https://open.spotify.com/track/4cktbXiXOapiLBMprHFErI
+השקט שנשאר — Shiri Maimon | https://open.spotify.com/track/0FLFEa0I3hiNAEomZrVkW4
+I Won't Let The Sun Go Down On Me — Nik Kershaw | https://open.spotify.com/track/65YtzNpiPhGVzg6GPzkotn
+Speedy Gonzales — Pat Boone | https://open.spotify.com/track/3TmnUIbelFiDzrhZqavHU0
+Oops!...I Did It Again — Britney Spears | https://open.spotify.com/track/6naxalmIoLFWR0siv8dnQQ
+Boulevard of Broken Dreams — Green Day | https://open.spotify.com/track/5GorCbAP4aL0EJ16frG2hd
+Halo — Beyoncé | https://open.spotify.com/track/2MfOcbtgz2yTsiznFmVZUN
+עץ האלון — Yehoram Gaon | https://open.spotify.com/track/6Mv0zK8gY1aId7kLbU2syO
+הללויה — חלב ודבש, Gali Atari | https://open.spotify.com/track/557ZG0nAvOppPxR3e1DP42
+נתתי לה חיי — Kaveret | https://open.spotify.com/track/3EH0Axw8kS7AZXToL6xAP3
+Stolen Dance — Milky Chance | https://open.spotify.com/track/34xGLuxM0rkxhCVyMSqwJO
 </textarea>
         <div class="actions">
           <button type="button" id="load-playlist" class="secondary">Load playlist</button>
@@ -166,6 +195,11 @@ Recuérdame — Pablo Alborán | https://open.spotify.com/track/5UEtsmhfAtUb1KmP
         <p id="playlist-status" class="muted" role="status"></p>
         <label for="queue-tracks" class="track-picker-label">Jump to track</label>
         <select id="queue-tracks" disabled></select>
+      </details>
+      <details id="words-editor" class="panel playlist-editor">
+        <summary>Words</summary>
+        <label for="word-list">Comma-separated words</label>
+        <textarea id="word-list" rows="3" dir="auto" spellcheck="false" placeholder="home, חופש, sea"></textarea>
       </details>
     </div>
   </main>

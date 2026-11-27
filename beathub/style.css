@@ -91,19 +91,71 @@ body.playlist-page { container-type: inline-size; }
   min-block-size: 100vh;
   min-block-size: 100dvh;
 }
-.playlist-countdown {
-  display: grid;
-  place-items: center;
+.playlist-round {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 5vw, 72px);
   inline-size: 100%;
   inline-size: 100cqw;
   min-block-size: inherit;
+  padding-inline: clamp(18px, 4vw, 64px);
 }
+.playlist-countdown { flex: 0 0 auto; }
 .playlist-countdown #clock {
+  display: block;
   font-size: min(85vw, 75vh);
   font-size: min(85vw, 75dvh);
   line-height: 1;
   letter-spacing: 0;
 }
+.playlist-round:has(.round-word:not([hidden])) #clock {
+  font-size: min(53vw, 65vh);
+  font-size: min(53vw, 65dvh);
+}
+.round-word {
+  min-inline-size: 0;
+  max-inline-size: min(50vw, 46rem);
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(2rem, 10vw, 9rem);
+  font-weight: 750;
+  line-height: 1.09;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.round-vinyl {
+  position: relative;
+  flex: 0 0 auto;
+  inline-size: min(40vw, 58vh);
+  inline-size: min(40vw, 58dvh);
+  aspect-ratio: 1;
+  border: 1px solid #777064;
+  border-radius: 50%;
+  background:
+    conic-gradient(from 26deg, transparent, #a39a813d 16%, transparent 34%, #c0b39936 62%, transparent 76%),
+    repeating-radial-gradient(circle, #10100f 0 3px, #393831 4px, #171715 5px 7px);
+  box-shadow: 0 18px 70px #0007;
+  animation: vinyl-spin 2.9s linear infinite;
+}
+.round-vinyl::after {
+  position: absolute;
+  inset: 33%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #151511 0 7%, transparent 8%),
+    conic-gradient(from 30deg, #f7d447 0 73%, #bb811d 73% 89%, #f7d447 89%);
+  content: "";
+}
+.playlist-round:has(.round-word[hidden]) .round-vinyl {
+  inline-size: min(73vw, 61vh);
+  inline-size: min(73vw, 61dvh);
+}
+@keyframes vinyl-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .round-vinyl { animation: none; }
+}
+.playlist-editor #word-list { min-height: 88px; margin-bottom: 0; }
 .playlist-editor { margin-top: 0; color: var(--ink); }
 .playlist-editor summary { font-size: 1.1rem; font-weight: 650; }
 .playlist-editor[open] summary { margin-bottom: 16px; }
