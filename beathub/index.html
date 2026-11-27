@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
-  <link rel="stylesheet" href="./style.css?v=3">
-  <script type="module" src="./playlist.mjs?v=2"></script>
+  <link rel="stylesheet" href="./style.css?v=4">
+  <script type="module" src="./playlist.mjs?v=3"></script>
 </head>
 <body>
   <main class="shell">
@@ -26,9 +26,7 @@
           <span id="clock" aria-hidden="true">0:05</span>
           <span id="phase">Player opens after the countdown</span>
         </div>
-        <iframe id="track-player" class="playlist-embed" title="Spotify track player"
-          width="100%" height="152" allowfullscreen
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" hidden></iframe>
+        <div id="track-player" class="playlist-embed" hidden></div>
         <div class="actions">
           <button type="button" id="previous-track" class="secondary" disabled>Previous</button>
           <button type="button" id="next-track" class="primary" disabled>Start</button>

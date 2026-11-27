@@ -36,6 +36,14 @@ const next = document.getElementById('next-track');
 let queue = [];
 let currentIndex = null;
 let countdownTimer;
+let iframeApi;
+let activeEmbed;
+
+window.onSpotifyIframeApiReady = api => { iframeApi = api; };
+const spotifyScript = document.createElement('script');
+spotifyScript.src = 'https://open.spotify.com/embed/iframe-api/v1';
+spotifyScript.async = true;
+document.head.append(spotifyScript);
 
 try {
   const saved = localStorage.getItem(storageKey);
@@ -49,8 +57,56 @@ function hidePlayer() {
   countdownTimer = undefined;
   countdown.hidden = true;
   player.hidden = true;
-  player.removeAttribute('src');
-  player.title = 'Spotify track player';
+  const previousEmbed = activeEmbed;
+  activeEmbed = undefined;
+  previousEmbed?.controller?.destroy();
+  player.replaceChildren();
+}
+
+function tryAutoplay(embed) {
+  if (embed !== activeEmbed || player.hidden || !embed.ready || embed.playRequested) return;
+  embed.playRequested = true;
+  embed.controller.play();
+}
+
+function cueEmbed(embed) {
+  if (!iframeApi || embed.mount) return;
+  const mount = document.createElement('div');
+  embed.mount = mount;
+  player.replaceChildren(mount);
+  try {
+    iframeApi.createController(mount, { width: '100%', height: 152, uri: 'spotify:track:' + embed.track.id }, controller => {
+      if (embed !== activeEmbed) {
+        controller.destroy();
+        return;
+      }
+
+      embed.controller = controller;
+      controller.addListener('ready', () => {
+        embed.ready = true;
+        tryAutoplay(embed);
+      });
+    });
+  } catch {
+    embed.mount = undefined;
+    player.replaceChildren();
+  }
+}
+
+function revealEmbed(embed) {
+  cueEmbed(embed);
+  if (!embed.mount) {
+    const frame = document.createElement('iframe');
+    frame.src = 'https://open.spotify.com/embed/track/' + embed.track.id;
+    frame.title = embed.track.label ? 'Spotify player for ' + embed.track.label : 'Spotify track player';
+    frame.width = '100%';
+    frame.height = '152';
+    frame.allowFullscreen = true;
+    frame.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+    player.replaceChildren(frame);
+  }
+  player.hidden = false;
+  tryAutoplay(embed);
 }
 
 function updateControls() {
@@ -78,6 +134,9 @@ function startTrack(index) {
   editor.open = false;
   countdown.hidden = false;
   const deadline = performance.now() + delayMilliseconds;
+  const embed = { track };
+  activeEmbed = embed;
+  cueEmbed(embed);
 
   function tick() {
     const remaining = deadline - performance.now();
@@ -90,10 +149,8 @@ function startTrack(index) {
 
     countdownTimer = undefined;
     countdown.hidden = true;
-    player.title = track.label ? 'Spotify player for ' + track.label : 'Spotify track player';
-    player.src = 'https://open.spotify.com/embed/track/' + track.id;
-    player.hidden = false;
     updateControls();
+    revealEmbed(embed);
   }
 
   tick();

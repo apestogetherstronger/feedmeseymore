@@ -87,7 +87,8 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .playlist-editor summary { font-size: 1.1rem; font-weight: 650; }
 .playlist-editor[open] summary { margin-bottom: 16px; }
 .track-picker-label { margin-top: 17px; }
-.playlist-embed { display: block; margin-bottom: 16px; border: 0; border-radius: 12px; }
+.playlist-embed { margin-bottom: 16px; }
+.playlist-embed iframe { display: block; width: 100%; border: 0; border-radius: 12px; }
 .playlist-editor #playlist-help { margin: 0 0 12px; }
 .playlist-editor textarea {
   display: block;

@@ -1,6 +1,6 @@
 # BeatHub
 
-The main page plays Spotify tracks in a single embedded player. Paste links or `spotify:track:` URIs into **Base playlist** and click **Load playlist** to use that order, or **Shuffle** to randomize the playback queue. Click **Start**, **Previous**, or **Next track** to show a five-second countdown before the embedded player appears. Then use Spotify’s **Play** control. The base playlist and track picker are collapsed below the player. The page saves the base list locally when you load or shuffle it. It supports individual track links rather than expanding a Spotify playlist link.
+The main page plays Spotify tracks in a single embedded player. Paste links or `spotify:track:` URIs into **Base playlist** and click **Load playlist** to use that order, or **Shuffle** to randomize the playback queue. Click **Start**, **Previous**, or **Next track** to show a five-second countdown before the embedded player appears. BeatHub asks Spotify to start playback after the reveal. If your browser blocks automatic playback, click Spotify’s **Play** control. The base playlist and track picker are collapsed below the player. The page saves the base list locally when you load or shuffle it. It supports individual track links rather than expanding a Spotify playlist link.
 
 The starter list contains 120 tracks sampled across six genres from the [TidyTuesday Spotify track catalog](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-01-21).
 
