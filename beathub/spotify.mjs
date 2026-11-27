@@ -117,8 +117,7 @@ async function api(path, options = {}, token) {
     const details = [body?.error?.message, body?.error?.reason]
       .filter(detail => typeof detail === 'string' && detail.trim() && !/^forbidden$/i.test(detail.trim()))
       .join(' · ');
-    const operation = url.pathname === '/v1/me' ? 'account access'
-      : url.pathname === '/v1/me/playlists' ? 'playlist list access'
+    const operation = url.pathname === '/v1/me/playlists' ? 'playlist list access'
       : url.pathname.startsWith('/v1/playlists/') ? 'access to this playlist'
       : 'playback control';
     throw new Error('Spotify denied ' + operation + ' (403). ' +
@@ -140,8 +139,9 @@ async function list(path) {
 }
 
 export async function playlists() {
-  const [profile, result] = await Promise.all([api('me'), list('me/playlists?limit=50')]);
-  return result.filter(item => item.owner?.id === profile.id || item.collaborative);
+  const result = await list('me/playlists?limit=50');
+  // Spotify includes the items summary only for playlists this app can read.
+  return result.filter(playlist => playlist.items != null);
 }
 
 export async function tracks(playlistId) {
