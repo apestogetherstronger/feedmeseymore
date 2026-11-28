@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
-  <link rel="stylesheet" href="./style.css?v=7">
-  <script type="module" src="./playlist.mjs?v=6"></script>
+  <link rel="stylesheet" href="./style.css?v=8">
+  <script type="module" src="./playlist.mjs?v=7"></script>
 </head>
 <body class="playlist-page">
   <main class="shell">
@@ -22,6 +22,7 @@
           <h2 id="player-title">Player</h2>
           <span id="queue-position" class="muted" role="status">No tracks loaded</span>
         </div>
+        <p id="player-release" class="track-release" hidden></p>
         <div id="track-player" class="playlist-embed" hidden></div>
         <div class="actions">
           <button type="button" id="previous-track" class="secondary" disabled>Previous</button>
@@ -31,17 +32,30 @@
       </section>
       <div id="playlist-space" class="playlist-space">
         <div id="round-display" class="playlist-round" hidden>
-          <div id="track-countdown" class="playlist-countdown" role="timer" aria-label="Seconds until playback" hidden>
-            <span id="clock">5</span>
+          <div class="round-row">
+            <div id="track-countdown" class="playlist-countdown" role="timer" aria-label="Seconds until playback" hidden>
+              <span id="clock">5</span>
+            </div>
+            <div id="round-vinyl" class="round-vinyl" aria-hidden="true" hidden></div>
+            <div id="round-prompt" class="round-prompt" hidden>
+              <p id="round-word" class="round-word" dir="auto" role="status"></p>
+              <ol id="word-playlist" class="word-playlist" aria-label="Saved songs for this word" hidden></ol>
+            </div>
           </div>
-          <div id="round-vinyl" class="round-vinyl" aria-hidden="true" hidden></div>
-          <p id="round-word" class="round-word" dir="auto" role="status" hidden></p>
+          <div id="round-playback" class="round-playback" hidden>
+            <p id="round-release" class="track-release"></p>
+            <div id="word-actions" class="actions" hidden>
+              <button type="button" id="keep-track" class="primary">Keep</button>
+              <button type="button" id="remove-track" class="secondary">Remove</button>
+            </div>
+            <p id="word-save-status" class="word-save-status" role="status" hidden></p>
+          </div>
         </div>
       </div>
       <details id="playlist-editor" class="panel playlist-editor">
         <summary>Base playlist</summary>
         <label for="base-playlist">Spotify tracks</label>
-        <p id="playlist-help">Paste Spotify track links or URIs, one per line.</p>
+        <p id="playlist-help">Paste one Spotify track link or URI per line. For your own tracks, you can add a label such as <b>Song — Artist |</b> before the link and an optional date such as <b>| 1998</b> after it.</p>
         <textarea id="base-playlist" aria-describedby="playlist-help" rows="12" spellcheck="false" wrap="off">
 Patient Zero — Taylor Swift | https://open.spotify.com/track/11hcBLPtbMp4aQI6zGQLub
 פתאום עכשיו פתאום היום — Shlomo Artzi | https://open.spotify.com/track/5qR6DAU5mUa6lqT2dN36LJ

@@ -1,4 +1,5 @@
 import { delayMilliseconds, shuffled } from './queue.mjs';
+import { completeTrackInfo, formatReleaseDate, parseReleaseDate, trackInfo } from './track-info.mjs?v=1';
 
 const trackReference = /(?:https?:\/\/open\.spotify\.com\/(?:intl-[a-z0-9-]+\/)?(?:embed\/)?track\/|spotify:track:)([a-z0-9]{22})(?![a-z0-9])/gi;
 
@@ -15,10 +16,13 @@ export function parsePlaylist(text) {
     }
     const prefix = line.slice(0, links[0].index).trim();
     const label = links.length === 1 && prefix.endsWith('|') ? prefix.slice(0, -1).trim() : '';
+    const date = links.length === 1
+      ? parseReleaseDate(line.slice(links[0].index + links[0][0].length).match(/\|\s*([^|]+)$/)?.[1].trim())
+      : '';
     for (const [index, link] of links.entries()) {
       const start = index === 0 ? 0 : link.index;
       const trackText = links.length === 1 ? line : line.slice(start, links[index + 1]?.index).trimEnd();
-      tracks.push({ id: link[1], label, text: trackText });
+      tracks.push({ id: link[1], label, date, text: trackText });
       lines.push(null);
     }
   }
@@ -27,6 +31,7 @@ export function parsePlaylist(text) {
 
 const storageKey = 'beathub.basePlaylist';
 const wordsStorageKey = 'beathub.words';
+const wordPlaylistsKey = 'beathub.wordPlaylists';
 const input = document.getElementById('base-playlist');
 const load = document.getElementById('load-playlist');
 const shuffle = document.getElementById('shuffle-playlist');
@@ -38,7 +43,16 @@ const space = document.getElementById('playlist-space');
 const wordsEditor = document.getElementById('words-editor');
 const wordList = document.getElementById('word-list');
 const roundDisplay = document.getElementById('round-display');
+const roundPrompt = document.getElementById('round-prompt');
 const roundWord = document.getElementById('round-word');
+const wordPlaylist = document.getElementById('word-playlist');
+const roundPlayback = document.getElementById('round-playback');
+const roundRelease = document.getElementById('round-release');
+const playerRelease = document.getElementById('player-release');
+const wordActions = document.getElementById('word-actions');
+const keepTrack = document.getElementById('keep-track');
+const removeTrack = document.getElementById('remove-track');
+const wordSaveStatus = document.getElementById('word-save-status');
 const vinyl = document.getElementById('round-vinyl');
 const countdown = document.getElementById('track-countdown');
 const clock = document.getElementById('clock');
@@ -52,6 +66,7 @@ let wordIndex = 0;
 let countdownTimer;
 let iframeApi;
 let activeEmbed;
+let wordPlaylists = new Map();
 
 window.onSpotifyIframeApiReady = api => { iframeApi = api; };
 const spotifyScript = document.createElement('script');
@@ -73,6 +88,7 @@ try {
   const saved = localStorage.getItem(storageKey);
   if (saved !== null && playlistSignature(saved) !== '10648:1720190064') input.value = saved;
   wordList.value = localStorage.getItem(wordsStorageKey) ?? '';
+  wordPlaylists = new Map(JSON.parse(localStorage.getItem(wordPlaylistsKey) ?? '[]'));
 } catch {
   // The player also works when the browser disallows persistent storage.
 }
@@ -83,12 +99,85 @@ function hidePlayer() {
   roundDisplay.hidden = true;
   countdown.hidden = true;
   vinyl.hidden = true;
+  roundPlayback.hidden = true;
+  playerRelease.hidden = true;
+  wordSaveStatus.hidden = true;
   space.classList.remove('playlist-space-active');
   player.hidden = true;
   const previousEmbed = activeEmbed;
   activeEmbed = undefined;
   previousEmbed?.controller?.destroy();
   player.replaceChildren();
+}
+
+function showRelease(date) {
+  const text = date ? 'Released ' + formatReleaseDate(date) : 'Release date unavailable';
+  roundRelease.textContent = text;
+  playerRelease.textContent = text;
+}
+
+function renderWordPlaylist(embed) {
+  const entries = wordPlaylists.get(embed.word) ?? [];
+  const kept = entries.some(track => track.id === embed.track.id);
+  keepTrack.disabled = kept;
+  keepTrack.textContent = kept ? 'Kept' : 'Keep';
+  removeTrack.disabled = !kept;
+  const rows = document.createDocumentFragment();
+  const sorted = [...entries].sort((first, second) =>
+    (first.date || '9999').localeCompare(second.date || '9999')
+    || first.label.localeCompare(second.label));
+  for (const track of sorted) {
+    const row = document.createElement('li');
+    const title = document.createElement('a');
+    title.href = 'https://open.spotify.com/track/' + track.id;
+    title.target = '_blank';
+    title.rel = 'noopener';
+    title.dir = 'auto';
+    title.textContent = track.label || 'Spotify track';
+    const year = document.createElement('span');
+    year.className = 'saved-release';
+    year.textContent = track.date.slice(0, 4) || 'Year unknown';
+    row.append(title, year);
+    rows.append(row);
+  }
+  wordPlaylist.replaceChildren(rows);
+  wordPlaylist.hidden = !entries.length;
+}
+
+function persistWordPlaylist(word, entries) {
+  if (entries.length) wordPlaylists.set(word, entries);
+  else wordPlaylists.delete(word);
+  try {
+    localStorage.setItem(wordPlaylistsKey, JSON.stringify([...wordPlaylists]));
+    wordSaveStatus.hidden = true;
+  } catch {
+    wordSaveStatus.textContent = 'This browser could only save the playlist for this session.';
+    wordSaveStatus.hidden = false;
+  }
+}
+
+function saveRoundTrack(keep) {
+  const embed = activeEmbed;
+  if (!embed?.word || roundPlayback.hidden) return;
+  const otherTracks = (wordPlaylists.get(embed.word) ?? []).filter(track => track.id !== embed.track.id);
+  persistWordPlaylist(embed.word, keep ? [...otherTracks, embed.info] : otherTracks);
+  renderWordPlaylist(embed);
+  // Keep keyboard focus in the round when the pressed control becomes disabled.
+  (keep ? removeTrack : keepTrack).focus();
+}
+
+async function resolveRoundTrack(embed) {
+  const info = await completeTrackInfo(embed.info);
+  if (info.label === embed.info.label && info.date === embed.info.date) return;
+  embed.info = info;
+  const entries = wordPlaylists.get(embed.word);
+  if (entries?.some(track => track.id === info.id)) {
+    persistWordPlaylist(embed.word, entries.map(track => track.id === info.id ? info : track));
+  }
+  if (embed === activeEmbed) {
+    showRelease(info.date);
+    renderWordPlaylist(embed);
+  }
 }
 
 function tryAutoplay(embed) {
@@ -165,13 +254,18 @@ function startTrack(index) {
   const word = words[wordIndex] ?? '';
   wordIndex = words.length ? (wordIndex + 1) % words.length : 0;
   roundWord.textContent = word;
-  roundWord.hidden = !word;
+  roundPrompt.hidden = !word;
+  wordActions.hidden = !word;
   space.classList.add('playlist-space-active');
   roundDisplay.hidden = false;
   countdown.hidden = false;
   const deadline = performance.now() + delayMilliseconds;
-  const embed = { track };
+  const info = trackInfo(track);
+  const embed = { track, word, info };
   activeEmbed = embed;
+  renderWordPlaylist(embed);
+  showRelease(info.date);
+  if (!info.date || !info.label) resolveRoundTrack(embed);
   cueEmbed(embed);
 
   function tick() {
@@ -187,6 +281,8 @@ function startTrack(index) {
     countdownTimer = undefined;
     countdown.hidden = true;
     vinyl.hidden = false;
+    roundPlayback.hidden = false;
+    playerRelease.hidden = false;
     updateControls();
     revealEmbed(embed);
     // Revealing the player adds height above the space.
@@ -249,6 +345,17 @@ shuffle.addEventListener('click', () => applyPlaylist(true, true));
 chooser.addEventListener('change', () => startTrack(chooser.selectedIndex));
 previous.addEventListener('click', () => startTrack(currentIndex - 1));
 next.addEventListener('click', () => startTrack(currentIndex === null ? 0 : currentIndex + 1));
+keepTrack.addEventListener('click', () => saveRoundTrack(true));
+removeTrack.addEventListener('click', () => saveRoundTrack(false));
+window.addEventListener('storage', event => {
+  if (event.key !== wordPlaylistsKey) return;
+  try {
+    wordPlaylists = new Map(JSON.parse(event.newValue ?? '[]'));
+    if (activeEmbed) renderWordPlaylist(activeEmbed);
+  } catch {
+    // Leave the current playlists usable if storage data is malformed.
+  }
+});
 input.addEventListener('input', () => {
   status.textContent = 'Load or shuffle to apply your edits.';
 });
