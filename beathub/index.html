@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
-  <link rel="stylesheet" href="./style.css?v=10">
-  <script type="module" src="./playlist.mjs?v=9"></script>
+  <link rel="stylesheet" href="./style.css?v=11">
+  <script type="module" src="./playlist.mjs?v=10"></script>
 </head>
 <body class="playlist-page">
   <main class="shell">
@@ -219,7 +219,23 @@ Stolen Dance — Milky Chance | https://open.spotify.com/track/34xGLuxM0rkxhCVyM
         <label for="word-list">Comma-separated words</label>
         <textarea id="word-list" rows="3" dir="auto" spellcheck="false" placeholder="home, חופש, sea"></textarea>
       </details>
+      <footer class="playlist-footer">
+        <button type="button" id="clear-playlist" class="secondary">Clear Playlist</button>
+        <div id="clear-status" class="muted" role="status"></div>
+      </footer>
     </div>
   </main>
+  <dialog id="clear-dialog" class="clear-dialog panel" aria-labelledby="clear-title" aria-describedby="clear-description">
+    <form id="clear-form">
+      <h2 id="clear-title">Clear Playlist</h2>
+      <p id="clear-description">This removes every song from the selection below.</p>
+      <label for="clear-target">Playlist to clear</label>
+      <select id="clear-target" required></select>
+      <div class="actions">
+        <button type="button" id="cancel-clear" class="secondary">Cancel</button>
+        <button type="submit" id="confirm-clear" class="secondary" disabled>Clear selected playlist</button>
+      </div>
+    </form>
+  </dialog>
 </body>
 </html>

@@ -8,6 +8,8 @@ The release date appears above the Spotify player when the countdown ends. **Kee
 
 The heart button saves the song to the active word's playlist and marks it with a heart. Tap either the filled button or the heart next to a saved song to clear the mark. To save a copy in another word's playlist, select the word from **Choose another word** and click **Add**. Each playlist has its own heart marks.
 
+Use **Clear Playlist** at the bottom of the page to empty the base playlist, a specific word's playlist, or all word playlists. Choose a playlist in the dialog and confirm. The words stay available for future rounds.
+
 Release dates for the starter playlist come from the Spotify catalog and historical release records. For a custom entry, use `Song — Artist | Spotify track link | YYYY-MM-DD` to supply a date. A year or year and month also work. If you provide a song and artist without a date, BeatHub looks for a matching catalog entry. Songs with unknown dates appear at the end of the list.
 
 ## Clip player

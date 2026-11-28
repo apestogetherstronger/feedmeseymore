@@ -228,6 +228,15 @@ body.playlist-page { container-type: inline-size; }
   vertical-align: middle;
 }
 .saved-heart:hover { color: #ffe1e6; }
+.playlist-footer .muted:not(:empty) { margin-block-start: 8px; }
+.clear-dialog {
+  inline-size: min(calc(100% - 30px), 24rem);
+  color: var(--ink);
+}
+.clear-dialog::backdrop { background: #0009; }
+.clear-dialog p { margin-block: 0 14px; }
+.clear-dialog .actions { justify-content: flex-end; margin-block-start: 16px; }
+.clear-dialog button[type="submit"] { color: #ffb8a8; }
 .playlist-editor #word-list { min-height: 88px; margin-bottom: 0; }
 .playlist-editor { margin-top: 0; color: var(--ink); }
 .playlist-editor summary { font-size: 1.1rem; font-weight: 650; }

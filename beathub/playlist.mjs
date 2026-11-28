@@ -55,6 +55,13 @@ const addToWord = document.getElementById('add-to-word');
 const destinationWord = document.getElementById('destination-word');
 const addTrack = document.getElementById('add-track');
 const wordSaveStatus = document.getElementById('word-save-status');
+const clearButton = document.getElementById('clear-playlist');
+const clearStatus = document.getElementById('clear-status');
+const clearDialog = document.getElementById('clear-dialog');
+const clearForm = document.getElementById('clear-form');
+const clearTarget = document.getElementById('clear-target');
+const cancelClear = document.getElementById('cancel-clear');
+const confirmClear = document.getElementById('confirm-clear');
 const vinyl = document.getElementById('round-vinyl');
 const countdown = document.getElementById('track-countdown');
 const clock = document.getElementById('clock');
@@ -192,8 +199,10 @@ function persistWordPlaylists(message) {
   try {
     localStorage.setItem(wordPlaylistsKey, JSON.stringify([...wordPlaylists]));
     if (message !== undefined) showWordSaveStatus(message);
+    return true;
   } catch {
     showWordSaveStatus('This browser could only save the playlist for this session.');
+    return false;
   }
 }
 
@@ -236,6 +245,54 @@ function saveToAnotherWord() {
   }
   setWordPlaylist(word, [...entries, embed.info]);
   persistWordPlaylists('Added to ' + word + '.');
+}
+
+function choosePlaylistToClear() {
+  const options = [new Option('Choose a playlist', '')];
+  if (queue.length || input.value.trim()) {
+    options.push(new Option('Base playlist', 'base'));
+  }
+  if (wordPlaylists.size > 1) {
+    options.push(new Option('All word playlists', 'all-words'));
+  }
+  for (const word of [...wordPlaylists.keys()].sort((first, second) => first.localeCompare(second))) {
+    options.push(new Option('Word: ' + word, 'word:' + word));
+  }
+  if (options.length === 1) {
+    clearStatus.textContent = 'There are no playlists with songs to clear.';
+    return;
+  }
+  clearStatus.textContent = '';
+  clearTarget.replaceChildren(...options);
+  confirmClear.disabled = true;
+  clearDialog.showModal();
+  clearTarget.focus();
+}
+
+function clearSelectedPlaylist(event) {
+  event.preventDefault();
+  const target = clearTarget.value;
+  if (!target) return;
+  let message;
+  let saved;
+  if (target === 'base') {
+    input.value = '';
+    saved = applyPlaylist(false, true);
+    message = 'Base playlist cleared';
+  } else {
+    if (target === 'all-words') {
+      wordPlaylists.clear();
+      message = 'All word playlists cleared';
+    } else {
+      const word = target.slice('word:'.length);
+      wordPlaylists.delete(word);
+      message = 'Playlist cleared for ' + word;
+    }
+    saved = persistWordPlaylists('');
+    if (activeEmbed) renderWordPlaylist(activeEmbed);
+  }
+  clearDialog.close();
+  clearStatus.textContent = message + (saved ? '.' : ' for this session.');
 }
 
 async function resolveRoundTrack(embed) {
@@ -405,14 +462,17 @@ function applyPlaylist(shouldShuffle = false, save = false) {
     }
   }
 
+  let saved = false;
   if (save) {
     try {
       localStorage.setItem(storageKey, input.value);
+      saved = true;
     } catch {
       messages.push('This browser could not save your base playlist.');
     }
   }
   status.textContent = messages.join(' ');
+  return saved;
 }
 
 load.addEventListener('click', () => applyPlaylist(false, true));
@@ -428,6 +488,12 @@ destinationWord.addEventListener('change', () => {
   showWordSaveStatus('');
 });
 addTrack.addEventListener('click', saveToAnotherWord);
+clearButton.addEventListener('click', choosePlaylistToClear);
+clearTarget.addEventListener('change', () => {
+  confirmClear.disabled = !clearTarget.value;
+});
+cancelClear.addEventListener('click', () => clearDialog.close());
+clearForm.addEventListener('submit', clearSelectedPlaylist);
 window.addEventListener('storage', event => {
   if (event.key !== wordPlaylistsKey) return;
   try {
