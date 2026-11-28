@@ -47,9 +47,7 @@ const roundPrompt = document.getElementById('round-prompt');
 const roundWord = document.getElementById('round-word');
 const wordPlaylist = document.getElementById('word-playlist');
 const roundPlayback = document.getElementById('round-playback');
-const roundRelease = document.getElementById('round-release');
 const playerRelease = document.getElementById('player-release');
-const wordActions = document.getElementById('word-actions');
 const keepTrack = document.getElementById('keep-track');
 const removeTrack = document.getElementById('remove-track');
 const wordSaveStatus = document.getElementById('word-save-status');
@@ -111,9 +109,7 @@ function hidePlayer() {
 }
 
 function showRelease(date) {
-  const text = date ? 'Released ' + formatReleaseDate(date) : 'Release date unavailable';
-  roundRelease.textContent = text;
-  playerRelease.textContent = text;
+  playerRelease.textContent = date ? 'Released ' + formatReleaseDate(date) : 'Release date unavailable';
 }
 
 function renderWordPlaylist(embed) {
@@ -134,10 +130,13 @@ function renderWordPlaylist(embed) {
     title.rel = 'noopener';
     title.dir = 'auto';
     title.textContent = track.label || 'Spotify track';
-    const year = document.createElement('span');
-    year.className = 'saved-release';
-    year.textContent = track.date.slice(0, 4) || 'Year unknown';
-    row.append(title, year);
+    row.append(title);
+    if (track.date) {
+      const year = document.createElement('span');
+      year.className = 'saved-release';
+      year.textContent = '(' + track.date.slice(0, 4) + ')';
+      row.append(' ', year);
+    }
     rows.append(row);
   }
   wordPlaylist.replaceChildren(rows);
@@ -255,7 +254,6 @@ function startTrack(index) {
   wordIndex = words.length ? (wordIndex + 1) % words.length : 0;
   roundWord.textContent = word;
   roundPrompt.hidden = !word;
-  wordActions.hidden = !word;
   space.classList.add('playlist-space-active');
   roundDisplay.hidden = false;
   countdown.hidden = false;
@@ -281,7 +279,7 @@ function startTrack(index) {
     countdownTimer = undefined;
     countdown.hidden = true;
     vinyl.hidden = false;
-    roundPlayback.hidden = false;
+    roundPlayback.hidden = !word;
     playerRelease.hidden = false;
     updateControls();
     revealEmbed(embed);
