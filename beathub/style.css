@@ -168,7 +168,22 @@ body.playlist-page { container-type: inline-size; }
   display: grid;
   justify-items: center;
   gap: 10px;
+  max-inline-size: 100%;
   text-align: center;
+}
+.round-playback > .actions { justify-content: center; }
+.heart-track {
+  min-inline-size: 44px;
+  padding: 0 10px;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.heart-track[aria-pressed="true"], .saved-heart { color: #ffa0ae; }
+.add-to-word {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 9px;
+  inline-size: min(100%, 21rem);
 }
 .track-release {
   color: var(--muted);
@@ -202,6 +217,17 @@ body.playlist-page { container-type: inline-size; }
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+.saved-heart {
+  inline-size: 36px;
+  min-block-size: 32px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  font-size: 1.13rem;
+  line-height: 1;
+  vertical-align: middle;
+}
+.saved-heart:hover { color: #ffe1e6; }
 .playlist-editor #word-list { min-height: 88px; margin-bottom: 0; }
 .playlist-editor { margin-top: 0; color: var(--ink); }
 .playlist-editor summary { font-size: 1.1rem; font-weight: 650; }

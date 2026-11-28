@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
   <title>BeatHub</title>
-  <link rel="stylesheet" href="./style.css?v=9">
-  <script type="module" src="./playlist.mjs?v=8"></script>
+  <link rel="stylesheet" href="./style.css?v=10">
+  <script type="module" src="./playlist.mjs?v=9"></script>
 </head>
 <body class="playlist-page">
   <main class="shell">
@@ -46,6 +46,11 @@
             <div class="actions">
               <button type="button" id="keep-track" class="primary">Keep</button>
               <button type="button" id="remove-track" class="secondary">Remove</button>
+              <button type="button" id="heart-track" class="secondary heart-track" aria-label="Heart current song" aria-pressed="false">♡</button>
+            </div>
+            <div id="add-to-word" class="add-to-word" hidden>
+              <select id="destination-word" aria-label="Add to another word playlist" dir="auto"></select>
+              <button type="button" id="add-track" class="secondary" disabled>Add</button>
             </div>
             <p id="word-save-status" class="word-save-status" role="status" hidden></p>
           </div>

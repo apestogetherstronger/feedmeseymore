@@ -50,6 +50,10 @@ const roundPlayback = document.getElementById('round-playback');
 const playerRelease = document.getElementById('player-release');
 const keepTrack = document.getElementById('keep-track');
 const removeTrack = document.getElementById('remove-track');
+const heartTrack = document.getElementById('heart-track');
+const addToWord = document.getElementById('add-to-word');
+const destinationWord = document.getElementById('destination-word');
+const addTrack = document.getElementById('add-track');
 const wordSaveStatus = document.getElementById('word-save-status');
 const vinyl = document.getElementById('round-vinyl');
 const countdown = document.getElementById('track-countdown');
@@ -112,16 +116,33 @@ function showRelease(date) {
   playerRelease.textContent = date ? 'Released ' + formatReleaseDate(date) : 'Release date unavailable';
 }
 
-function renderWordPlaylist(embed) {
+function configuredWords() {
+  return wordList.value.split(',').map(word => word.trim()).filter(Boolean);
+}
+
+function renderDestinations(word, words) {
+  const others = [...new Set(words)].filter(candidate => candidate !== word);
+  addToWord.hidden = !others.length;
+  destinationWord.replaceChildren(
+    new Option('Choose another word', ''),
+    ...others.map(candidate => new Option(candidate, candidate)),
+  );
+  addTrack.disabled = true;
+}
+
+function renderWordPlaylist(embed, focusTrackId) {
   const entries = wordPlaylists.get(embed.word) ?? [];
-  const kept = entries.some(track => track.id === embed.track.id);
-  keepTrack.disabled = kept;
+  const kept = entries.find(track => track.id === embed.track.id);
+  keepTrack.disabled = Boolean(kept);
   keepTrack.textContent = kept ? 'Kept' : 'Keep';
   removeTrack.disabled = !kept;
+  heartTrack.setAttribute('aria-pressed', String(Boolean(kept?.hearted)));
+  heartTrack.textContent = kept?.hearted ? '♥' : '♡';
   const rows = document.createDocumentFragment();
   const sorted = [...entries].sort((first, second) =>
     (first.date || '9999').localeCompare(second.date || '9999')
     || first.label.localeCompare(second.label));
+  let focusLink;
   for (const track of sorted) {
     const row = document.createElement('li');
     const title = document.createElement('a');
@@ -130,6 +151,7 @@ function renderWordPlaylist(embed) {
     title.rel = 'noopener';
     title.dir = 'auto';
     title.textContent = track.label || 'Spotify track';
+    if (track.id === focusTrackId) focusLink = title;
     row.append(title);
     if (track.date) {
       const year = document.createElement('span');
@@ -137,46 +159,100 @@ function renderWordPlaylist(embed) {
       year.textContent = '(' + track.date.slice(0, 4) + ')';
       row.append(' ', year);
     }
+    if (track.hearted) {
+      const heart = document.createElement('button');
+      heart.type = 'button';
+      heart.className = 'saved-heart';
+      heart.textContent = '♥';
+      heart.setAttribute('aria-label', 'Unheart ' + title.textContent);
+      heart.addEventListener('click', () => {
+        setTrackHeart(embed.word, track, false);
+        renderWordPlaylist(embed, track.id);
+      });
+      row.append(' ', heart);
+    }
     rows.append(row);
   }
   wordPlaylist.replaceChildren(rows);
   wordPlaylist.hidden = !entries.length;
+  focusLink?.focus({ preventScroll: true });
 }
 
-function persistWordPlaylist(word, entries) {
+function setWordPlaylist(word, entries) {
   if (entries.length) wordPlaylists.set(word, entries);
   else wordPlaylists.delete(word);
+}
+
+function showWordSaveStatus(message) {
+  wordSaveStatus.textContent = message;
+  wordSaveStatus.hidden = !message;
+}
+
+function persistWordPlaylists(message) {
   try {
     localStorage.setItem(wordPlaylistsKey, JSON.stringify([...wordPlaylists]));
-    wordSaveStatus.hidden = true;
+    if (message !== undefined) showWordSaveStatus(message);
   } catch {
-    wordSaveStatus.textContent = 'This browser could only save the playlist for this session.';
-    wordSaveStatus.hidden = false;
+    showWordSaveStatus('This browser could only save the playlist for this session.');
   }
 }
 
 function saveRoundTrack(keep) {
   const embed = activeEmbed;
   if (!embed?.word || roundPlayback.hidden) return;
-  const otherTracks = (wordPlaylists.get(embed.word) ?? []).filter(track => track.id !== embed.track.id);
-  persistWordPlaylist(embed.word, keep ? [...otherTracks, embed.info] : otherTracks);
+  const entries = wordPlaylists.get(embed.word) ?? [];
+  const updated = keep ? [...entries, embed.info] : entries.filter(track => track.id !== embed.track.id);
+  setWordPlaylist(embed.word, updated);
+  persistWordPlaylists('');
   renderWordPlaylist(embed);
   // Keep keyboard focus in the round when the pressed control becomes disabled.
   (keep ? removeTrack : keepTrack).focus();
+}
+
+function setTrackHeart(word, track, hearted) {
+  const entries = wordPlaylists.get(word) ?? [];
+  const saved = entries.find(entry => entry.id === track.id);
+  const updated = { ...(saved ?? track), hearted };
+  setWordPlaylist(word, saved ? entries.map(entry => entry === saved ? updated : entry) : [...entries, updated]);
+  persistWordPlaylists('');
+}
+
+function toggleRoundHeart() {
+  const embed = activeEmbed;
+  if (!embed?.word || roundPlayback.hidden) return;
+  const saved = wordPlaylists.get(embed.word)?.find(track => track.id === embed.track.id);
+  setTrackHeart(embed.word, embed.info, !saved?.hearted);
+  renderWordPlaylist(embed);
+}
+
+function saveToAnotherWord() {
+  const embed = activeEmbed;
+  const word = destinationWord.value;
+  if (!embed || roundPlayback.hidden || !word || word === embed.word) return;
+  const entries = wordPlaylists.get(word) ?? [];
+  if (entries.some(track => track.id === embed.track.id)) {
+    showWordSaveStatus('Already in ' + word + '.');
+    return;
+  }
+  setWordPlaylist(word, [...entries, embed.info]);
+  persistWordPlaylists('Added to ' + word + '.');
 }
 
 async function resolveRoundTrack(embed) {
   const info = await completeTrackInfo(embed.info);
   if (info.label === embed.info.label && info.date === embed.info.date) return;
   embed.info = info;
-  const entries = wordPlaylists.get(embed.word);
-  if (entries?.some(track => track.id === info.id)) {
-    persistWordPlaylist(embed.word, entries.map(track => track.id === info.id ? info : track));
+  let filledMissingInfo = false;
+  for (const [word, entries] of wordPlaylists) {
+    if (!entries.some(track => track.id === info.id && (!track.label || !track.date))) continue;
+    setWordPlaylist(word, entries.map(track => track.id === info.id
+      ? { ...track, label: track.label || info.label, date: track.date || info.date }
+      : track));
+    filledMissingInfo = true;
   }
-  if (embed === activeEmbed) {
-    showRelease(info.date);
-    renderWordPlaylist(embed);
-  }
+  if (filledMissingInfo) persistWordPlaylists();
+  if (embed === activeEmbed) showRelease(info.date);
+  if (activeEmbed && (filledMissingInfo || embed === activeEmbed)) renderWordPlaylist(activeEmbed);
 }
 
 function tryAutoplay(embed) {
@@ -249,7 +325,7 @@ function startTrack(index) {
   currentIndex = index;
   editor.open = false;
   wordsEditor.open = false;
-  const words = wordList.value.split(',').map(word => word.trim()).filter(Boolean);
+  const words = configuredWords();
   const word = words[wordIndex] ?? '';
   wordIndex = words.length ? (wordIndex + 1) % words.length : 0;
   roundWord.textContent = word;
@@ -262,6 +338,7 @@ function startTrack(index) {
   const embed = { track, word, info };
   activeEmbed = embed;
   renderWordPlaylist(embed);
+  renderDestinations(word, words);
   showRelease(info.date);
   if (!info.date || !info.label) resolveRoundTrack(embed);
   cueEmbed(embed);
@@ -345,6 +422,12 @@ previous.addEventListener('click', () => startTrack(currentIndex - 1));
 next.addEventListener('click', () => startTrack(currentIndex === null ? 0 : currentIndex + 1));
 keepTrack.addEventListener('click', () => saveRoundTrack(true));
 removeTrack.addEventListener('click', () => saveRoundTrack(false));
+heartTrack.addEventListener('click', toggleRoundHeart);
+destinationWord.addEventListener('change', () => {
+  addTrack.disabled = !destinationWord.value;
+  showWordSaveStatus('');
+});
+addTrack.addEventListener('click', saveToAnotherWord);
 window.addEventListener('storage', event => {
   if (event.key !== wordPlaylistsKey) return;
   try {
@@ -359,6 +442,7 @@ input.addEventListener('input', () => {
 });
 wordList.addEventListener('input', () => {
   wordIndex = 0;
+  if (activeEmbed) renderDestinations(activeEmbed.word, configuredWords());
   try {
     localStorage.setItem(wordsStorageKey, wordList.value);
   } catch {

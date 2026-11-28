@@ -6,6 +6,8 @@ The starter list contains 145 Hebrew and English tracks with top-10 placements o
 
 The release date appears above the Spotify player when the countdown ends. **Keep** adds the current song to the active word's playlist. **Remove** takes that song out of the word's playlist. Each word's list appears below the word, ordered by release date from oldest to newest, with the release year in parentheses next to each title when available. These playlists are saved in the current browser.
 
+The heart button saves the song to the active word's playlist and marks it with a heart. Tap either the filled button or the heart next to a saved song to clear the mark. To save a copy in another word's playlist, select the word from **Choose another word** and click **Add**. Each playlist has its own heart marks.
+
 Release dates for the starter playlist come from the Spotify catalog and historical release records. For a custom entry, use `Song — Artist | Spotify track link | YYYY-MM-DD` to supply a date. A year or year and month also work. If you provide a song and artist without a date, BeatHub looks for a matching catalog entry. Songs with unknown dates appear at the end of the list.
 
 ## Clip player
