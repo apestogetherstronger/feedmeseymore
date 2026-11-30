@@ -1,12 +1,72 @@
 {
-  "updated": "2026-11-26T21:03:11+02:00",
+  "updated": "2026-11-30T23:15:12+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
-      "trello": "https://trello.com/c/eQJ2TDi4"
+      "trello": "https://trello.com/c/eQJ2TDi4/397-replacing-silicon-with-living-brain-cells"
     }
   ],
   "items": [
+    {
+      "title": "The Hacker Who Hunts Predators: Anyone Can Hack You With This Gadget! | Ryan \"0day\" Montgomery",
+      "source": "https://www.youtube.com/watch?v=Uj81Qo15wBc",
+      "trello": "https://trello.com/c/dISHn9nb/402-the-hacker-who-hunts-predators-anyone-can-hack-you-with-this-gadget-ryan-0day-montgomery",
+      "platform": "YouTube",
+      "channel": "The Diary Of A CEO · Ryan Montgomery",
+      "duration": "1:45:12",
+      "type": "WATCH",
+      "hook": "What a short search turned up about the host, and what that illustrates about the data households leave behind.",
+      "published": "2026-11-26",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify",
+      "source": "https://www.youtube.com/watch?v=w0oOxs0WKNk",
+      "trello": "https://trello.com/c/wvi3pBj3/401-jensen-huang-ai-why-founders-are-irreplaceable-tobi-l%C3%BCtke-shopify",
+      "platform": "YouTube",
+      "channel": "David Senra",
+      "duration": "1:09:43",
+      "type": "WATCH",
+      "hook": "What Shopify’s founder learned from reviewing prompts and spending a weekend on internal developer infrastructure.",
+      "published": "2026-11-22",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "מה יש ביהודים שמטריף את העולם?",
+      "source": "https://shomersaf.com/opinions/%d7%9e%d7%94-%d7%99%d7%a9-%d7%91%d7%99%d7%94%d7%95%d7%93%d7%99%d7%9d-%d7%a9%d7%9e%d7%98%d7%a8%d7%99%d7%a3-%d7%90%d7%aa-%d7%94%d7%a2%d7%95%d7%9c%d7%9d/",
+      "trello": "https://trello.com/c/zVHid1nk/400-%D7%9E%D7%94-%D7%99%D7%A9-%D7%91%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D-%D7%A9%D7%9E%D7%98%D7%A8%D7%99%D7%A3-%D7%90%D7%AA-%D7%94%D7%A2%D7%95%D7%9C%D7%9D",
+      "platform": "שומר סף",
+      "channel": "ד״ר ניקולאי נוי טבך",
+      "duration": "5 דקות קריאה לפי האתר.",
+      "type": "READ",
+      "hook": "טבך מציע להבין את עמידותה של האנטישמיות גם דרך העימות עם הרעיון היהודי. בהסתמך על יחזקאל קאופמן, הוא מתאר את המונותאיזם המקראי כמהפכה שהציבה סדר מוסרי מעל הטבע והשליט והטילה אחריות מוסרית על האדם. הוא עוקב אחר המתח בין ייחודו של עם ישראל לבין המסר האוניברסלי שהוא נושא, ומדגיש שרעיונות שמקורם במסורת היהודית המשיכו להשפיע גם כאשר קהילות יהודיות נדחקו לשוליים. בסיום הוא שואל מה משמעות רעיון השליחות היהודית בעידן הריבונות הישראלית, והאם אפשר לעבור מברית גורל לברית ייעוד.",
+      "published": "2026-11-22",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "כלכלת ה-K כבר כאן. ישראל צריכה להחליט באיזה צד היא תהיה",
+      "source": "https://x.com/mikeeisenberg/status/2127093375081873883",
+      "trello": "https://trello.com/c/2mdkx0il/399-%D7%9B%D7%9C%D7%9B%D7%9C%D7%AA-%D7%94-k-%D7%9B%D7%91%D7%A8-%D7%9B%D7%90%D7%9F-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%A6%D7%A8%D7%99%D7%9B%D7%94-%D7%9C%D7%94%D7%97%D7%9C%D7%99%D7%98-%D7%91%D7%90%D7%99%D7%96%D7%94-%D7%A6%D7%93-%D7%94%D7%99%D7%90-%D7%AA%D7%94%D7%99%D7%94",
+      "platform": "X article",
+      "channel": "Michael Eisenberg (@mikeeisenberg)",
+      "duration": "כ־8–10 דקות קריאה (הערכה).",
+      "type": "READ",
+      "hook": "איך ישראל יכולה להפוך את היתרון של חברות זעירות עם סוכני AI להזדמנות כלכלית שגם הציבור הרחב יכול להשתתף בה?",
+      "published": null,
+      "added": "2026-11-29"
+    },
+    {
+      "title": "vMCP inside the software factory",
+      "source": "https://x.com/ZoharEiny/status/2126297831103213585",
+      "trello": "https://trello.com/c/4saxb2hH/398-vmcp-inside-the-software-factory",
+      "platform": "X article",
+      "channel": "Zohar Einy (@zohareiny)",
+      "duration": "~3–4 minutes (estimate).",
+      "type": "READ",
+      "hook": "What changes when each software-factory workflow gets an MCP endpoint with its own tools and argument rules?",
+      "published": null,
+      "added": "2026-11-28"
+    },
     {
       "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
       "source": "https://www.youtube.com/watch?v=9oNvKMd7xJo",
