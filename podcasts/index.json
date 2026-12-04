@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "episodes": {
+    "2mdkx0il": {
+      "fingerprint": "30776fca1accf80308aa630f5a410c9aab69ee114fbcad1707a84499a8e57784",
+      "src": "./podcasts/israel-k-economy.mp3?v=kokoro-1",
+      "seconds": 118,
+      "lang": "en"
+    },
+    "zVHid1nk": {
+      "fingerprint": "2ecf256940477bcd69d45e4c973a8ab80b99964c369333c9dbe05582dedd4b14",
+      "src": "./podcasts/read/zVHid1nk-2ecf25694047.mp3",
+      "seconds": 36,
+      "lang": "en"
+    },
+    "4saxb2hH": {
+      "fingerprint": "8d85ed7d8a89b0e6e1b6a94e1b37a99f3714a6452ac4a48588aee283eb2c2d71",
+      "src": "./podcasts/read/4saxb2hH-8d85ed7d8a89.mp3",
+      "seconds": 32,
+      "lang": "en"
+    },
+    "QqWmWcJc": {
+      "fingerprint": "242b68f750662dc87b3ac08ee945af9b414bd60252e310615cbdfdb5068a6b90",
+      "src": "./podcasts/read/QqWmWcJc-242b68f75066.mp3",
+      "seconds": 30,
+      "lang": "en"
+    },
+    "zeKTrUMD": {
+      "fingerprint": "a456d9eb81b88aa8b0acf26a142487efb61694fd59ba0b586b47d0bece84dad1",
+      "src": "./podcasts/read/zeKTrUMD-a456d9eb81b8.mp3",
+      "seconds": 36,
+      "lang": "en"
+    },
+    "6ooPbVp1": {
+      "fingerprint": "f1739e30a7e8747913da6a247d73a6289173234f7a98b39e2652322fd3f21cfe",
+      "src": "./podcasts/read/6ooPbVp1-f1739e30a7e8.mp3",
+      "seconds": 33,
+      "lang": "en"
+    },
+    "x3vPFafg": {
+      "fingerprint": "8e3e5b06d6a48bb51b30f27bc1a5264f152a3bd4d8a94dded533465bb6778c89",
+      "src": "./podcasts/read/x3vPFafg-8e3e5b06d6a4.mp3",
+      "seconds": 32,
+      "lang": "en"
+    },
+    "zJIq0dvF": {
+      "fingerprint": "761bf812aca99fdb68a26cc986e0b929327d775e78d4b80ccb87f0d7d03d3d4d",
+      "src": "./podcasts/read/zJIq0dvF-761bf812aca9.mp3",
+      "seconds": 33,
+      "lang": "en"
+    },
+    "PPGrr59f": {
+      "fingerprint": "bca0059d597f810354f49577f930a0d6efd8e4d67ca06d7be7530f018306926b",
+      "src": "./podcasts/read/PPGrr59f-bca0059d597f.mp3",
+      "seconds": 33,
+      "lang": "en"
+    },
+    "6wxIoJ4u": {
+      "fingerprint": "29b504c6baf1eaf57f4ebb4eb1c241d0fa9ce9222b3a0237d900b6f66139b973",
+      "src": "./podcasts/read/6wxIoJ4u-29b504c6baf1.mp3",
+      "seconds": 34,
+      "lang": "en"
+    }
+  }
+}
