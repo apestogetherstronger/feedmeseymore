@@ -21,38 +21,14 @@ The page deliberately has no infinite-scroll content generation.
 
 ## Publishing
 
-GitHub Pages should serve the repository root from the `main` branch. The daily curator updates `feed.json`; the UI itself normally does not need rebuilding.
+GitHub Pages serves the repository root from `main`. It hosts the site but does not refresh the feed.
 
 ## Automated feed refresh
 
-Publishing is handled by GitHub Actions via `.github/workflows/feed-refresh.yml`.
-The workflow is scheduled hourly but executes the refresh only at
-`00:00, 04:00, 08:00, 12:00, 16:00, 20:00` in `Asia/Jerusalem`. This
-keeps the schedule correct across Israeli daylight-saving changes. It can also
-be run manually with **Run workflow**.
+A scheduled ChatGPT task checks Trello's Learn · Inbox and the Feedme YouTube playlist every two hours. The Trello automation card defines what to check, how to curate items, and when to publish. Trello remains the source of truth.
 
-The refresh is deterministic and does **not** discover or enrich content. It:
+When verified changes affect the feed, the task rebuilds `feed.json` on the cloud computer, publishes it to `main`, and reads it back to verify. It also maintains audio overviews for the top 10 Read articles, reusing existing audio when the underlying items haven't changed.
 
-1. Checks that the canonical Trello automation card is Active.
-2. Reads open `Learn · Enriched`, `Learn · Recommended`, and `Learn · Inbox`.
-3. Reconciles the complete eligible Trello set into `feed.json` by stable Trello shortlink.
-4. Commits and pushes `feed.json`.
-5. Fetches the published file back from GitHub and verifies it.
-6. Adds one compact line to the dedicated Trello automation log.
+The feed page shows **Last checked** from [`run-status.json`](run-status.json), which is updated even when nothing new is found. Source-by-source results go in the Trello run log.
 
-### Required GitHub Actions secrets
-
-Create these repository secrets under **Settings → Secrets and variables → Actions**:
-
-- `TRELLO_API_KEY`
-- `TRELLO_TOKEN`
-
-No GitHub PAT is required; the workflow uses the built-in `GITHUB_TOKEN` with
-`contents: write`.
-
-The Trello card/list IDs are non-secret environment values in the workflow and
-only need changing if the board structure changes:
-`TRELLO_CANONICAL_CARD_ID`, `TRELLO_ENRICHED_LIST_ID`,
-`TRELLO_RECOMMENDED_LIST_ID`, `TRELLO_INBOX_LIST_ID`, `TRELLO_LOG_CARD_ID`,
-and `TRELLO_LOG_POLICY_CARD_ID`.
-
+The cloud refresh does not use the legacy GitHub Actions refresh or need Trello credentials stored in GitHub.
