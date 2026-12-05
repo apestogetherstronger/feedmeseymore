@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:10:37+02:00",
+  "updated": "2026-12-05T15:19:09+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Why AI Software Factories Fail: Mine Was a Mistake",
+      "source": "https://tej.as/blog/ai-software-factories-were-a-mistake",
+      "trello": "https://trello.com/c/1QllJ0Kh/410-why-ai-software-factories-fail-mine-was-a-mistake",
+      "platform": "Blog",
+      "duration": "9 min",
+      "type": "READ",
+      "hook": "A firsthand postmortem on an AI software factory: Tejas Kumar describes how 65 of 70 in-progress tickets went untouched for at least ten days, and proposes limiting work in progress and requiring human verification before calling work done.",
+      "published": "2026-12-04",
+      "added": "2026-12-05",
+      "channel": "Tejas Kumar"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "source": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "trello": "https://trello.com/c/9FTQnRcI/411-intellectual-debt-after-generative-ai",
+      "platform": "Noema Magazine",
+      "duration": "about 16 min",
+      "type": "READ",
+      "hook": "James O’Sullivan argues that even correct AI-generated work can create intellectual debt when people skip the practice needed to explain, evaluate, and adapt the result.",
+      "published": "2026-12-03",
+      "added": "2026-12-05",
+      "channel": "Noema Magazine | James O’Sullivan"
+    },
     {
       "title": "Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)",
       "source": "https://www.youtube.com/watch?v=IMSYKloMFrE",
