@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:24:14+02:00",
+  "updated": "2026-12-05T11:10:37+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)",
+      "source": "https://www.youtube.com/watch?v=IMSYKloMFrE",
+      "trello": "https://trello.com/c/gtDlmjIT/409-anthropics-engineers-stopped-building-ai-agents-heres-what-they-build-instead",
+      "platform": "YouTube",
+      "duration": "16 min",
+      "type": "WATCH",
+      "hook": "Jay E compares agents with reusable Claude Skills and walks through several ways to create a skill, from writing it by hand to starting with a screen recording.",
+      "published": "2026-11-24",
+      "added": "2026-12-05",
+      "channel": "Jay E | RoboNuggets"
+    },
     {
       "title": "Danny Meyer, Founder of Shake Shack — How to Win, The 4 Quadrants of Performance, and More",
       "source": "https://www.youtube.com/watch?v=9-QoxpY4TeE",
