@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:19:09+02:00",
+  "updated": "2026-12-05T22:51:36+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "How AI is changing software delivery with Atlassian’s Head of Teamwork Lab",
+      "source": "https://www.youtube.com/watch?v=gW9zzYgtJIE",
+      "trello": "https://trello.com/c/KecD9Bgj/412-how-ai-is-changing-software-delivery-with-atlassians-head-of-teamwork-lab",
+      "platform": "YouTube",
+      "duration": "50 min 46 sec.",
+      "type": "WATCH",
+      "hook": "Molly Sands and Eirini Kalliamvakou discuss why cheaper AI-assisted coding can shift the bottleneck to review. They cover clearer specs, where human judgment matters most, and how Atlassian turns two-week experiments into practices other teams can try.",
+      "published": "2026-12-04",
+      "added": "2026-12-05",
+      "channel": "DX | Engineering Enablement by DX"
+    },
     {
       "title": "Why AI Software Factories Fail: Mine Was a Mistake",
       "source": "https://tej.as/blog/ai-software-factories-were-a-mistake",
