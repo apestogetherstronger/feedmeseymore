@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:06:10+02:00",
+  "updated": "2026-12-05T03:24:14+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Danny Meyer, Founder of Shake Shack — How to Win, The 4 Quadrants of Performance, and More",
+      "source": "https://www.youtube.com/watch?v=9-QoxpY4TeE",
+      "trello": "https://trello.com/c/WOIOBrIH/408-danny-meyer-founder-of-shake-shack-how-to-win-the-4-quadrants-of-performance-and-more",
+      "platform": "YouTube",
+      "duration": "1 h 52 min",
+      "type": "WATCH",
+      "hook": "Shake Shack co-founder Danny Meyer talks with Tim Ferriss about building a hospitality business and the four quadrants he uses to think about performance.",
+      "published": "2023-04-06",
+      "added": "2026-12-05",
+      "channel": "Tim Ferriss"
+    },
     {
       "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "source": "https://www.youtube.com/watch?v=69lmLakvDdE",
