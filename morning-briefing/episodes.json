@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "episodes": [
+    {
+      "date": "2026-12-06",
+      "title": "Coalition talks, cryptography, and AKS",
+      "description": "Israel’s coalition negotiations, the weekend’s market moves, and a change to default Ubuntu node pools in Azure Kubernetes Service.",
+      "seconds": 167
+    }
+  ]
+}

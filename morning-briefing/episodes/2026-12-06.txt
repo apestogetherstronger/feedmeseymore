@@ -1,0 +1,24 @@
+Morning Briefing • December 6, 2026
+
+Good morning. This is your December sixth briefing: Israel and world news, finance and tech, and what’s worth doing on the platform engineering side.
+
+First, Israel. The morning brief reported that six lawmakers who broke with Naftali Bennett were joining Gadi Eisenkot’s party, bringing it to twenty-seven seats, level with Likud. The key distinction: matching Likud doesn’t give Eisenkot a majority. There’s been a development since the morning brief: Eisenkot says he’s formed a government and will put it to parliament for approval. The vote is the next thing to watch.
+
+In Gaza, UNICEF says more than forty thousand shelters have been damaged since heavy rains began in November, with more than nine thousand reportedly beyond repair. The flooding is making an already difficult winter worse for displaced families. And in the Gulf, the morning brief flagged conflicting accounts of a U.S. military aircraft crash near the Strait of Hormuz. The cause wasn’t confirmed, so it’s too early to read the crash as a deliberate escalation.
+
+Now to markets. The Nasdaq Composite fell about two point four percent at Friday’s close. Bitcoin was around forty-four thousand dollars in the Sunday morning brief, down roughly a quarter over the preceding week. That’s a snapshot from the brief, not a live quote.
+
+The tech story worth keeping an eye on is cryptography. OpenAI and Anthropic say they independently found weaknesses while testing unreleased models. They haven’t publicly identified exactly what’s affected. For an infrastructure team, the useful step is to map where certificates and encryption are managed, from ingress and load balancers to internal services. That inventory is useful even if the eventual disclosure doesn’t affect your stack.
+
+Finally, DevOps. Microsoft says that when Azure Kubernetes Service moves to Kubernetes one point thirty-eight, node pools using the generic Ubuntu setting will default to Ubuntu twenty-six oh four. If a workload needs twenty-four oh four, Microsoft lists an explicit Ubuntu twenty-four oh four option. I’d check the shared Terraform module first. One implicit default there can affect a lot of clusters. Then test your monitoring and security agents on a canary node pool before rolling the change out more widely. Separately, if you run Azure Arc connected clusters, check your agent versions. Microsoft’s November update removed a compromised root certificate and included other security fixes.
+
+The takeaway: watch the parliamentary vote, treat the market figures as a dated snapshot, and start the platform work with the shared node pool defaults. That’s your briefing.
+
+Sources and verification:
+- Coalition coverage: https://m.aa.com.tr/en/middle-east/6-israeli-lawmakers-join-eisenkots-yashar-party-bringing-it-level-with-netanyahus-likud/4149235
+- AP's later coalition update: https://apnews.com/article/7b8a0feab90305813016c9265ea93165
+- UNICEF on flooding: https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-situation-update-and-humanitarian-response
+- Market and world snapshot: https://argus.yeomniverse.com/en/archive/2026-12-06/
+- OpenAI and Anthropic's joint statement: https://openai.com/index/joint-statement-recent-advances-cryptography/
+- Microsoft AKS release notes: https://github.com/Azure/AKS/releases?after=2021-02-15
+- Microsoft Azure Arc release notes: https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/release-notes
