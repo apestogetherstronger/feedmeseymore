@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:51:36+02:00",
+  "updated": "2026-12-06T11:36:10+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Turn an old Android phone into a home server, no root needed | Open-source Projects",
+      "source": "https://www.opensourceprojects.dev/post/homedroid",
+      "trello": "https://trello.com/c/3AaU7gIc/413-turn-an-old-android-phone-into-a-home-server-no-root-needed-open-source-projects",
+      "platform": "Open-source Projects / GitHub",
+      "duration": "~5 min to skim the project overview (estimate).",
+      "type": "READ",
+      "hook": "Homedroid turns a spare Android device into a small home server without rooting it. Its browser dashboard manages services such as file sharing, Jellyfin and Home Assistant. A useful way to try self-hosting on hardware you already own; the project is in beta.",
+      "published": null,
+      "added": "2026-12-06",
+      "channel": "Homedroid (Sudipta Goswami)"
+    },
     {
       "title": "How AI is changing software delivery with Atlassian’s Head of Teamwork Lab",
       "source": "https://www.youtube.com/watch?v=gW9zzYgtJIE",
