@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:36:10+02:00",
+  "updated": "2026-12-07T02:52:33+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI",
+      "source": "https://arxiv.org/abs/2603.22106",
+      "trello": "https://trello.com/c/KsI2atsz/415-from-technical-debt-to-cognitive-and-intent-debt-rethinking-software-health-in-the-age-of-ai",
+      "platform": "arXiv",
+      "duration": "~15 min to read (10 pages; estimate).",
+      "type": "READ",
+      "hook": "Margaret-Anne Storey distinguishes problems in the code from two risks that AI-assisted development can amplify: teams losing shared understanding, and design rationale or constraints going undocumented. The preprint gives teams a vocabulary for spotting all three before they approve changes.",
+      "published": "2026-03-23",
+      "added": "2026-12-07",
+      "channel": "Margaret-Anne Storey"
+    },
     {
       "title": "Turn an old Android phone into a home server, no root needed | Open-source Projects",
       "source": "https://www.opensourceprojects.dev/post/homedroid",
