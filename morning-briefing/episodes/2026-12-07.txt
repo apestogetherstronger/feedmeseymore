@@ -1,0 +1,121 @@
+Morning Briefing — December 7, 2026
+Israel's confidence vote, Bitcoin's rebound, and testing AI agents
+
+Maya: Good morning. It's Monday, December seventh, twenty twenty-six. I'm Maya. Today: Israel's proposed government still needs a vote, Bitcoin is bouncing after a bruising week, and a new research benchmark tells us something useful about how to run coding agents.
+
+Alex: And I'm Alex. We'll also look at what changed in Azure networking and which Copilot updates are worth testing rather than taking on faith. Start with Israel. Did Gadi Eisenkot actually form a government, or just tell the president he can?
+
+Maya: The second, in the sense that it isn't sworn in yet. Before his mandate expired on Sunday, Eisenkot formally told President Isaac Herzog he would bring a government to the Knesset for approval. A confidence vote is due within seven days. Benjamin Netanyahu remains prime minister until a new government is sworn in.
+
+Alex: Eisenkot's own bloc has forty-seven lawmakers. The prospective government therefore depends on votes or abstentions from outside that bloc. Reporting points to Ra'am and potentially the Joint List. That's different from having those parties in the government. What about United Torah Judaism?
+
+Maya: Talks are still open. Avigdor Lieberman sounded optimistic about bringing United Torah Judaism in, but there was no confirmed agreement in this morning's reporting. The sticking points are conscription, how yeshiva attendance would be monitored, and whether rabbinical leaders would encourage enlistment. Eisenkot has also left the door open to Likud. The thing to watch now is who actually backs the government on the floor, not who's been sounded out.
+
+Alex: In Gaza, Hamas confirmed the death of senior military commander Nafiz Sobaih. Other commanders were also reported killed. Palestinian accounts said children were among those killed. The reports add to concerns about the durability of the ceasefire. There's a separate criminal case in Israel: authorities announced six arrests, including an Israeli soldier, and five indictments. What do prosecutors allege?
+
+Maya: They allege surveillance assignments for Iranian intelligence, with payment in cryptocurrency. Those are allegations, not findings of guilt. Separately, Croatia reportedly expelled an Iranian military attaché identified in press accounts as a Revolutionary Guard colonel. Those accounts linked him to suspected plots against Iranian dissidents, people with ties to Israel, and Jewish institutions in Europe. That account remains attributed to the reporting, not independently established here.
+
+Alex: And a domestic figure the next government will have to contend with: newly reported estimates put food insecurity at about two point nine million Israelis in twenty twenty-five, including nearly one million children. That measures lack of reliable access to adequate food; it's not the same measure as the official poverty rate.
+
+Maya: Let's turn to the Gulf. Yesterday, the cause of the American military aircraft loss near the Strait of Hormuz was disputed. The US military has now acknowledged friendly fire. That changes the attribution: it wasn't a confirmed Iranian shootdown. Separately, US forces said they disabled an Angola-flagged commercial tanker in the Gulf of Oman after repeated attempts to evade the blockade of Iranian ports. No injuries to the crew were reported.
+
+Alex: In Saudi Arabia, reports attributed damage at Riyadh's Faisaliah Tower to a Houthi strike. The damage was described as limited. And in Yemen, coverage reported deteriorating security and cited UN concerns about the situation as Houthi forces advanced toward Aden. In western Sudan, a rights group told the Associated Press that a strike on civilians killed at least twenty-three people, including five children. That count is attributed to the rights group.
+
+Maya: Northern Cyprus has an election result. The center-left Republican Turkish Party, which supports reunification, emerged as the largest parliamentary faction. That could make renewed talks more plausible, but it's not a breakthrough by itself. The island has been divided since nineteen seventy-four.
+
+Alex: And in Sydney, thousands gathered to remember the victims of the Bondi Hanukkah attack. Police separately arrested a man near the beach; objects they examined were declared safe, and authorities hadn't established a terrorist or antisemitic motive for that incident. The aviation sweep found no newly confirmed hijacking or major emergency involving Israeli civilian aviation.
+
+Maya: To markets. Bitcoin was back above forty-seven thousand US dollars in the early snapshot today. But I'd like to put that bounce in context. Can you walk us through the week without making us look at a chart?
+
+Alex: Sure. The historical series was Binance pricing as collected by CoinGlass, rounded to the dollar. December first: fifty-nine thousand six hundred ninety-six dollars. December second: fifty-eight thousand nine hundred thirty-five. December third: fifty-two thousand eight hundred fifty-three. December fourth: forty-five thousand five hundred. December fifth: forty-three thousand seventy-nine. December sixth: forty-six thousand four hundred twenty-nine. And today's separate early StatMuse quote was about forty-seven thousand two hundred one dollars.
+
+Maya: So Sunday was up seven point seven eight percent on the UTC day. The early Monday quote was about fifteen point six percent above Saturday's intraday low, yet still roughly twenty-one percent below the December first close. Different starting points, all true at once. Last week's slide coincided with concerns about cryptography and a broader risk selloff; a partial recovery isn't proof the downtrend is over.
+
+Alex: On the December seventh market snapshot, the Bitcoin quote at three a.m. UTC was forty-seven thousand two hundred one dollars and sixty cents, up one point seven zero percent on the source's comparison. The other figures are Friday, December fourth US closes unless I say otherwise. Varonis, ticker V R N S, ended at forty-nine dollars and seventy-eight cents, down zero point four eight percent, and reached forty-nine dollars and eighty-eight cents after hours. The iShares software ETF, I G V, closed at one hundred dollars and ninety-two cents, down one point three zero percent; the early Monday overnight quote was a hundred dollars and eighty-three cents. The Nasdaq Composite ended at twenty-four thousand one hundred eighty-six point seven eight points, down two point three seven percent on Friday and still about four point one percent up for the year.
+
+Maya: Speaking of overnight quotes, what's actually changing in the US?
+
+Alex: Nasdaq and other participating US venues are moving to twenty-three hours of trading a day, five days a week, following the Sunday evening launch. That includes eligible stocks and exchange-traded funds, but not necessarily every security or broker. It makes access in the Israeli morning easier. It doesn't make overnight liquidity equivalent to regular hours: fewer orders can mean wider spreads and prices that differ across venues. The big calendar event is still the Federal Reserve decision on Wednesday, December ninth.
+
+Maya: On to AI research. A Berkeley-led team built Fantastic M L, a benchmark of forty-eight machine-learning research problems. On forty-five, at least one tested agent exceeded the best published human method by the benchmark's measure. That's ninety-three point seven five percent across the combined results, not one agent getting a ninety-four percent success rate.
+
+Alex: And the distinction matters for engineering. Expert review found some meaningful improvements, but many successes came from combining known ideas rather than discovering fundamentally new methods. If you turn that into a workflow, try multiple implementations, run the actual experiments, and keep only improvements that independent checks reproduce. Don't treat the best run of several agents as the expected result from any one of them.
+
+Maya: The finance and tech brief also highlighted MiniMax M Four on December sixth, following its launch earlier in the month. It's a mixture-of-experts model with two point seven four trillion total parameters and a one-million-token context window. Because different experts are selected for different tokens, total parameter count isn't what runs on every token.
+
+Alex: The comparison cited in the morning brief put it near Kimi K Three point One Pro on the Artificial Analysis Intelligence Index, at about fifty-three percent less in reported benchmark execution cost. Treat that as a reported comparison, not a verified price advantage for your workloads. MiniMax says it can run on Huawei accelerators, another sign of efforts to build up alternatives to Nvidia in China. The company promised model weights separately; don't assume the launch made them downloadable.
+
+Maya: Two science stories next. The first is about experimental treatments targeting RAS mutations, a long-standing challenge in cancers including lung and pancreatic cancer. Researchers reported clinical results including tumor shrinkage. What can a listener take from that without confusing the different trials?
+
+Alex: The effects are worth following, but don't treat an early response in one population as proof that a treatment extends survival in every cancer type, or that the safety profile transfers across populations. The evidence is specific to the patients, drugs and comparisons studied. There's an important correction to the morning brief: the U S Food and Drug Administration already approved daraxonrasib in August for certain adults with metastatic pancreatic adenocarcinoma. That approval doesn't extend to lung cancer. The reported lung studies still need further evidence on survival and safety.
+
+Maya: Then superconductivity. Researchers studying nickel-based materials reported two clues: a gap that doesn't drop to zero along the measured directions, and a sign that electrons interact with a collective excitation in the material. Both clues can help researchers narrow down how electrons pair up. Neither tells us we've solved high-temperature superconductivity.
+
+Alex: And certainly not room-temperature superconductivity or a commercial product. If scientists eventually learn how to engineer materials that superconduct at more practical temperatures, the applications could include more efficient power transmission, magnetic systems, medical imaging and advanced computing. That's the possibility, not today's result.
+
+Maya: On to platform engineering. The DevOps sweep found no new critical breaking change requiring immediate action. A useful smaller release is Microsoft Azure Application Gateway. Microsoft documents a new option to suppress gateway-identifying information on the Server response header and on default error pages. The gateway used to identify itself as Microsoft Azure Application Gateway slash V two in those responses.
+
+Alex: You can configure it in the Azure Portal, through the REST application programming interface, or with PowerShell. In PowerShell, retrieve the gateway, set the Disable Default Server Header In Response property to true, then save the gateway configuration. Evaluate that as a medium-priority hardening change. Consider adding it to the shared Terraform module once you confirm native provider support. This reduces what the gateway tells outsiders about itself; it doesn't replace the web application firewall.
+
+Maya: The Copilot news is less clear, so we'll distinguish reported releases from verified documentation. December third release trackers say Copilot code review now checks dependency vulnerabilities and licenses. That's useful as an earlier signal when a developer or an agent adds a dependency. It should complement, not replace, your deterministic scanners. Check for supported plans, settings and whether the checks actually run in your setup.
+
+Alex: The same reporting lists seventeen GitHub-verified Model Context Protocol, or M C P, connectors in public preview. The seven most relevant in this brief: Azure DevOps for work items, repositories and delivery workflows; Trello for task tracking and automation; Semgrep for security analysis; Cypress for automated testing; BrowserStack for testing across browsers; ClickHouse for operational data analysis; and PlanetScale for database operations.
+
+Maya: They were reported for Copilot's command-line interface, desktop app and the VS Code Agents interface, but check availability in your client and organization. Azure DevOps and Semgrep are the two I'd test first, with permissions kept to the minimum the pilot needs. There's also a separate report of user-level pull request activity in Copilot's usage-metrics API.
+
+Alex: The largest practical question is server-to-server authentication, reported generally available in the December third and fourth release coverage. GitHub's documentation does confirm that its Copilot software development kit can use a short-lived GitHub App installation token instead of a developer's credentials. GitHub Actions has a separate built-in token route, subject to organization policy. That's not a blanket guarantee for every endpoint or plan. Verify the eligibility, access scope, usage attribution and audit trail before you deploy it. The primary changelog didn't substantiate all the other December Copilot claims.
+
+Maya: That brings us to the strategic piece. At AWS re:Invent on December fourth, Coder argued for governing agents below the AI model, in the infrastructure they execute on. The reason: agents can generate changes faster than people can review them, and asking a model to enforce its own boundaries isn't independent oversight.
+
+Alex: The platform engineering team can own the execution boundary, including isolation and access policy, while teams still choose the models and agents that fit their work. That's especially relevant if you're assembling an internal software factory. Start with enforceable boundaries and a clear audit trail, not a longer instruction prompt.
+
+Maya: Overall DevOps urgency is medium. The medium-high investigation is Copilot server-to-server authentication for unattended infrastructure agents. The medium priorities are checking Application Gateway header suppression, testing Azure DevOps and Semgrep connectors, and validating the dependency and license scanning. Making the agent execution boundary independent of the model is the strategic decision. This sweep didn't confirm another significant release for Kubernetes, Terraform, Helm, Argo C D, K E D A, or Kyverno.
+
+Alex: The short version to keep in mind: Israel's proposed coalition still needs a confidence vote. Bitcoin's rebound doesn't erase the week's loss. And for agents, the benchmark and the governance story point to the same idea: build a system that tests the work independently. That's the Monday Morning Briefing. Thanks for listening.
+
+Sources and credits
+
+Israel and world news
+https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/amp/
+https://www.timesofisrael.com/liveblog-december-06-2026/
+https://www.timesofisrael.com/liveblog_entry/2-9-million-israelis-lived-in-food-insecurity-in-2025-including-nearly-1-million-children/
+https://www.jpost.com/israel-news/crime-in-israel/article-917227
+https://www.timesofisrael.com/croatia-said-to-expel-irgc-colonel-serving-as-military-attache-over-europe-plots/
+https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/
+https://apnews.com/article/a6899749279cb2e7559f0537c5798c50
+https://haberintelifi.aa.com.tr/en/turkiye/ctp-wins-trnc-general-election-with-4018-of-vote/4149984
+https://www.abc.net.au/news/2026-12-06/we-are-one-bondi-attack-event-commemorate-/107455234
+https://www.abc.net.au/news/2026-12-07/nsw-bondi-man-to-face-court-over-fridge-park-incident/107468498
+
+Markets
+https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77
+https://www.federalreserve.gov/newsevents/2026-December.htm
+https://www.alertachart.com/news/2026-12-07-crypto-market-close-6-december-bitcoin-up-7-8-at-46-429-a7387d
+https://www.statmuse.com/money/ask/latest-bitcoin-close-price
+https://www.coinglass.com/currencies/BTC?tab=onchain
+https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally
+https://stockanalysis.com/stocks/vrns/history/
+https://stockanalysis.com/etf/igv/history/
+https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06
+
+Technology and science
+https://bair.berkeley.edu/blog/2026/12/05/fantasticml/
+https://www.minimax.io/blog/m4
+https://github.com/MiniMax-AI/MiniMax-M4
+https://www.trustthebench.com/news/minimax-m4-artificial-analysis-intelligence-index
+https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma
+https://www.mskcc.org/news/potential-new-treatment-for-lung-cancer-daraxonrasib-aimed-at-ras-mutation
+https://doi.org/10.1126/science.adw8329
+
+Platform engineering
+https://learn.microsoft.com/azure/application-gateway/global-configuration
+https://docs.github.com/en/copilot/how-tos/copilot-sdk/auth/server-to-server-tokens
+https://docs.github.com/en/copilot/reference/supported-connectors
+https://stackpick.app/tool/github-copilot/changelog
+https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/
+https://coder.com/blog/ai-development-infrastructure-for-hybrid-human-and-agent-teams
+
+Voice credit
+Alex: DataCraftsmanAustralia's en_AU-librivox-medium model (CC BY 4.0), Banjo speaker. Pitch adjusted.
+https://huggingface.co/DataCraftsmanAustralia/piper-en_AU-librivox-medium
+https://creativecommons.org/licenses/by/4.0/

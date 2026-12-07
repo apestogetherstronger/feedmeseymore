@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-07",
+      "title": "Israel’s confidence vote, Bitcoin’s rebound, and testing AI agents",
+      "description": "The full two-host briefing: Israel and world news, markets, AI and science, and platform engineering.",
+      "seconds": 875
+    },
+    {
       "date": "2026-12-06",
       "title": "Coalition talks, cryptography, and AKS",
       "description": "The full two-host briefing: Israel and world news, finance and tech, science, and DevOps.",
