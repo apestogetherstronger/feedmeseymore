@@ -116,6 +116,4 @@ https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-gover
 https://coder.com/blog/ai-development-infrastructure-for-hybrid-human-and-agent-teams
 
 Voice credit
-Alex: DataCraftsmanAustralia's en_AU-librivox-medium model (CC BY 4.0), Banjo speaker. Pitch adjusted.
-https://huggingface.co/DataCraftsmanAustralia/piper-en_AU-librivox-medium
-https://creativecommons.org/licenses/by/4.0/
+Alex: Michael (Kokoro, American English, natural pitch).
