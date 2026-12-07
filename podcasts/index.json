@@ -78,6 +78,12 @@
       "src": "./podcasts/read/3AaU7gIc-28eb3c88221f.mp3",
       "seconds": 37,
       "lang": "en"
+    },
+    "KsI2atsz": {
+      "src": "./podcasts/read/KsI2atsz-9cf33a92a6e8.mp3",
+      "seconds": 41,
+      "lang": "en",
+      "fingerprint": "9cf33a92a6e8dbf4d73692eacfb0611dd8434ea90abde1e3ff0b988d6aee8515"
     }
   }
 }
