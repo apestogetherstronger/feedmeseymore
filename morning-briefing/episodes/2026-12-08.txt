@@ -1,0 +1,100 @@
+Morning Briefing — December 8, 2026
+Eisenkot’s confidence vote, a tech selloff, and measuring AI engineering costs
+
+Maya: It's Tuesday, December eighth. Today: the votes Gadi Eisenkot still needs, why the Nasdaq slipped, and how to tell whether your coding agents are saving money or just moving the bill. I'm Maya.
+
+Alex: And I'm Alex. Let's start in Israel. Eisenkot has said he can form a government. What still has to happen?
+
+Maya: The Knesset has to vote its confidence by December fourteenth. Benjamin Netanyahu's government remains in a caretaker role until a successor is sworn in. Eisenkot is still trying to shore up support. Yashar lawmaker Elyasaf Peretz has said he's undecided after meeting Eisenkot. Reporting suggests he may vote against the proposed government without giving up his seat. That's a possibility, not a vote he's already cast.
+
+Alex: What's the difference between getting a coalition deal and getting across the line on the vote?
+
+Maya: Without United Torah Judaism, Eisenkot's core bloc has at most forty-seven lawmakers. It can still seek outside votes from Ra'am and the Joint List. The Gur Hasidic leadership gave United Torah Judaism the green light to keep negotiating, but that's not a commitment to join. The Joint List, according to Israel's public broadcaster Kan, wants the chair of the Knesset's Internal Affairs and Environment Committee in return for voting in favor. That's a reported demand, not a deal.
+
+Alex: And on the judicial overhaul, there's movement but not a repeal yet. A Knesset panel waived a waiting period so bills rolling back changes to the Judicial Selection Committee could advance. They still need to clear the legislative process.
+
+Maya: There's a separate argument over Iran. Defense Minister Israel Katz accused Eisenkot of speeding up government formation to head off potential joint American and Israeli military action. Yashar denies that. It says Eisenkot told both Netanyahu and President Donald Trump that he supported such an operation. President Isaac Herzog's office disputed Katz's account of Herzog's role. We're reporting the conflicting statements, not establishing anybody's motive or confirming a planned operation.
+
+Alex: Another story about Eisenkot has a big verification gap. Handala, a group linked to Iran, issued threats against his daughter and published purported personal material. The group also claimed to have sensitive military plans. The fact that it published material doesn't establish what it accessed or whether its claims about the plans are true.
+
+Maya: Germany's president, Frank-Walter Steinmeier, addressed rising antisemitism during his farewell visit to Israel. At Yad Vashem he called for stronger protection of Jewish institutions in Germany. He also urged Israel to allow more humanitarian assistance into Gaza. In Gaza City, a hospital reported that two people died after an Israeli strike. Israel's military said it targeted a Hamas militant. Separately, a wall from a war-damaged building collapsed onto tents used by displaced Palestinians, killing a woman. That collapse underscores the danger that damaged structures and winter weather pose even away from fresh strikes.
+
+Alex: Let's go to Ukraine. Britain's prime minister, Andy Burnham, announced additional military assistance, with deliveries expected to begin in January. During his London visit, Ukrainian President Volodymyr Zelenskyy called for tougher American sanctions on Russia and warned of growing sabotage and destabilization across Europe.
+
+Maya: In the Strait of Hormuz, British maritime authorities reported that a tanker carrying liquefied natural gas caught fire near Oman after being struck. Iran separately claimed several oil tankers had struck mines. Those claims aren't independently verified, and it's not clear whether the reports refer to the same vessels. A separate sweep found no newly confirmed major emergency involving Israeli civilian aviation or hijacking.
+
+Alex: And in Riyadh, AFP journalists reported hearing a powerful explosion following an aerial-threat alert. It came after a separate reported Houthi incident in the city. The Saudi-led coalition subsequently attributed an interception to a Houthi launch. That's the coalition's account; it doesn't independently establish what caused the blast.
+
+Maya: Two more international updates. India's prime minister, Narendra Modi, plans to visit the Czech Republic, Canada, the United States and Belgium from December tenth to seventeenth. Trade and bilateral cooperation are high on the agenda. Malaysia began returning one thousand four hundred and fifty Myanmar nationals, including children, in its second large sea-based operation in less than three months. Malaysia's Home Ministry confirmed the number. Rights groups have raised concerns about whether people are returning voluntarily and safely while Myanmar's conflict continues.
+
+Alex: To markets. The Nasdaq Composite ended Monday at twenty-three thousand eight hundred twenty-six point zero four, down one point four nine percent on the day. The S and P five hundred lost one point zero two percent, ending at seven thousand two hundred twenty-two point five four. The semiconductor benchmark fell roughly four percent. The Nasdaq was still around two and a half percent higher for the year, but roughly four percent below its December third close. The question investors are wrestling with: will revenue from AI justify what companies are spending and borrowing to build it?
+
+Maya: What sent Tesla and Nvidia down so much more than the market?
+
+Alex: Tesla lost ten point four percent after Reuters reported Tesla and SpaceX ended talks on a possible combination because they couldn't agree on terms, including valuation. Nvidia fell five point seven percent. Its filing with the Securities and Exchange Commission says it delayed the quarterly report after identifying material weaknesses in internal financial controls. The company expected to file by Wednesday. Meta rose about four percent against the tech selloff, as it launched its personal AI agent across the European Union. That's the market backdrop, not proof the launch alone drove the move.
+
+Maya: For the rest of the snapshot, Varonis closed Monday unchanged at forty-nine dollars and seventy-eight cents; an after-hours quote was forty-nine seventy-five. The iShares expanded tech-software fund, ticker I G V, closed at ninety-eight dollars and seventy-six cents, down two point one four percent on Monday and about six and a half percent for the year. Software underperformed the broader Nasdaq on the session.
+
+Alex: Bitcoin trades around the clock, so let's be precise about the comparison. It rebounded roughly two percent Monday, then traded around forty-six thousand eight hundred dollars early Tuesday, about one percent lower than the prior reference level. It was still roughly a fifth below its December first close. Exact percentages vary with the venue and the cutoff. Don't compare an early crypto quote with an equity closing print as if they were taken at the same time.
+
+Maya: Before the Fed meeting, the U.S. ten-year Treasury yield was around five point zero one two percent in Reuters' Monday afternoon snapshot. Brent crude settled around eighty-nine dollars and eighty-nine cents a barrel. The dollar index slipped about zero point two eight percent in the day's reporting. U.S. Bank economists expected a quarter-point rate hike; that's a forecast, not a decision. The Federal Reserve decision is Wednesday, December ninth, and the U.S. inflation report is due Thursday, December tenth. Watch for what the Fed signals about further moves in twenty twenty-seven, not just what it does this week. Broadcom and Adobe are also on the earnings calendar.
+
+Alex: Let's pick up the Meta story. What makes Muse different from a chatbot?
+
+Maya: Meta says it can use a virtual computer to do multi-step jobs, like researching a purchase, booking a trip, or preparing and sending email. It can also keep workspaces, planners and trackers. It's available through its own app and WhatsApp, among other access points. Meta says it asks before consequential actions, offers free access and optional paid plans, and plans to bring Muse to its AI glasses in Europe. European Commission scrutiny includes how data moves between services. It's one thing to answer where you'd like to go. It's another to act across apps, maintain state and stop for approval when the stakes change.
+
+Alex: Two research stories were recirculating this week, and the original publication dates matter. An experimental messenger R N A vaccine study in neuroblastoma was published in June, not December. In mice, the vaccinated group had tumors about seventy percent smaller than controls, and tumor development was delayed about ten to eleven days. That's a laboratory result in a specific model of a cancer that mainly affects young children. It isn't a result in children, an approval, or proof of a survival benefit. Human studies would be needed to assess safety and effectiveness.
+
+Maya: And the December coverage of diamond sensors points back to earlier research as well. A team used computational modeling to study what happens when you stretch or compress a diamond containing silicon-vacancy defects. The calculations suggest strain can change how the tiny imperfections interact with light. In principle, that could help make small sensors that detect tiny changes in physical conditions, with potential uses in industrial measurement, biomedical research or quantum instruments. The modeling is promising, but it's not a demonstration that a commercial sensor is ready.
+
+Alex: On to platform engineering. First, a small change with a very real failure mode: GitHub added a user I D column immediately after username in detailed usage, AI usage and premium request usage reports, including via the A P I. If your C S V parser assumes a fixed column order, it could silently read the wrong field. Read columns by header name. Separately, GitHub says the billing usage report endpoints will only return the prior twenty-four months from January first, twenty twenty-seven. If you need more history, export and appropriately retain it outside the A P I.
+
+Maya: Next, what does GitHub's public preview of SHA two fifty-six repositories change for an engineering team?
+
+Alex: It gives teams the option to create a new repository with the stronger hash algorithm. The object IDs are sixty-four hexadecimal characters, versus forty for SHA one. SHA one's collision resistance is weaker. SHA two fifty-six is planned as the default for new repositories in Git three point oh, but there is no immediate requirement to migrate existing projects. On GitHub the option is in public preview; don't assume every integration already understands it.
+
+Maya: I'd start with a disposable repo and a checklist. Does the Argo C D repository server read it? Do continuous integration and deployment jobs validate object IDs without insisting on forty characters? What about internal developer portals, repository bots, and any database schema that stores a commit in a fixed-length field? That's compatibility testing, not an emergency security rollout. Today's source sweep didn't turn up a newly confirmed critical infrastructure vulnerability or a significant new release for A K S, Terraform, Helm, Argo C D, Keda, Kyverno or Backstage.
+
+Alex: The second GitHub change is about AI cost. Its AI usage A P I can now break token consumption down by model across enterprise, organization and individual endpoints. Plain text going in tells you how big your context is. Output tokens track generated text. Cache reads show reused context; cache writes show the cost of creating it. Image input and output are distinct. That detail makes it easier to see whether two models are doing the same job with very different context or generation costs.
+
+Maya: That's good instrumentation, but tokens aren't an outcome. Say an automated Terraform drift fix takes three attempts. The cost per successful task should count consumption across all three and divide by verified completions, not simply count agent runs. Measure what share passes your deterministic checks, what retries cost you, and how much engineering time people spend stepping in. Compare models and ways of running agents against the same acceptance criteria, such as an infrastructure plan on a branch with no apply. Those are proposed metrics, not a GitHub feature.
+
+Alex: To run that unattended, GitHub documents short-lived GitHub App installation tokens for organization-attributed Copilot requests without using a developer's personal credentials. It's public preview for supported organizations. Confirm the exact endpoint, compatible software development kit, permissions and licensing first. Aside from drift analysis, there are obvious pilot candidates: dependency maintenance, periodic compliance checks and configuration analysis. Give any pilot just the access it needs and measure what it does.
+
+Maya: If I were choosing the first two things to investigate, I'd check eligibility for App authentication, then bring per-model counts into AI cost monitoring. Audit the billing export parser and do a SHA two fifty-six compatibility test alongside that. The longer-term metric is the cost of a successfully verified infrastructure change, not the number of engineers who've opened Copilot.
+
+Alex: And that's Tuesday's Morning Briefing. The government vote deadline is December fourteenth, the Fed decision is Wednesday, and Thursday brings the U.S. inflation report. The next thing to watch on the tech side isn't just another usage figure. It's whether the work actually passes verification. Thanks for listening.
+
+Public sources
+Coalition and vote deadline, Reuters: https://www.reuters.com/world/israels-netanyahu-closer-losing-power-rival-eisenkot-still-faces-hurdles-2026-12-07/
+Negotiations, parliamentary and party statements, The Times of Israel: https://www.timesofisrael.com/liveblog-december-7-2026/
+Peretz's vote, The State of Israel: https://thestateofisrael.com/news/story/2026-12-08-peretz-says-he-remains-undecided-after-meeting-with-eisenkot
+Judicial legislation, The Times of Israel: https://www.timesofisrael.com/in-legislative-blitz-knesset-advances-bills-to-scrap-netanyahus-judicial-and-media-overhauls/
+Dispute over Iran, The Times of Israel: https://www.timesofisrael.com/katz-eisenkot-rushed-to-form-government-to-stave-off-iran-strike-yashar-outright-lie/
+Reported threats against Eisenkot's family, The Times of Israel: https://www.timesofisrael.com/iran-linked-hackers-threaten-eisenkots-daughter-publish-personal-photos
+Steinmeier visit, The Times of Israel: https://www.timesofisrael.com/german-president-condemns-shameful-rise-in-antisemitism-on-farewell-visit-to-israel/
+Gaza and disputed shipping claims, AP: https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91
+Ukraine, AP: https://apnews.com/article/2f0247d2509be9571da8c6d4e2fa473c
+Maritime notice, UK Maritime Trade Operations: https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf
+Riyadh, AFP reporting via The Times of Israel: https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-intercepts-houthi-missile-fired-at-riyadh/
+India's travel announcement, Akashvani: https://newsonair.gov.in/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-thursday/
+Malaysia, AP: https://apnews.com/article/8dc1740186817ef30db9cf9cc357e2e7
+U.S. market close, rates, dollar and Brent, Reuters: https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/
+Nvidia's regulatory filing, SEC: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm
+Varonis price, Yahoo Finance: https://finance.yahoo.com/quote/VRNS/history/
+Software ETF price, Investing.com: https://ca.investing.com/etfs/ishares-goldman-sachs-software-historical-data
+Bitcoin reference series, Yahoo Finance: https://finance.yahoo.com/quote/BTC-USD/history/
+Federal Reserve schedule: https://www.federalreserve.gov/newsevents/2026-December.htm
+Rate forecast, U.S. Bank Economics: https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf
+Broadcom earnings date, Broadcom: https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026
+Muse rollout, Meta: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/amp/
+Muse and EU oversight, Reuters: https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/
+Neuroblastoma mouse study, original paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC13293994/
+Diamond strain study, SUTD: https://www.sutd.edu.sg/technical-release-listing/stretching-and-squeezing-diamond-opens-new-path-for-ultra-precise-quantum-sensors/
+Usage report schema, GitHub: https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/
+SHA-256 repository preview, GitHub: https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/
+Per-model usage data, GitHub: https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/
+Supported organization installation authentication, GitHub: https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-organization/manage-app-copilot-access
+Inflation release calendar, Bureau of Labor Statistics: https://www.bls.gov/schedule/2026/12_sched_list.htm
+Adobe earnings date, company announcement: https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202611301300BIZWIRE_USPRX____20261130_BW782590-1
+Billing retention, GitHub: https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/
