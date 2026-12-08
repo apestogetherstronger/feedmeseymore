@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:10:30+02:00",
+  "updated": "2026-12-09T01:30:46+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,29 @@
     }
   ],
   "items": [
+    {
+      "title": "OpenAI CEO on Where AI Takes Us Next",
+      "source": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "trello": "https://trello.com/c/blYMhpiK/419-openai-ceo-on-where-ai-takes-us-next",
+      "platform": "YouTube",
+      "duration": "46:29",
+      "type": "WATCH",
+      "hook": "Sam Altman discusses what happens when AI speeds up the work of scientific discovery faster than people and institutions can adapt.",
+      "published": "2026-12-06",
+      "added": "2026-12-09",
+      "channel": "a16z"
+    },
+    {
+      "title": "Human coordination is the next model capability — Anish Acharya",
+      "source": "https://apestogetherstronger.github.io/feedmeseymore/articles/human-coordination-is-the-next-model-capability.html",
+      "trello": "https://trello.com/c/1RDCiHUI/418-human-coordination-is-the-next-model-capability-anish-acharya",
+      "platform": "X article · GitHub reader copy",
+      "duration": "Approximately 8–10 minutes (estimated reading time).",
+      "type": "READ",
+      "hook": "What if AI's next major capability is driving its own adoption across organizations?",
+      "published": null,
+      "added": "2026-12-08"
+    },
     {
       "title": "The Singularity is Here with Elon Musk",
       "source": "https://www.youtube.com/watch?v=JtqP8AufO64",
