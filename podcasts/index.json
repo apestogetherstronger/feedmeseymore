@@ -84,6 +84,12 @@
       "seconds": 41,
       "lang": "en",
       "fingerprint": "9cf33a92a6e8dbf4d73692eacfb0611dd8434ea90abde1e3ff0b988d6aee8515"
+    },
+    "1RDCiHUI": {
+      "fingerprint": "3854a648e9d65c7c2c73e8603b23f972a3d70bc6864172d934177197e5861d1b",
+      "src": "./podcasts/read/1RDCiHUI-3854a648e9d6.mp3",
+      "seconds": 63,
+      "lang": "en"
     }
   }
 }
