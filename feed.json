@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:30:46+02:00",
+  "updated": "2026-12-09T03:10:33+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "What AI Still Can't Do (Build Your Career Here)",
+      "source": "https://www.youtube.com/watch?v=rMi8-c1T0Ao",
+      "trello": "https://trello.com/c/gIgmPSB2/420-what-ai-still-cant-do-build-your-career-here",
+      "platform": "YouTube",
+      "duration": "About 75 minutes",
+      "type": "WATCH",
+      "hook": "A working AI-generated answer is not the same as understanding the system you have to ship and maintain.",
+      "published": "2026-12-07",
+      "added": "2026-12-09",
+      "channel": "A Life Engineered"
+    },
     {
       "title": "OpenAI CEO on Where AI Takes Us Next",
       "source": "https://www.youtube.com/watch?v=oXqDllZfe5g",
@@ -29,18 +41,6 @@
       "hook": "What if AI's next major capability is driving its own adoption across organizations?",
       "published": null,
       "added": "2026-12-08"
-    },
-    {
-      "title": "The Singularity is Here with Elon Musk",
-      "source": "https://www.youtube.com/watch?v=JtqP8AufO64",
-      "trello": "https://trello.com/c/FhRc2SuD/417-the-singularity-is-here-with-elon-musk",
-      "platform": "YouTube",
-      "duration": "1:34:02",
-      "type": "WATCH",
-      "hook": "Elon Musk tells Tim Pool why he expects humanoid robots to transform work and predicts widespread abundance within five to ten years.",
-      "published": "2026-12-07",
-      "added": "2026-12-07",
-      "channel": "Tim Pool Show"
     },
     {
       "title": "From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI",
