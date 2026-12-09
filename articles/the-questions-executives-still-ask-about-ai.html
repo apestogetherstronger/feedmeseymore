@@ -1,6 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The questions executives still ask about AI</title><style>
 :root{color-scheme:light dark;--bg:#faf9f5;--fg:#222;--muted:#666;--line:#ddd;--link:#285a96;--panel:#fff} @media(prefers-color-scheme:dark){:root{--bg:#151719;--fg:#e4e6e8;--muted:#aaa;--line:#444;--link:#9ec5ff;--panel:#222529}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:19px/1.72 Georgia,serif}main{max-width:760px;margin:auto;padding:32px 22px 80px}h1{font-size:clamp(32px,6vw,48px);line-height:1.13;letter-spacing:-.025em;margin:0 0 12px}h2{font-size:1.45em;line-height:1.25;margin:1.7em 0 .55em}p{margin:.9em 0}a{color:var(--link)}li{padding-left:.25em;margin:1em 0}.meta{font:14px/1.5 system-ui,sans-serif;color:var(--muted);margin-bottom:24px}.reader{position:sticky;top:0;z-index:2;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;font:14px/1.4 system-ui,sans-serif;display:flex;gap:8px;align-items:center;flex-wrap:wrap}button,select{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}.active{outline:2px solid var(--link);outline-offset:5px;border-radius:4px}#status{flex-basis:100%;color:var(--muted);font-size:12px} @media print{.reader{display:none}}
-</style></head><body><main><header><h1>The questions executives still ask about AI</h1><div class="meta">Eirini Kalliamvakou and Scott Carey · Engineering Enablement · December 9, 2026 · Article supplied by reader<br><a href="../">Back to Feed Me, Seymore</a></div></header><section class="reader" aria-label="Read aloud controls"><button id="play">Read aloud</button><button id="pause" disabled>Pause</button><button id="stop" disabled>Stop</button><label>Speed <select id="rate"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option><option value="1.5">1.5×</option><option value="1.8">1.8×</option></select></label><span id="status" role="status">Uses your browser’s text-to-speech voices.</span></section><article><p><em>The three types of questions that kept coming up at the Momentum AI conference last week.</em></p>
+
+h1,article :is(p,h2,li){scroll-margin-top:var(--reader-offset,160px)}
+article :is(p,h2,li){cursor:pointer}
+.reader button,.reader select{min-height:40px;padding:7px 10px}
+@media(max-width:420px){.reader{gap:5px;padding:8px}.reader button,.reader select{font-size:13px;padding-inline:8px}}
+</style></head><body><main><header><h1>The questions executives still ask about AI</h1><div class="meta">Eirini Kalliamvakou and Scott Carey · Engineering Enablement · December 9, 2026 · Article supplied by reader<br><a href="../">Back to Feed Me, Seymore</a></div></header><section class="reader" aria-label="Read aloud controls"><button id="play">Read aloud</button><button id="pause" disabled>Pause</button><button id="stop" disabled>Stop</button><button id="back" aria-label="Previous paragraph" disabled>← Paragraph</button><button id="forward" aria-label="Next paragraph" disabled>Paragraph →</button><button id="locate" disabled>Find my place</button><label>Speed <select id="rate"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option><option value="1.5">1.5×</option><option value="1.8">1.8×</option></select></label><span id="status" role="status">Uses your browser’s text-to-speech voices.</span></section><article><p><em>The three types of questions that kept coming up at the Momentum AI conference last week.</em></p>
 <p>Welcome to the latest issue of Engineering Enablement, a weekly newsletter sharing research and perspectives on developer productivity.</p>
 <p>Join me for a live discussion on December 15, as experts from DX and Atlassian share their biggest predictions for 2027 on AI, developer productivity, and the shifts engineering leaders should prepare for. Register here.</p>
 <p><strong>Scott:</strong> Fielding questions from the board can be one of the most challenging parts of being a senior engineering leader. The art of translating technical initiatives into the language of executives is a key skill for more senior technical leaders, but the pressure is rising now that AI investments are getting more expensive.</p>
@@ -38,4 +43,177 @@
 <p>What my time in Frankfurt showed me is the terms the answers need to come in. What can the business do now that it couldn’t before? Who owns that result? Which decisions still reach a person and why? And what evidence would satisfy an auditor?</p>
 <p>A practical place to start is the next conversation with your CFO or executive team. Go in with one or two things your organization can do today that it couldn’t six months ago, and who owns them.</p>
 <p>In case you missed it: DX published new research on Agent Experience (AX), a way to inspect the context behind agent sessions. Read the full paper here.</p></article></main><script>
-(()=>{const $=id=>document.getElementById(id),play=$('play'),pause=$('pause'),stop=$('stop'),rate=$('rate'),status=$('status');if(!('speechSynthesis' in window)){play.disabled=true;status.textContent='Read aloud is not supported in this browser.';return;}const synth=window.speechSynthesis;const blocks=[document.querySelector('h1'),...document.querySelectorAll('article h2, article p, article li')].filter(b=>b.tagName!=='LI'||!b.querySelector('p'));const parts=blocks.flatMap(b=>{const t=b.textContent.trim();const chunks=t.match(/[^.!?]+[.!?]+(?:[”’"']*)|[^.!?]+$/g)||[t];return chunks.filter(s=>s.trim()).map(s=>({b,t:s.trim()}));});let i=0,token=0,running=false,paused=false,utterance;function clear(){blocks.forEach(b=>b.classList.remove('active'));}function reset(msg){token++;running=false;paused=false;synth.cancel();clear();play.disabled=false;pause.disabled=true;pause.textContent='Pause';stop.disabled=true;status.textContent=msg;i=0;}function next(k){if(k!==token||!running)return;if(i>=parts.length){reset('Finished.');return;}clear();parts[i].b.classList.add('active');status.textContent=`Reading ${Math.round(i/parts.length*100)}%`;utterance=new SpeechSynthesisUtterance(parts[i].t);utterance.lang='en-US';utterance.rate=Number(rate.value);utterance.onend=()=>{if(k===token){i++;next(k);}};utterance.onerror=e=>{if(k===token&&e.error!=='canceled'&&e.error!=='interrupted')reset('Speech stopped: '+e.error);};synth.speak(utterance);}play.onclick=()=>{synth.cancel();running=true;paused=false;i=0;play.disabled=true;pause.disabled=false;stop.disabled=false;next(++token);};pause.onclick=()=>{if(!running)return;if(paused){paused=false;synth.resume();pause.textContent='Pause';}else{paused=true;synth.pause();pause.textContent='Resume';}};stop.onclick=()=>reset('Stopped.');window.addEventListener('pagehide',()=>synth.cancel());})();</script></body></html>
+(() => {
+  const $ = id => document.getElementById(id);
+  const bar = document.querySelector('.reader');
+  const play = $('play'), pause = $('pause'), stop = $('stop'), rate = $('rate'),
+    status = $('status'), back = $('back'), forward = $('forward'), locate = $('locate');
+  if (!window.speechSynthesis || typeof SpeechSynthesisUtterance !== 'function') {
+    for (const el of [play, pause, stop, back, forward, locate, rate]) el.disabled = true;
+    status.textContent = 'Read aloud is not supported in this browser.';
+    return;
+  }
+
+  const synth = window.speechSynthesis;
+  const blocks = [document.querySelector('h1'), ...document.querySelectorAll('article h2, article p, article li')]
+    .filter(b => b && b.textContent.trim() && (b.tagName !== 'LI' || !b.querySelector('p')));
+  const segmenter = typeof Intl.Segmenter === 'function' ? new Intl.Segmenter('en', {granularity:'sentence'}) : null;
+  const sentencePieces = text => {
+    const sentences = segmenter ? Array.from(segmenter.segment(text), s => s.segment)
+      : text.split(/(?<=[.!?])\s+(?=[A-Z“"‘])/);
+    return sentences.flatMap(raw => {
+      let s = raw.trim();
+      const pieces = [];
+      while (s.length > 240) {
+        let cut = s.lastIndexOf(' ', 240);
+        if (cut < 40) cut = s.indexOf(' ', 240);
+        if (cut < 0) break;
+        const clause = Math.max(s.lastIndexOf(', ', 240), s.lastIndexOf('; ', 240), s.lastIndexOf(': ', 240));
+        if (clause > 130 && clause < cut) cut = clause + 1;
+        pieces.push(s.slice(0, cut).trim());
+        s = s.slice(cut).trimStart();
+      }
+      if (s) pieces.push(s);
+      return pieces;
+    });
+  };
+  const starts = [], parts = [];
+  blocks.forEach((block, n) => {
+    starts[n] = parts.length;
+    sentencePieces(block.textContent.trim()).forEach(text => parts.push({block:n, text}));
+  });
+  const key = 'feedme-reader:v2:' + location.pathname;
+  let i = 0, token = 0, place = false, state = 'idle', active = null, utterance, timer;
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if (Number.isInteger(saved?.part) && saved.part >= 0 && saved.part < parts.length) {
+      if (parts[saved.part].text === saved.text) i = saved.part;
+      else {
+        const found = parts.findIndex(p => p.text === saved.text);
+        i = found < 0 ? 0 : found;
+      }
+      place = true; state = 'paused';
+    }
+    if ([...rate.options].some(o => o.value === saved?.rate)) rate.value = saved.rate;
+  } catch (_) { /* Reader still works without storage. */ }
+
+  function save() {
+    try {
+      if (place) localStorage.setItem(key, JSON.stringify({part:i,text:parts[i].text,rate:rate.value}));
+      else localStorage.removeItem(key);
+    } catch (_) {}
+  }
+  const pct = () => Math.floor(i / parts.length * 100);
+  function controls(message) {
+    play.disabled = state === 'playing' || !parts.length;
+    play.textContent = place ? 'Continue reading' : 'Read aloud';
+    pause.disabled = state === 'idle';
+    pause.textContent = state === 'paused' ? 'Resume' : 'Pause';
+    stop.disabled = !place;
+    const block = parts[i]?.block ?? 0;
+    back.disabled = block === 0;
+    forward.disabled = block >= blocks.length - 1;
+    locate.disabled = !place;
+    if (message) status.textContent = message;
+  }
+  function highlight() {
+    const next = place ? blocks[parts[i].block] : null;
+    if (active !== next) {
+      active?.classList.remove('active');
+      active = next;
+      active?.classList.add('active');
+    }
+  }
+  function showPlace(force = false) {
+    if (!active) return;
+    const rect = active.getBoundingClientRect();
+    const bottom = Math.max(0, bar.getBoundingClientRect().bottom);
+    if (!force && rect.top >= bottom + 4 && rect.top < window.innerHeight - 72) return;
+    active.scrollIntoView({block:'start',behavior:'instant'});
+  }
+  const updateOffset = () => bar.parentElement.style.setProperty('--reader-offset', (bar.offsetHeight + 18) + 'px');
+  updateOffset();
+  if (typeof ResizeObserver === 'function') new ResizeObserver(updateOffset).observe(bar);
+
+  function interrupt() {
+    token++;
+    clearTimeout(timer);
+    synth.cancel();
+    utterance = null;
+  }
+  function select(part, move) {
+    i = part; place = true;
+    save(); highlight();
+    if (move) showPlace();
+  }
+  function halt(message) {
+    interrupt(); state = 'paused'; save(); controls(message);
+  }
+  function speak(k) {
+    if (k !== token || state !== 'playing') return;
+    select(i, true);
+    controls('Reading · ' + pct() + '%');
+    const u = new SpeechSynthesisUtterance(parts[i].text);
+    utterance = u;
+    u.lang = 'en-US'; u.rate = Number(rate.value);
+    timer = setTimeout(() => {
+      if (k === token && u === utterance) halt('Speech didn’t start. Your place is saved; tap Resume to retry.');
+    }, 7000);
+    u.onstart = () => { if (k === token && u === utterance) clearTimeout(timer); };
+    u.onend = () => {
+      if (k !== token || state !== 'playing' || u !== utterance) return;
+      clearTimeout(timer);
+      utterance = null;
+      if (i + 1 >= parts.length) {
+        state = 'idle'; place = false; i = 0; save(); highlight(); controls('Finished.');
+      } else {
+        select(i + 1, true);
+        timer = setTimeout(() => speak(k), 0);
+      }
+    };
+    u.onerror = () => {
+      if (k === token && u === utterance) halt('Speech stopped. Your place is saved; tap Resume to retry.');
+    };
+    try { synth.speak(u); } catch (_) { halt('Speech could not start. Tap Resume to retry.'); }
+  }
+  function start() {
+    if (!parts.length || state === 'playing') return;
+    // Do not rely on the browser’s paused queue. Each resume starts a fresh utterance.
+    state = 'playing';
+    speak(++token);
+  }
+  function seekBlock(block) {
+    const wasPlaying = state === 'playing';
+    if (wasPlaying) interrupt();
+    state = 'paused';
+    select(starts[block], true);
+    if (wasPlaying) start();
+    else controls('Place selected · ' + pct() + '%. Tap Resume to read from here.');
+  }
+  play.onclick = start;
+  pause.onclick = () => {
+    if (state === 'playing') halt('Paused · ' + pct() + '%. Resume starts at the current sentence or phrase.');
+    else if (state === 'paused') start();
+  };
+  stop.onclick = () => {
+    interrupt();
+    state = 'paused'; save(); controls('Stopped. Your place is saved.');
+  };
+  back.onclick = () => { if (parts[i].block > 0) seekBlock(parts[i].block - 1); };
+  forward.onclick = () => { if (parts[i].block < blocks.length - 1) seekBlock(parts[i].block + 1); };
+  locate.onclick = () => showPlace(true);
+  rate.onchange = save;
+  blocks.forEach((block, n) => {
+    block.addEventListener('click', e => {
+      if (e.defaultPrevented || e.target.closest('a, button') || !window.getSelection().isCollapsed) return;
+      seekBlock(n);
+    });
+  });
+  window.addEventListener('pagehide', () => {
+    if (state === 'playing') halt('Paused. Your place is saved.');
+  });
+  highlight();
+  controls(place ? 'Saved place · ' + pct() + '%. Tap Resume or Find my place.' :
+    'Tap any paragraph to set your place.');
+})();
+</script></body></html>
