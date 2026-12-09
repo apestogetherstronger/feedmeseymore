@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:10:33+02:00",
+  "updated": "2026-12-09T21:25:51+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "The questions executives still ask about AI — Eirini Kalliamvakou & Scott Carey",
+      "source": "https://apestogetherstronger.github.io/feedmeseymore/articles/the-questions-executives-still-ask-about-ai.html",
+      "trello": "https://trello.com/c/wfhQFxvh/421-the-questions-executives-still-ask-about-ai-eirini-kalliamvakou-scott-carey",
+      "platform": "Engineering Enablement (DX) · GitHub reader copy",
+      "duration": "~7–9 min (estimated reading time).",
+      "type": "READ",
+      "hook": "What can the business do now that it couldn’t six months ago—and who is accountable when an agent makes a decision?",
+      "published": "2026-12-09",
+      "added": "2026-12-09",
+      "channel": "Eirini Kalliamvakou and Scott Carey"
+    },
     {
       "title": "What AI Still Can't Do (Build Your Career Here)",
       "source": "https://www.youtube.com/watch?v=rMi8-c1T0Ao",
