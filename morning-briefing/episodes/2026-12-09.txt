@@ -1,0 +1,116 @@
+Morning Briefing | December 9, 2026
+HashiCorp’s security advisory, the Fed decision, and Gaza’s winter floods
+
+Maya: Good morning. It's Wednesday, December ninth. Today we've got a rare public warning from the U.S. ambassador to Israel, a software-stock rebound ahead of the Fed, and a security advisory that changes what you should let your Terraform pipelines do automatically. We'll also get to three science stories, including why ice from a moon of Saturn might make the search for life a little easier.
+
+Alex: Let's start with Israel. On Tuesday, U.S. ambassador Mike Huckabee called for Israeli authorities to hold settlers accountable for attacks on Palestinians in the West Bank. He warned that the violence and a lack of enforcement could erode support in the United States. That lands differently coming from Huckabee, a longtime supporter of Israel who has also supported the settler movement.
+
+Maya: And the military reported a separate incident on Tuesday. Several Israeli civilians crossed from the eastern Golan Heights into Syria. Israeli troops brought them back and handed them over to police. The military said the crossing put soldiers at risk and interfered with operations.
+
+Alex: What's the latest on plans for Gaza?
+
+Maya: The commander of the planned international stabilization force said its first operations are expected to focus on Rafah, in coordination with the Israeli military. That's a plan, not a deployment already completed. Separately, the Palestinian Authority continues to press for a role in governing and rebuilding Gaza.
+
+Alex: And for people there now, the immediate problem is rain. Flooding has hit displacement camps and damaged temporary shelters, making already difficult living conditions worse. Health agencies have also warned that fuel shortages threaten hospital services.
+
+Maya: Across Europe, Germany's far-right Alternative for Germany, the A F D, has secured its first state premiership. Lawmakers in Saxony-Anhalt elected Ulrich Siegmund on Tuesday. It's a postwar first for the German far right at that level, drew attention outside Germany, and could affect how national parties think about coalition boundaries. It doesn't give the A F D control of the federal government.
+
+Alex: Meanwhile, President Trump threatened to reduce overseas military deployments and halt some foreign aid, including support for Ukraine, if Congress doesn't avert a government shutdown. That's a conditional threat, not an announced troop withdrawal. NATO Secretary-General Mark Rutte nevertheless said he retained confidence in the administration and stressed the importance of U.S. support for Ukraine.
+
+Maya: France is doubling down on nuclear power. President Emmanuel Macron asked the country's state-owned electricity utility to move forward with eight additional reactors. That reinforces France's long-term commitment to nuclear energy. The open questions are how to finance construction and keep costs under control.
+
+Alex: In Britain, the government laid regulations on December eighth that would set a minimum age of sixteen for accounts on covered social-media services, starting May twenty-sixth, twenty twenty-seven. It's a significant expansion of the country's online child-protection rules. It isn't a ban on children using the internet.
+
+Maya: In Nigeria, President Bola Tinubu signed a constitutional amendment giving states a route to establish their own police forces. Policing had been under exclusive federal authority for decades. The change is a response to persistent security problems, but creating a legal path and getting the new services up and running are different things.
+
+Alex: And in the Arabian Peninsula, the Saudi-led coalition said a Houthi strike on a gas facility in southwestern Saudi Arabia caused a fire and injuries. Houthi-affiliated media separately accused the coalition of carrying out deadly strikes in Sanaa. That account was not independently verified in the reporting we checked.
+
+Maya: Two updates from the United Nations. Its Human Rights Council called on Myanmar to comply with the International Court of Justice judgment concerning genocide against the Rohingya. Separately, U.N. agencies and partners are seeking about thirty-seven billion U.S. dollars for humanitarian operations in twenty twenty-seven. That's what they're asking for, not what donors have pledged.
+
+Alex: Let's turn to markets. Software led Tuesday's rebound after recent losses. The iShares software fund, ticker I G V, closed December eighth at one hundred two dollars and sixty-five cents, up three point nine four percent. The Nasdaq Composite closed at twenty-four thousand twenty-six point one one, up zero point eight four percent on the day and roughly three point four percent for the year so far. The S and P five hundred gained zero point four eight percent.
+
+Maya: So was that a broad recovery?
+
+Alex: Not really. Microsoft gained about four percent, but Nvidia lost another zero point eight percent, extending its losing streak. Decliners outnumbered advancers across the major exchanges, even as the headline indexes rose. That makes the rebound look narrower than those index gains might suggest.
+
+Maya: Two more numbers before the Fed. Varonis closed December eighth at forty-nine dollars and eighty-seven cents, up zero point one eight percent. That's twelve cents, or roughly zero point two four percent, above Proofpoint's announced cash consideration of forty-nine dollars and seventy-five cents. Some quote feeds differed by a cent. The Bitcoin snapshot was from five thirty-six in the morning in Israel on December ninth: forty-six thousand nine hundred fifty-two dollars and thirty-eight cents, down zero point one five percent on the displayed quote and roughly twenty-one percent below its December first close. That's an early quote, not a closing price.
+
+Alex: The main event later today is the Federal Reserve decision. Economists widely expect a quarter-point increase, or twenty-five basis points. That's a forecast, not a decision already made. Investors will be reading the Fed's rate projections for twenty twenty-seven. The next U.S. consumer price report is scheduled for Thursday, December tenth, a separate piece of evidence about where inflation is going.
+
+Maya: There's an important update in the encryption debate. Reuters reported that Anthropic barred even vetted cybersecurity researchers from using its models to develop new ways of breaking existing encryption or standards designed to resist quantum computers. Google and Mozilla have also announced plans to move away from a widely used elliptic-curve standard. That's a more specific claim than saying either browser is abandoning all elliptic-curve cryptography.
+
+Alex: And what about the U.S. National Security Agency? It's collaborating with AI companies on protecting sensitive research, but has denied reports that it plans broader restrictions on encryption research. Critics warn that constraining independent work can make weaknesses harder to discover and verify. For engineering teams, plan the move to post-quantum cryptography, but also build in cryptographic agility: know what you use and make it possible to replace it if the evidence changes. A migration shouldn't leave you stuck with one new algorithm forever.
+
+Maya: On to science. University College London researchers found evidence in humans for a natural brake on inflammation. Understanding how the body ends an inflammatory response might eventually give doctors a more selective option than broadly suppressing immune activity. Arthritis and cardiovascular disease are two possible areas of relevance. The findings do not yet establish that a treatment using that pathway works for patients with either condition.
+
+Alex: In cancer research, a team used deep learning to map how glioblastoma cells change state. That ability to switch identities is one reason the brain cancer is so hard to treat. Changing certain molecular regulators made cells less able to switch and reduced aggressive behavior in experimental models. It's a promising direction, not evidence that a new treatment improves survival in patients.
+
+Maya: And on Enceladus, Saturn's icy moon, researchers looked at what happens to droplets that come from its underground ocean. As the droplets freeze and break apart, some compounds concentrate in certain ice grains rather than being distributed evenly.
+
+Alex: So a future spacecraft might have a better shot at detecting a chemical signature if it can sample the right grains from the moon's plume. But the finding is about how to look for signs of life. It does not show that life is there.
+
+Maya: Now for the highest-priority engineering story. HashiCorp spotted malicious activity involving its continuous integration systems on December fifth, issued a bulletin December seventh and updated it December eighth. It restricted new releases while it validates the build and distribution systems and remediates credentials. Researchers at Aikido reported that two automation accounts were compromised, with evidence of credential exposure across repositories including the Azure, Amazon and Google Cloud Terraform providers, along with Vault and Packer. Cloud identity tokens and credentials used for publishing and signing are among the categories under scrutiny.
+
+Alex: Does that mean the current Terraform downloads are compromised?
+
+Maya: HashiCorp says it found no evidence that published community or enterprise releases were compromised. It found no evidence that the Signore One signing key was stolen or compromised, and no unauthorized successful release signing in the December fourth through eighth records it reviewed. Vault community and enterprise binaries in scope passed its integrity checks. The company is still investigating Terraform providers and some Vault credential engines, so those findings are not a blanket all-clear.
+
+Alex: What would you do first if you manage centralized Terraform or Terragrunt pipelines?
+
+Maya: Share the vendor advisory with security and infrastructure teams. Temporarily suspend automated upgrades for Terraform, its providers and other affected HashiCorp software. Check for initialization jobs using the upgrade flag, including rules run by Renovate or Dependabot. Make sure trusted dot Terraform dot lock dot H C L files are committed. Pin your Terraform binaries and container image versions, use official provider distribution channels, and review artifact provenance, download records and infrastructure logs against the advisory's indicators. Review privileged continuous integration and deployment identities too. Wait for updated vendor guidance before resuming automatic upgrades.
+
+Alex: For an existing workflow with an already trusted lock file, you can init with lockfile set to read-only. That stops initialization from modifying the lock file. It doesn't independently prove that a previously downloaded binary is trustworthy. Those are different checks.
+
+Maya: Two release items next. Kubernetes lists December eighth patches for all three supported branches: one dot thirty-seven dot four, one dot thirty-six dot eight, and one dot thirty-five dot twelve. That's upstream; check Azure Kubernetes Service availability separately. Upstream version one dot thirty-five moves to maintenance on December twenty-eighth and reaches end of life on February twenty-eighth, twenty twenty-seven.
+
+Alex: The earlier engineering brief had the Dependabot requirement as unconfirmed. GitHub has now confirmed it directly: from February first, twenty twenty-seven, self-hosted Dependabot updates that use Docker will require Docker Engine twenty-three point zero point zero or newer. Below that floor, jobs will fail. It also applies to the machine that fetches Dependabot container images for an air-gapped instance. Check the server version on the runners themselves using docker version, and check the Docker-in-Docker image if your runner uses one. There's no other significant release confirmed in this sweep for Helm, KEDA, Kyverno, Backstage or Azure networking.
+
+Maya: One strategic idea from the AWS re:Invent platform-engineering analysis: people and autonomous agents are starting to use the same internal platform, but agents need interfaces they can call, not just a portal someone can click through.
+
+Alex: What would that look like in practice?
+
+Maya: Give each agent a short-lived environment, an identity of its own, access to organizational knowledge, and approved workflows exposed through APIs. Let the platform route requests to appropriate models and verify the results with checks that give the same answers to the same inputs. Those controls should apply whether the agent is using Azure, running a build, or proposing changes to Git-managed infrastructure.
+
+Alex: In Azure that could mean Microsoft Entra workload identity for each agent, short-lived pods in Azure Kubernetes Service for isolation, and role-based access scoped to the task. For repositories, use scoped GitHub App tokens. For infrastructure changes, use Terraform plan and Open Policy Agent to check the proposal, and OpenTelemetry traces so reviewers can reconstruct what the agent did. That's a proposed design, not a newly released product.
+
+Maya: And it connects right back to HashiCorp. An automation identity shouldn't have broad permission both to produce artifacts and to publish them. Today, concentrate on pausing automatic upgrades, checking the locks and provenance, and reviewing privileged identities. Then check Dependabot runner versions and Kubernetes patch availability. Longer term, give each agent only the access its job actually requires.
+
+Alex: That's the Wednesday, December ninth Morning Briefing. Thanks for listening.
+
+Public sources
+
+Huckabee and the West Bank: https://apnews.com/article/273f4f3e788df478e3ff08848d947cad
+IDF statement on the Syria crossing: https://www.timesofisrael.com/liveblog_entry/settler-activists-cross-border-into-syria-are-returned-to-israel-by-idf-troops/
+Gaza stabilization force and governance: https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/
+Gaza flooding: https://apnews.com/article/ae4c7e30eff2c5b5561dd0dfa1d9017e
+Gaza Health Cluster fuel update: https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/opt-health-cluster-fuel-engineoil-031226.pdf?download=true
+Saxony-Anhalt premiership: https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/
+United States and NATO: https://www.reuters.com/business/aerospace-defense/natos-rutte-retains-every-trust-trump-after-troop-threat-over-budget-deal-2026-12-08/
+France's nuclear plans, Élysée: https://www.elysee.fr/emmanuel-macron/2026/12/08/annonces-importantes-pour-lavenir
+UK under-sixteen social-media regulation: https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
+Nigeria's state police amendment: https://statehouse.gov.ng/president-tinubu-signs-into-law-the-state-police-bill/
+Yemen and Saudi Arabia: https://www.cfr.org/global-conflict-tracker/conflict/war-yemen
+UN Human Rights Council on Myanmar: https://www.ungeneva.org/en/news-media/meeting-summary/2026/12/human-rights-council-calls-myanmar-fully-comply-international
+UN humanitarian appeal: https://apnews.com/article/df5392c63844cf4a093c9cecbf2b07aa
+U.S. stock index closes: https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e
+Stock market breadth and company moves: https://portfolio-terminal.com/markets/stock-market-close/december-8-2026
+Software fund prices: https://ca.investing.com/etfs/ishares-goldman-sachs-software-historical-data
+Varonis price history: https://finance.yahoo.com/quote/VRNS/history/
+Proofpoint's acquisition announcement: https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-acquire-varonis-creating-global-leader-data-and-ai-security
+Bitcoin quote and historical comparison: https://finance.yahoo.com/quote/BTC-USD/history/
+December first Bitcoin close: https://www.statmuse.com/money/ask/bitcoin-price-1-2026
+Federal Reserve December calendar: https://www.federalreserve.gov/newsevents/2026-december.htm
+Market economists' Fed expectations: https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6
+Bureau of Labor Statistics release schedule: https://www.bls.gov/schedule/2026/12_sched_list.htm
+Anthropic's restrictions, Reuters: https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/
+Anthropic and OpenAI on cryptography: https://www.anthropic.com/news/joint-statement-cryptography
+NSA cooperation with AI labs: https://www.politico.com/news/2026/12/08/nsa-ai-encryption-research-foreign-spies-01199052
+Inflammation research, UCL: https://www.ucl.ac.uk/news/2026/jan/scientists-discover-natural-brake-could-stop-harmful-inflammation
+Glioblastoma paper: https://www.nature.com/articles/s41586-026-11177-0
+Enceladus Cassini study: https://pmc.ncbi.nlm.nih.gov/articles/PMC13614379/
+HashiCorp advisory: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844
+Independent incident research: https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
+Kubernetes patch schedule: https://kubernetes.io/releases/patch-releases/
+Kubernetes upstream release versions: https://kubernetes.io/releases/
+GitHub's Dependabot announcement: https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/
+Platform Engineering re:Invent analysis: https://platformengineering.com/features/platform-engineering-recap-from-aws-reinvent-2026/
