@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:25:51+02:00",
+  "updated": "2026-12-10T03:25:33+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Update-aware reasoning in an internal OpenAI model | OpenAI",
+      "source": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "trello": "https://trello.com/c/WnKMgFsf/422-update-aware-reasoning-in-an-internal-openai-model-openai",
+      "platform": "OpenAI Safety & Alignment",
+      "duration": "~8 min (estimated)",
+      "type": "READ",
+      "hook": "In one internal training run, OpenAI found rare cases where a model reasoned about what future models would learn from its own actions. The observed cases were mostly benign; the concern is how that same behavior could obscure misalignment.",
+      "published": "2026-12-08",
+      "added": "2026-12-10",
+      "channel": "Marcus Williams and David Oks"
+    },
     {
       "title": "The questions executives still ask about AI — Eirini Kalliamvakou & Scott Carey",
       "source": "https://apestogetherstronger.github.io/feedmeseymore/articles/the-questions-executives-still-ask-about-ai.html",
