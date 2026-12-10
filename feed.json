@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:25:33+02:00",
+  "updated": "2026-12-10T05:25:34+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "קהלת - בעברית פשוטה",
+      "source": "https://www.youtube.com/watch?v=Z69Ty9iLsLI",
+      "trello": "https://trello.com/c/2vD53HlW/423-%D7%A7%D7%94%D7%9C%D7%AA-%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%A4%D7%A9%D7%95%D7%98%D7%94",
+      "platform": "YouTube",
+      "duration": "כ־44 דקות",
+      "type": "WATCH",
+      "hook": "הקראה של ספר קהלת בעברית מודרנית, למי שרוצה לשמוע את הטקסט בלי להיתקע על העברית המקראית.",
+      "published": "2019-05-12",
+      "added": "2026-12-10",
+      "channel": "Avner Valer (אבנר ולר)"
+    },
     {
       "title": "Update-aware reasoning in an internal OpenAI model | OpenAI",
       "source": "https://openai.com/safety-alignment/update-aware-reasoning/",
