@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:25:34+02:00",
+  "updated": "2026-12-10T23:26:54+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,78 @@
     }
   ],
   "items": [
+    {
+      "title": "How to Win Friends and INFLUENCE People (Animated Book Summary)",
+      "source": "https://www.youtube.com/watch?v=rvgS9jTGbp4",
+      "trello": "https://trello.com/c/O9DvEGCf/424-how-to-win-friends-and-influence-people-animated-book-summary",
+      "platform": "YouTube",
+      "duration": "49:14",
+      "type": "WATCH",
+      "hook": "Skip to the section you want: the creator provides chapter markers for each principle.",
+      "published": "2025-05-05",
+      "added": "2026-12-10",
+      "channel": "Antidote"
+    },
+    {
+      "title": "Anthropic’s mathematician is hiding his work from OpenAI…",
+      "source": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "trello": "https://trello.com/c/ZNRxNglm/425-anthropics-mathematician-is-hiding-his-work-from-openai",
+      "platform": "YouTube",
+      "duration": "5:04",
+      "type": "WATCH",
+      "hook": "A quick overview of the claims, not a substitute for the proofs.",
+      "published": "2026-12-10",
+      "added": "2026-12-10",
+      "channel": "Fireship"
+    },
+    {
+      "title": "Why America can’t build ships anymore",
+      "source": "https://www.youtube.com/watch?v=3f2Oi4Dsi-k",
+      "trello": "https://trello.com/c/sBLIae2J/426-why-america-cant-build-ships-anymore",
+      "platform": "YouTube",
+      "duration": "15:00",
+      "type": "WATCH",
+      "hook": "A 15-minute look at U.S. shipbuilding capacity.",
+      "published": "2026-12-10",
+      "added": "2026-12-10",
+      "channel": "CaspianReport"
+    },
+    {
+      "title": "Future of AI: What happens in 2027 and 2028? | Daniel Kokotajlo and Lex Fridman",
+      "source": "https://www.youtube.com/watch?v=_Hd7iIltxgI",
+      "trello": "https://trello.com/c/58GM3HfV/427-future-of-ai-what-happens-in-2027-and-2028-daniel-kokotajlo-and-lex-fridman",
+      "platform": "YouTube",
+      "duration": "12:28",
+      "type": "WATCH",
+      "hook": "A shorter entry point to the interview’s AI-risk discussion.",
+      "published": "2026-12-07",
+      "added": "2026-12-10",
+      "channel": "Lex Clips"
+    },
+    {
+      "title": "Everything I Learned at McKinsey in 23 Minutes",
+      "source": "https://www.youtube.com/watch?v=wZTtiAcdSRo",
+      "trello": "https://trello.com/c/aYVYORC3/428-everything-i-learned-at-mckinsey-in-23-minutes",
+      "platform": "YouTube",
+      "duration": "22:56",
+      "type": "WATCH",
+      "hook": "Start with the section on finding the real constraint at 8:04.",
+      "published": "2026-11-28",
+      "added": "2026-12-10",
+      "channel": "Eric Partaker"
+    },
+    {
+      "title": "give me 22 minutes, you'll never struggle with networking again",
+      "source": "https://www.youtube.com/watch?v=ejzVUectnc4",
+      "trello": "https://trello.com/c/ytHmAow1/429-give-me-22-minutes-youll-never-struggle-with-networking-again",
+      "platform": "YouTube",
+      "duration": "22:46",
+      "type": "WATCH",
+      "hook": "A visual refresher that follows how a packet moves across a network.",
+      "published": "2026-11-20",
+      "added": "2026-12-10",
+      "channel": "Paolo Reyes"
+    },
     {
       "title": "קהלת - בעברית פשוטה",
       "source": "https://www.youtube.com/watch?v=Z69Ty9iLsLI",
