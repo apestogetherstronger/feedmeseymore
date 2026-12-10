@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-10",
+      "title": "Eisenkot’s confidence vote, Nvidia’s guarantees, and the HashiCorp cloud incident",
+      "description": "Maya and Alex cover Israel and world news, the Fed and markets, Nvidia and Adobe, three research stories, and what HashiCorp’s findings mean for Terraform teams.",
+      "seconds": 1006
+    },
+    {
       "date": "2026-12-09",
       "title": "HashiCorp’s security advisory, the Fed decision, and Gaza’s winter floods",
       "description": "Maya and Alex cover Israel and world news, the software-stock rebound, AI and encryption, three science stories, and what to check in Terraform pipelines.",

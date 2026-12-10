@@ -1,0 +1,129 @@
+Morning Briefing — December 10, 2026
+Eisenkot’s confidence vote, Nvidia’s guarantees, and the HashiCorp cloud incident
+
+Maya: Good morning. It’s Thursday, December tenth. Israel’s parliament is due to vote on a new government this evening. The Federal Reserve has raised rates, Nvidia’s delayed filing shows how much of the AI buildout it is helping to finance, and HashiCorp has drawn a sharper line around its cloud incident. Let’s start in Jerusalem.
+
+Alex: What changed overnight? Until now, Gadi Eisenkot was still negotiating for the votes he needed.
+
+Maya: Eisenkot’s Yashar party signed a coalition agreement with United Torah Judaism, or U T J. That breaks the party’s longstanding political alliance with Benjamin Netanyahu. The Knesset confidence vote is scheduled for five thirty this evening, Israel time. Eisenkot is expected to have enough support, but the vote hasn’t happened. Yashar lawmaker Elyasaf Peretz reportedly objected to the draft concessions and reliance on outside support from Arab-majority parties. There has also been reported dissent among ultra-Orthodox lawmakers.
+
+Alex: So there’s a coalition agreement, but not yet a new prime minister. What did they actually agree to do?
+
+Maya: The coalition commitments include establishing a state commission of inquiry into October seventh within two weeks and passing a military conscription law within ninety days. Eisenkot defended the concessions by saying the draft arrangement should bring ten thousand additional ultra-Orthodox soldiers into the Israel Defense Forces within two years. That is his projection, not a count of recruits. United Torah Judaism retains veto power over changes on religious affairs.
+
+Alex: There’s already been a vote on the courts, though. What did that change?
+
+Maya: Eisenkot’s parliamentary bloc passed a repeal of the law that would have restructured the Judicial Selection Committee. That rolls back a specific change to how judges would be selected, not the entire judicial overhaul. The proposed government’s guidelines also call for restrictions on settlement expansion and stronger enforcement against extremist settlers. Those guidelines are promises about future policy, unlike the repeal vote.
+
+Alex: And the opposition is already taking shape. Hundreds demonstrated outside the Knesset on Wednesday evening. Netanyahu accused Eisenkot of yielding to Arab political parties; Eisenkot rejected the accusation and said Netanyahu was deepening divisions. Those are competing political claims, not a substitute for the vote count.
+
+Maya: Separately, former prime ministers and former security officials are among those petitioning the High Court for stronger action on nationalist violence in the West Bank. One petition seeks a terrorist designation for hilltop youth and supporters. That’s a request to the court, not a designation already made. Security forces were also reported to be investigating suspected nationalist arson near Hebron. The brief found no newly confirmed major Israeli civilian aviation emergency, hijacking, or overseas attack against Jewish targets.
+
+Alex: Let’s go abroad. In Washington, Secretary of State Marco Rubio called comments by Ukraine’s President Volodymyr Zelenskyy ungrateful and gave a pessimistic assessment of efforts to negotiate an end to Russia’s war. The dispute highlights the gap between Washington and Kyiv over the terms of a possible settlement. It doesn’t tell us that the negotiations are over.
+
+Maya: In Saudi Arabia, an attack attributed to the Houthis struck Riyadh’s Kingdom Tower, with thirteen people reported injured. It’s another escalation in the Iranian-backed group’s campaign against Saudi Arabia. And South Korea’s military said North Korea launched several short-range ballistic missiles on Wednesday, its first such launch in thirty-nine days. It followed discussions between Seoul and Washington on nuclear deterrence. The sequence alone doesn’t establish why North Korea launched them.
+
+Alex: Britain has summoned Iran’s ambassador after a British-Iranian national was charged over alleged surveillance of Foreign Office personnel. A charge is an allegation, not a conviction. In Ireland, the lower house passed legislation to remove the requirement for a United Nations mandate for certain overseas deployments. The government says a veto at the Security Council can prevent legitimate peacekeeping missions. This is not the removal of every approval requirement for every mission.
+
+Maya: And the World Health Organization appealed to the United Nations Security Council to press for a truce in parts of the Democratic Republic of the Congo. Fighting in eastern Congo is hindering the Ebola response. The immediate aim is to let medical teams safely reach people, investigate cases, and contain transmission. A request for a truce is not a truce on the ground.
+
+Alex: On to money. The Federal Reserve raised its target rate by a quarter of a percentage point, or twenty-five basis points, to a range of four to four and a quarter percent. The vote was unanimous, and this was the second increase of the year. The Fed said inflation was still elevated and reaffirmed its two percent goal. There were signs that another increase is possible, not a binding promise.
+
+Maya: The market reaction sounds more dramatic than the closing numbers. What happened between the announcement and the close?
+
+Alex: The S and P five hundred dropped about one point four percent intraday after the decision, then recovered to finish up one hundredth of a percent. Treasury yields swung and then eased. The Nasdaq Composite finished at twenty-four thousand sixty-three point three eight, up zero point one six percent on Wednesday and roughly three and a half percent for the year. The next scheduled check on inflation is today’s United States consumer price report. More expensive borrowing matters in particular to companies financing AI infrastructure with debt.
+
+Maya: Give us the rest of the market snapshot, starting with software.
+
+Alex: On December ninth, the software exchange-traded fund I G V closed at one hundred one dollars and twenty-three cents, down one point three eight percent, giving back some of Tuesday’s gains. Varonis closed at fifty dollars on Yahoo Finance, up zero point two six percent. ChartExchange showed fifty dollars and one cent. At the fifty-dollar quote the premium over Proofpoint’s announced forty-nine dollar and seventy-five cent acquisition price was twenty-five cents, about half a percent.
+
+Maya: And Bitcoin is a different clock. CoinGlass put it at about forty-nine thousand twenty-five dollars and ninety cents at five oh seven this morning Israel time, up four point three three percent over the preceding twenty-four hours. It reportedly briefly traded above fifty-one thousand the day before. That rolling crypto change isn’t directly comparable with a Wednesday stock-market close.
+
+Alex: The Nvidia filing brings us back to AI financing. Its maximum exposure under guarantees was one hundred eighteen billion dollars. One hundred five billion of that is contingent credit support tied to an Ohio data-center buildout with S B Energy for a customer affiliated with OpenAI. Nvidia said it had made no guarantee payments. The cap isn’t cash spent or a forecast of losses.
+
+Maya: So how does a chipmaker wind up with that kind of exposure?
+
+Alex: It’s selling processors, but it’s also backing some of the infrastructure that houses them. If a customer or project runs into trouble and the guarantee terms are met, the financial risk can come back to the supplier. Separate from the guarantees, Nvidia said it had bought or committed to roughly eleven billion dollars of new equity investments through December seventh, and it disclosed roughly one point eight billion in impairments on private-company investments.
+
+Maya: And a correction worth making explicit: Jensen Huang isn’t currently out as chief executive. Reuters reported that he resigned in November, forfeiting up to one hundred eighty-nine million dollars in unvested equity, and was then reinstated. His annual base salary is one dollar through fiscal twenty twenty-eight. Nvidia identified four material weaknesses in financial reporting controls and says they did not lead to a financial-statement misstatement. A controls weakness still matters: it raises the risk that a future material error isn’t caught in time.
+
+Alex: Adobe is a different angle on AI spending. It reported over four hundred fifty million dollars of AI-first revenue for fiscal twenty twenty-six, more than triple the previous year. Adobe set annual records for revenue and operating cash flow, and exceeded its own targets for revenue and earnings per share. Chief executive Anil Chakravarthy outlined a shift toward AI agents in creative work, productivity, and customer experience. That’s evidence some buyers are paying for the products. It doesn’t establish the profitability of those AI products.
+
+Maya: Now three research stories, with a distinction between when they appeared in the news and when the research came out. The optical story is about a tiny device that takes one laser wavelength and generates three more. It uses an array of microscopic rings to keep light circulating and interacting. That lets it make light at twice, three times, and four times the starting frequency without actively retuning the rings or using extra heating to do it.
+
+Alex: And it really is a component, not an optical computer. It could simplify light sources for optical or quantum computing and for very precise measurements. The paper was published in Science in twenty twenty-five and covered again this week. This result doesn’t establish how it will scale commercially.
+
+Maya: The wound-healing result also predates the latest coverage. Researchers used a drug called A B T two sixty-three on the skin of aging mice to reduce senescent cells. Those are cells that have stopped dividing and can interfere with tissue repair. By day twenty-four, eighty percent of treated mice had fully healed, compared with about fifty-six percent in the control group.
+
+Alex: Notice the order: the experiment looked at healing after topical pretreatment. It’s a clue about regeneration in aged tissue, not evidence that the drug safely treats existing wounds in people. Neither human effectiveness nor safety for that purpose was established.
+
+Maya: The last research story asks how one earthquake might influence another fault thousands of kilometers away. University of Hong Kong researchers modeled what happens when seismic waves pass through a fault zone containing fine crushed rock and fluid. In their model, higher pressure in the fluid can reduce the force holding the fault surfaces together. Pressure can take time to dissipate, so an effect could outlast the passing waves.
+
+Alex: That offers a mechanism for some delayed remote triggering, not a way to predict when or where the next earthquake will happen. The Science Advances paper appeared in June; it was covered again this week.
+
+Maya: Let’s finish with platform engineering. HashiCorp’s December ninth update, issued at sixteen thirteen U T C, confirms unauthorized access in H C P Terraform, the hosted product previously called Terraform Cloud. HashiCorp suspended that service as part of its response. Its published bulletin puts self-managed Terraform and self-hosted Vault outside the scope of that unauthorized access.
+
+Alex: Can you trust the Terraform provider for Azure, then? That’s a different question from whether you trust the hosted service.
+
+Maya: Yes, and here’s what HashiCorp actually verified. It authenticated the published binaries for the products it reviewed and verified release integrity for its own Terraform providers, including Azure R M, A W S, and Google Cloud. Third-party and community providers not maintained by HashiCorp are outside the scope of that review. The company hasn’t established customer-data exposure in the update. It says it will notify clients if it determines there was an impact.
+
+Alex: If your Terraform and Terragrunt jobs run independently in Azure DevOps, that reduces the direct concern from the hosted breach. But first inventory which teams actually use H C P Terraform, including for remote state or runs you don’t manage centrally. Don’t treat verified binaries as permission to resume auto-upgrades. The bulletin’s earlier precaution is to temporarily avoid them; the newer update didn’t explicitly withdraw it. Pin dependencies, use official distribution, and review your logs and the latest official guidance before lifting that precaution.
+
+Maya: What would you change about the design of a platform, beyond responding to this one incident?
+
+Alex: Keep two independent trust checks. For the artifact, check signatures, provider checksums, dependency locks, and how the release was built and published. For the environment running it, check the runtime identity, access to state files, cloud credentials, and isolation between jobs. A valid signature doesn’t stop a compromised runtime from using a valid tool with a stolen credential. The same separation is useful for hosted coding agents and systems that automatically remediate infrastructure. Verify the code they propose separately from the identity and permissions of whatever runs it.
+
+Maya: On the calendar, Microsoft retires the Azure Linux with O S Guard public preview in Azure Kubernetes Service today. That applies to O S Guard preview node pools, not every Azure Linux pool. Microsoft stops security patches, new images, and new affected pools from December tenth. Then on March tenth, twenty twenty-seven, it removes existing node images: scaling and remediation like reimaging or redeploying can fail.
+
+Alex: Inventory those pools now and move affected workloads to Azure Container Linux. Microsoft documents both in-place migration and moving workloads to a new pool. Separately, Microsoft issued December patches for self-hosted Azure DevOps Server on December eighth. Check your installed version and its servicing instructions. Customers on the hosted Azure DevOps Services don’t manually install those server patches.
+
+Maya: A short release roundup before we go. Open Policy Agent, or O P A, one point twenty-three point one is a security maintenance update for dependencies and the Go toolchain, with no reported change to policy behavior from one point twenty-three point zero. That’s relevant if you use O P A to enforce infrastructure policy or validate Terraform plans. Review it and test your rules on the patched version.
+
+Alex: Helm has security maintenance releases four point three point three and three point twenty-two point two, both published December sixth. The maintainers recommend upgrading to the patched release for your branch. Container D released two point four point three and two point three point eight on December third, with maintenance work including changes to the default AppArmor profile. Backstage one point fifty-eight point zero, next dot two, is a prerelease. Check the upstream release details for your branch before deploying; a prerelease isn’t a recommendation for production. The roundup found no additional material update for Argo C D, KEDA, Kyverno, Azure Functions, GitHub Copilot, or agentic tooling.
+
+Maya: The two things to watch today are the Knesset vote and the United States inflation release. If you run infrastructure, check for hosted Terraform exposure and O S Guard preview pools first. That’s the Morning Briefing for December tenth.
+
+PUBLIC SOURCES
+
+Israel: The Times of Israel, Knesset vote and coalition support — https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/
+The Times of Israel, coalition agreement — https://www.timesofisrael.com/liveblog_entry/in-major-breakthrough-eisenkots-yashar-inks-coalition-deal-with-utj-breaking-netanyahus-long-standing-political-bloc/
+Israel.com, coalition commitments — https://www.israel.com/news/eisenkot-coalition-deals-promise-a-state-inquiry-and-a-draft-law-within-90-days
+The Times of Israel, Eisenkot's draft estimates — https://www.timesofisrael.com/eisenkot-seeks-to-defend-haredi-draft-deal-in-tense-meeting-with-idf-service-activists/
+The Times of Israel, proposed settlement and enforcement policy — https://www.timesofisrael.com/coalition-deal-indicates-eisenkot-will-act-to-rein-in-settler-violence-settlement-expansion/
+The Times of Israel, judicial repeal — https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/amp/
+The Jerusalem Post, High Court petitions — https://www.jpost.com/israel-news/article-917623
+Israel.com, Hebron Hills arson investigation — https://www.israel.com/news/warehouse-set-on-fire-near-yatta-graffiti-reads-regards-to-susya
+
+World: Reuters, Rubio and Ukraine — https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/
+Al Jazeera, Riyadh reporting — https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh
+Yonhap, South Korea's military assessment — https://en.yna.co.kr/view/AEN20261209009252315
+UK Foreign Secretary, surveillance charge and diplomatic response — https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk
+RTÉ, Irish lower house vote — https://www.rte.ie/news/2026/1209/1602309-triple-lock/
+WHO, December 9 statement to the Security Council — https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026
+
+Markets and technology: Federal Reserve, December 9 decision — https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf
+U.S. Bureau of Labor Statistics, December release calendar — https://www.bls.gov/schedule/2026/12_sched_list.htm
+AP, December 9 market reaction — https://apnews.com/article/4edcac40c482ff96b1e1e8588b523aed
+AP, December 9 closing snapshot — https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca
+Yahoo Finance historical prices, Nasdaq Composite — https://finance.yahoo.com/quote/%5EIXIC/history/
+Yahoo Finance historical prices, IGV — https://finance.yahoo.com/quote/IGV/history/
+Yahoo Finance and ChartExchange, Varonis historical prices — https://finance.yahoo.com/quote/VRNS/history/ and https://chartexchange.com/symbol/nasdaq-vrns/historical/
+Proofpoint, Varonis merger announcement filed with the SEC — https://www.sec.gov/Archives/edgar/data/1361113/000121390026109901/ea030861001ex99-1.htm
+CoinGlass, Bitcoin (live page; the episode states the snapshot time) — https://www.coinglass.com/currencies/BTC
+Nvidia, quarterly filing and separate executive compensation filing — https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm and https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm
+Reuters, Nvidia filing and CEO compensation — https://www.reuters.com/legal/litigation/takeaways-nvidias-delayed-quarterly-filing-ceo-pay-cut-2026-12-10/
+Adobe, fiscal 2026 earnings release — https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf
+
+Research: Science, integrated photonics — https://doi.org/10.1126/science.adu6368
+Aging Cell, topical ABT-263 and wound healing in mice — https://pmc.ncbi.nlm.nih.gov/articles/PMC11810067/
+Science Advances, remote earthquake triggering — https://pmc.ncbi.nlm.nih.gov/articles/PMC13292997/
+
+Platform engineering: HashiCorp's security bulletin — https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+Microsoft, AKS OS Guard retirement — https://github.com/Azure/AKS/issues/5950
+Microsoft, December Azure DevOps Server patches — https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/
+Project release notes: https://github.com/open-policy-agent/opa/releases/tag/v1.23.1
+https://github.com/helm/helm/releases/tag/v4.3.3
+https://github.com/helm/helm/releases/tag/v3.22.2
+https://github.com/containerd/containerd/releases/tag/v2.4.3
+https://github.com/containerd/containerd/releases/tag/v2.3.8
+https://github.com/backstage/backstage/releases/tag/v1.58.0-next.2
