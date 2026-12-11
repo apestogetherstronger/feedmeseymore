@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-11",
+      "title": "Eisenkot takes office, Wall Street sells off, and Helm changes schema validation",
+      "description": "Maya and Alex cover Israel’s new cabinet, world news, market quotes, Gemini and AI governance, three research stories, and what to test before upgrading Helm or Argo CD.",
+      "seconds": 1267
+    },
+    {
       "date": "2026-12-10",
       "title": "Eisenkot’s confidence vote, Nvidia’s guarantees, and the HashiCorp cloud incident",
       "description": "Maya and Alex cover Israel and world news, the Fed and markets, Nvidia and Adobe, three research stories, and what HashiCorp’s findings mean for Terraform teams.",

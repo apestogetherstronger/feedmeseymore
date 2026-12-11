@@ -1,0 +1,155 @@
+Morning Briefing | December 11, 2026
+Eisenkot takes office, Wall Street sells off, and Helm changes schema validation
+
+Maya: Good morning. It's Friday, December eleventh. Israel has a new prime minister, Wall Street sold off almost across the board, and a Helm security fix could break chart rendering when you upgrade Argo C D. Let's start with what the vote actually tells us.
+
+Alex: Gadi Eisenkot is Israel's fifteenth prime minister, and his cabinet is the thirty-eighth government. The Knesset approved it by fifty-eight votes to fifty, with eleven abstentions and one member absent. He and his ministers were sworn in. Benjamin Netanyahu moves to the opposition, where he's vowed to bring the government down and return to power.
+
+Maya: Fifty-eight is less than half of the hundred and twenty seats. So what made it enough?
+
+Alex: More lawmakers voted yes than no. Support from Ra'am, abstentions by lawmakers from the Joint List and backing from most United Torah Judaism lawmakers mattered. That's how the government took office. Keeping those groups together, or finding a different majority on individual votes, is a separate challenge. This is a minority government with support and forbearance across groups that disagree on a lot.
+
+Maya: International reaction came quickly. Donald Trump congratulated Eisenkot by phone and told Axios he'd invited him to the White House. Eisenkot's office described a commitment to stronger bilateral ties but didn't mention the invitation in its own account. No date for the visit was announced. European leaders also welcomed the change; France's Emmanuel Macron expressed hope for better relations. Yechiel Leiter, Israel's ambassador in Washington, reportedly planned to resign. That's a report of his intention, not a confirmed departure.
+
+Alex: The new government approved an eight-member national security cabinet in its first decision. Eisenkot heads it. It includes Defense Minister Avigdor Lieberman, Foreign Minister Yair Lapid and National Security Minister Yair Golan. And in his first interview as opposition leader, Netanyahu said he would support Eisenkot if Eisenkot decided on military action against Iran. That was a statement of political support, not an announcement that action had been decided.
+
+Maya: How about the actual transfer of power?
+
+Alex: The two prime ministers were expected to meet briefly without the traditional ceremony. Several outgoing ministers reportedly declined customary handovers, and there were disagreements over arrangements in some incoming ministries too. Police said they arrested four people after a protest outside Eisenkot's home. There were demonstrations outside other incoming leaders' homes as well.
+
+Maya: Two separate security reports. In the West Bank, Israeli forces detained a Palestinian suspect after a vehicle struck and injured an Israeli civilian. The circumstances, including intent, remained under investigation. And the Israeli military said it acted against a suspicious aerial target over southern Syria; it said no civilian warning sirens sounded in Israel. Neither report answers every question about what happened. The morning sweep didn't turn up a newly confirmed major Israeli civilian aviation emergency or hijacking, or a mass-casualty attack against Jewish targets abroad in the sources reviewed.
+
+Alex: In Lebanon, protests by Hezbollah supporters disrupted access to government offices and forced the postponement of a cabinet meeting. That's separate from the United Nations discussion over peacekeeping in the south. The existing mandate for the U N Interim Force in Lebanon, known as UNIFIL, ends December thirty-first. A proposed resolution would stick with that end date while putting off decisions about future international support until March.
+
+Maya: So the mandate expiring isn't the same as every peacekeeper leaving by New Year's Eve, or a replacement mission already being agreed.
+
+Alex: Exactly. The expiration is a mandate date; the existing resolution provides for an orderly withdrawal afterward. The shape of any successor support is still a decision to be made.
+
+Maya: In Washington, the House and Senate still have differences to resolve on the annual defense authorization bill. Both versions set a base defense budget of roughly one point one five trillion dollars. Lawmakers are also seeking disclosure on the cost of the war with Iran and findings from investigations into deadly incidents. The bill envisages four hundred million dollars in longer-term assistance to Ukraine. That's for support over time, not an immediate transfer, and the unified bill is not yet final.
+
+Alex: On diplomacy, White House envoy Steve Witkoff met Vladimir Putin on Thursday, following a discussion between Trump and Ukrainian President Volodymyr Zelenskyy. Zelenskyy described discussion of possible additional U S sanctions on Russia. Those are a potential pressure tool, not sanctions newly imposed in this round. There was no announced breakthrough toward ending the war.
+
+Maya: South Korea's National Assembly voted to impeach Supreme Court Chief Justice Jo Hee-de, a first for the country. The vote suspended him from carrying out his duties and put the case before the Constitutional Court. It did not in itself remove him permanently. It's a sharp escalation in the confrontation between lawmakers and the judiciary.
+
+Alex: Two humanitarian updates before markets. A joint assessment projects that eight point seven million people could face acute food insecurity in South Sudan during the twenty twenty-seven lean season. That's a projection of need if conditions aren't addressed, not an estimate of fatalities. Separately, the Maldives declared a national state of disaster as Cyclone Kaani approached.
+
+Maya: Turning to markets. Thursday, December tenth, looked far worse than just a bad day for a few large technology stocks. Nearly ninety-five percent of the S and P five hundred constituents fell. The S and P lost two point nine one percent, the Dow dropped three point one three percent, and the Nasdaq Composite lost three point zero three percent.
+
+Alex: The Nasdaq closed at twenty-three thousand, three hundred thirty-four point three four. It's still up about four tenths of a percent for the year, but only just. The S and P closed nine point nine percent below its all-time high, very close to the conventional ten-percent threshold for a correction.
+
+Maya: What set that off? The inflation number sounds less alarming if you look only at the month.
+
+Alex: The November consumer price index fell one tenth of a percent from October, on a seasonally adjusted basis. But it was still three point seven percent higher than a year earlier. The numbers were in line with forecasts cited in market coverage. What worried investors was persistent annual inflation, the possibility of further Fed rate increases, and whether financing for A I infrastructure can hold up. Those are market explanations, not proof of any one cause for the selloff.
+
+Maya: Broadcom was an exception. It gained about two percent after a strong earnings report and upbeat guidance. Put that beside the Nasdaq's roughly three-percent fall and Nvidia's drop of more than five percent. One reasonable interpretation is that investors are getting more selective about who already has operating results and who bears the risk if the spending forecasts don't pan out.
+
+Alex: Four timestamped readings. Varonis, ticker V R N S, closed Thursday at forty-nine dollars and sixty-seven cents on ChartExchange, down point six six percent. Another quotation had forty-nine sixty-six. The announced cash acquisition consideration is forty-nine seventy-five per share; the first quote is eight cents below that, about point one six percent. The market quote is not a guarantee the acquisition will close.
+
+Maya: And I G V, the iShares expanded tech-software exchange-traded fund, closed Thursday at ninety-seven dollars and seventy-three cents, down three point four six percent. The morning report puts software stocks roughly seven and a half percent down for the year. The Nasdaq's close and three point zero three percent decline were for Thursday too. Bitcoin, by contrast, trades continuously.
+
+Alex: The early Friday Yahoo Finance snapshot in the report, at five forty-eight a.m. Israel time, put Bitcoin at forty-six thousand five hundred sixty-one dollars and eighty-one cents, down four point seven three percent on that display. The last digits are provider- and time-specific, so don't treat that as a live price. Nearby market quotes support the direction of the move. The report also put the decline over Thursday's U T C trading day at roughly seven percent. A rolling snapshot and a calendar-day move don't use the same starting time.
+
+Maya: Let's stay with A I, but move from what markets are pricing to what enterprises can actually use. Google is expanding the Gemini agent for business globally. What's new isn't just reach, right?
+
+Alex: Right. Google confirmed administrators can opt in to Anthropic Claude alongside Gemini, and announced that OpenAI models would follow in preview. Those aren't all generally available in every tenant today. Google describes specialized collaborators called Minis, centrally managed controls, and no-code agent building. Its announcements and rollout coverage point to integrations spanning business tools such as Jira, Microsoft three sixty-five, Salesforce, ServiceNow and Slack, plus data platforms including BigQuery, Databricks and Snowflake. Check individual availability and permissions rather than assuming the entire list is enabled everywhere.
+
+Maya: It means Google wants to be the place that runs and governs agents, even when Google doesn't supply every model. More than one model can reduce dependency on a single model provider. But if your permissions and workflows all sit in one orchestration platform, it doesn't remove platform lock-in.
+
+Alex: The Reserve Bank of India also published principle-based, voluntary guidance for A I in financial institutions. It calls for defined autonomy and tool permissions, human approval for designated actions, ways to override or suspend or terminate an agent, and accountability for third-party systems. The institution still owns the risk. For engineers, that translates into authorization, approval gates, an audit trail and a way to stop a system that stops behaving. It's guidance, not a claim that a new blanket legal requirement is already in force.
+
+Maya: Three research stories, and publication dates matter here. The December coverage about a possible cancer treatment traces back to an August paper from a team led by the University of Texas at Austin. What's the idea?
+
+Alex: An experimental compound makes cancer cells consume more glucose while blocking their ability to use fat for energy. The idea is to exploit a metabolic dependency rather than simply stop cell division. The researchers see potential beyond one type of cancer, but this is early experimental work. It hasn't established human safety or effectiveness. And it is not a reason to change your diet or treatment.
+
+Maya: Another research story circulating this week involves spirulina. Conventional spirulina has lots of inactive B twelve lookalikes, so it's not a reliable source of the vitamin. Researchers found that controlling the light environment during cultivation can help produce biologically active B twelve. The foundational research dates to twenty twenty-four; new coverage doesn't make it a new experiment. In fact, not every artificial lighting setup raises B twelve. The conditions matter.
+
+Alex: The appeal is a potentially sustainable source of an active form of the vitamin. But a lab result doesn't prove that a given product is commercially available or that people will absorb enough of it. This does not make ordinary spirulina an evidence-based substitute for a reliable B twelve source.
+
+Maya: And now the planet that disappears without going anywhere. Researchers led by U C L A followed a giant exoplanet called T O I twenty-five thirty-five B. Its orbit appears to be tilting relative to us because of another, unseen object's gravity. A transit is when a planet passes in front of its star from our point of view and briefly dims it. If the orbital angle shifts far enough, that little dip goes away.
+
+Alex: The planet stays in orbit. Our alignment changes. The study says the transits disappeared while the researchers were watching; future viewing depends on how the orbit moves. Measuring that change gives astronomers clues to gravitational interactions and how planetary systems evolve.
+
+Maya: On to platform engineering. Start with the thing I'd put on an upgrade checklist this morning: Helm. Why might a release that fixes security bugs also break a chart that worked yesterday?
+
+Alex: Helm four point three point three and three point twenty-two point two change how the values schema resolves references. A reference to another definition inside the same JSON document still works. References to an external H T T P S URL, external H T T P URL, or a local file URL are refused. That includes schemas in dependencies and subcharts. If you have one of those references, validation and manifest rendering may fail.
+
+Maya: And the bundled Helm matters independently of the Helm on a developer's laptop. Argo C D three point six point six bundles Helm four point three point three. So test rendering with the same version your GitOps controller will actually run. Audit centrally maintained charts and dependencies first. Prefer including the referenced definitions in the schema over switching off schema validation altogether.
+
+Alex: The Helm team published seven advisories on December sixth, with its explanatory post on the seventh. The source brief groups the risks into six categories. External schema resolution carried risks of unexpected server-side requests and excess memory use. Unbounded chart downloads, archives with too many entries and deeply nested subchart archives likewise could exhaust memory. Missing provenance files could undermine package verification, and dependency handling could send registry credentials somewhere they weren't intended to go.
+
+Maya: Shared build runners and GitOps controllers are particularly exposed because they render charts from more than one team. Even ordinary local rendering and linting commands could encounter the schema issue without connecting to Kubernetes. That's why the order is audit, compatibility-test, then patch promptly. You don't have to choose between patching and keeping validation on.
+
+Alex: Two Argo C D application releases in the morning brief: three point six point six and three point five point twelve. Three point six point five and three point five point eleven were tagged but never published because the release builds failed. Use published releases rather than relying on the presence of a tag. The Argo C D Helm chart version noted in the brief is ten point twenty point nine, a separate version number from the application.
+
+Maya: The changes across the releases and chart include honoring the configured proxy when using workload identity to authenticate to Azure Container Registry. If you use private Azure networking, test that path before rolling the upgrade out widely. There's also better handling of temporary Horizontal Pod Autoscaler metric failures, diff-cache invalidation after an unknown sync status, configurable volume sources for components and configurable resource limits for the Redis initialization job.
+
+Alex: The update on HashiCorp is mostly an uncertainty update. HashiCorp has reported unauthorized access within the H C P Terraform environment. Customers have raised concerns about availability, access to state files, and whether workspace credentials could have been exposed. We did not verify a new official forensic finding beyond the prior update, and customer concern is not evidence of customer-data exfiltration. Watch the vendor's incident notice for what has been confirmed and which customers, if any, receive specific instructions.
+
+Maya: The other big DevOps item is GitHub Copilot's public preview of programmatic tool calling. What's different from an agent calling the same three tools in order?
+
+Alex: In a sequential workflow, the model requests a tool, gets the response, decides on the next tool, and repeats. With programmatic calling, the model can ask a restricted local JavaScript runtime to do the predictable steps: call one approved tool, use its output in the next call, loop, filter and aggregate. The model then gets the result it needs rather than each intermediate output. Think of a hundred-repository compliance check that returns only the repositories needing attention.
+
+Maya: Does the program get a new path around tool permissions?
+
+Alex: GitHub says the runtime has no independent access to the filesystem, network or shell. Existing permissions, hooks and sandbox controls still apply. Potential gains are fewer trips back to the model, less context and token consumption, and more predictable processing. Those aren't guaranteed or independently benchmarked. The case for it is strongest when there's a well-understood part of the job that doesn't need fresh model judgment at every step.
+
+Maya: What's the minimum version if you want to try it?
+
+Alex: Copilot C L I one point zero point one twenty-three; the Copilot application one point seven point zero; or the Copilot S D K two point zero point eleven. It's off by default in preview. In the C L I, open settings, turn on programmatic tool calling and restart. The S D K has a session-level tool setting for enabling it. The transcript includes GitHub's announcement for the exact setting names.
+
+Maya: Where would you test it first?
+
+Alex: A read-only Terraform drift evaluation. Run the same fixed set of plan results through sequential and programmatic variants; compare tokens, wall-clock time and successful completion against expected results. And make sure the filtered result still surfaces unusual cases worth a closer look. Other candidates are Azure discovery across subscriptions, correlating Kubernetes events, logs and resource status, chaining dependent Model Context Protocol integrations, batch repository compliance, and lower inference overhead in software-factory workflows.
+
+Maya: So the order of work: high priority, audit Helm charts and upgrade vulnerable installations after testing. Medium to high, stage-test Argo C D three point six point six and try Copilot's preview in a bounded experiment. Medium, test the Azure registry proxy fix where your deployment uses it. And treat performance benchmarking as research until you've measured it. Today's DevOps brief didn't confirm other significant changes for Azure Kubernetes Service, Terraform releases, KEDA, Kyverno, Backstage or Azure Functions. The overall urgency is medium to high, driven by the Helm upgrade risk.
+
+Alex: That's Friday's Morning Briefing. Israel's new government is sworn in; Thursday's selloff was broad; and if you're rolling out the Argo update, the time to check your Helm schemas is before you upgrade.
+
+Maya: Thanks for listening. The transcript has the sources and the exact software versions.
+
+Public sources and technical references
+
+Israel
+- Reuters, confidence vote and coalition — https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/
+- Times of Israel, new cabinet and Trump call — https://www.timesofisrael.com/liveblog-december-11-2026/
+- Times of Israel, cabinet handovers and timing — https://www.timesofisrael.com/eisenkot-netanyahu-to-hold-brief-handover-meeting-without-formal-transition-ceremony/amp/
+- Times of Israel, police report of four arrests — https://www.timesofisrael.com/liveblog_entry/four-arrested-over-protest-outside-eisenkots-house-police/
+- Times of Israel, West Bank incident and December 10 diplomatic updates — https://www.timesofisrael.com/live/
+- Times of Israel, military statement on the aerial target — https://www.timesofisrael.com/liveblog_entry/idf-says-it-launched-interceptor-missile-at-suspicious-target-over-syria/
+
+World
+- Reuters, Lebanese cabinet meeting postponed — https://www.reuters.com/world/middle-east/hezbollah-supporters-block-roads-bid-disrupt-lebanese-cabinet-meeting-2026-12-10/
+- UN Peacekeeping, resolution on the existing UNIFIL mandate — https://peacekeeping.un.org/en/node/130538
+- Associated Press, draft UNIFIL resolution — https://apnews.com/article/un-lebanon-peacekeeping-force-hezbollah-disarm-us-89f2c73ad48299ba12294960d2521b6a
+- Associated Press, defense authorization negotiations — https://apnews.com/article/b49a62fa840d3f07852ac4d8a1e23993
+- Council on Foreign Relations, December 10 briefing on Witkoff and Putin — https://link.cfr.org/public/41015593
+- Politico, December 10 interview with Volodymyr Zelenskyy — https://www.politico.com/news/2026/12/10/volodymyr-zelenskyy-interview-transcript-01204867
+- Yonhap, South Korean chief justice impeachment — https://en.yna.co.kr/view/AEN20261210005053315?section=national%2Fnational
+- UNICEF and partners, South Sudan outlook — https://www.unicef.org/southsudan/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child
+- Maldives President's Office, Cyclone Kaani declaration — https://presidency.gov.mv/Press/Article/37854
+
+Markets and technology
+- Associated Press, December 10 market close and breadth — https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8
+- US Bureau of Labor Statistics, November CPI — https://www.bls.gov/news.release/cpi.htm?lv=true
+- Broadcom earnings release filed with the SEC — https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+- Varonis price history — https://chartexchange.com/symbol/nasdaq-vrns/historical/
+- Varonis acquisition terms filed with the SEC — https://www.sec.gov/Archives/edgar/data/1361113/000121390026109901/ea030861001ex99-1.htm
+- IGV price history — https://uk.investing.com/etfs/ishares-goldman-sachs-software-historical-data
+- Bitcoin historical series; the intraday Yahoo snapshot quoted in the episode is timestamped and isn't reproduced by this daily series — https://finance.yahoo.com/quote/BTC-USD/history/
+- Google, Gemini agent rollout and supported models — https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+- Google Cloud, agent, Minis and data integrations — https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
+- Reserve Bank of India, responsible AI guidance — https://www.rbi.org.in/scripts/BS_CircularIndexDisplay.aspx?Id=13782
+
+Research
+- UT Austin, August cancer-metabolism study — https://cns.utexas.edu/news/research/experimental-drug-turns-cancers-favorite-fuel-sugar-against-it
+- Original spirulina study — https://link.springer.com/article/10.1007/s44187-024-00152-1
+- UCLA, transits of TOI-2535 b — https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top
+- Astrophysical Journal Letters, exoplanet paper — https://iopscience.iop.org/article/10.3847/2041-8213/aeb4a4
+
+Platform engineering
+- Helm security releases 4.3.3 and 3.22.2 — https://docs.helm.sh/blog/security-release-v4.3.3-v3.22.2/
+- Argo CD 3.6.6 — https://github.com/argoproj/argo-cd/releases/tag/v3.6.6
+- Argo CD 3.5.12 — https://github.com/argoproj/argo-cd/releases/tag/v3.5.12
+- Argo CD Helm chart 10.20.9 — https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.9
+- HashiCorp, HCP Terraform incident notice — https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W
+- GitHub Copilot, programmatic tool calling and exact settings — https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
