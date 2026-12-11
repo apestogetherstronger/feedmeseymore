@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:26:54+02:00",
+  "updated": "2026-12-12T01:26:48+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,41 @@
     }
   ],
   "items": [
+    {
+      "title": "The AI Takeover Has Completely Backfired.",
+      "source": "https://www.youtube.com/watch?v=7jKH8ROESz0",
+      "trello": "https://trello.com/c/G9ShX8Rq/432-the-ai-takeover-has-completely-backfired",
+      "platform": "YouTube",
+      "duration": "14:25",
+      "type": "WATCH",
+      "hook": "Four practical ways to stay useful as AI takes on more coding: own the work, keep it running, learn the house style, and decide what is worth building.",
+      "published": "2026-12-11",
+      "added": "2026-12-12",
+      "channel": "A Life Engineered"
+    },
+    {
+      "title": "Intro to verification engineering — Szymon Rybczak",
+      "source": "https://x.com/SzymonRybczak/status/2131046918667030686?a=hwKo53WYSCPVu-HCqig&s=19",
+      "trello": "https://trello.com/c/Do4cDUtu/431-intro-to-verification-engineering-szymon-rybczak",
+      "platform": "X article",
+      "duration": "~5–6 min read (estimate).",
+      "type": "READ",
+      "hook": "Stop acting as your coding agent's manual QA: combine stable assertions, adaptive UI actions and fast, actionable feedback.",
+      "published": null,
+      "added": "2026-12-11",
+      "channel": "Szymon Rybczak (@szymonrybczak)"
+    },
+    {
+      "title": "Eval Engineering 101 — Daniel Moka",
+      "source": "https://x.com/dmokafa/status/2131025185046200740?a=Oj6is1IehqX7bwRwuQY&s=19",
+      "trello": "https://trello.com/c/vEtzCNVb/430-eval-engineering-101-daniel-moka",
+      "platform": "X article",
+      "duration": "~8–10 minutes (estimated).",
+      "type": "READ",
+      "hook": "Treat AGENTS.md like production code: measure whether each instruction actually improves agent behavior.",
+      "published": null,
+      "added": "2026-12-11"
+    },
     {
       "title": "How to Win Friends and INFLUENCE People (Animated Book Summary)",
       "source": "https://www.youtube.com/watch?v=rvgS9jTGbp4",
