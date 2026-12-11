@@ -102,6 +102,18 @@
       "src": "./podcasts/read/WnKMgFsf-20636f40f1e1.mp3",
       "seconds": 58,
       "lang": "en"
+    },
+    "Do4cDUtu": {
+      "fingerprint": "32d96d6f573610ea152080d8db1d6707cc08ea81bde51ea3fc06dba8f1e44036",
+      "src": "./podcasts/read/Do4cDUtu-32d96d6f5736.mp3",
+      "seconds": 35,
+      "lang": "en"
+    },
+    "vEtzCNVb": {
+      "fingerprint": "4f4e6754c0b8172e5e13be11f47ffaf84cbbf67aa62fbc5cfada1fab00cbebd1",
+      "src": "./podcasts/read/vEtzCNVb-4f4e6754c0b8.mp3",
+      "seconds": 33,
+      "lang": "en"
     }
   }
 }
