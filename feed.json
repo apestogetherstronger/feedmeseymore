@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:26:50+02:00",
+  "updated": "2026-12-12T23:26:00+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Olivia Dean: Tiny Desk Concert",
+      "source": "https://www.youtube.com/watch?v=5-UCY71UzSM",
+      "trello": "https://trello.com/c/Rp2CiLzQ/434-olivia-dean-tiny-desk-concert",
+      "platform": "YouTube",
+      "duration": "21:35",
+      "type": "WATCH",
+      "hook": "Olivia Dean plays a five-song Tiny Desk set, with a full band on four songs and a solo piano performance of “Slowly.”",
+      "published": "2026-12-10",
+      "added": "2026-12-12",
+      "channel": "NPR Music and Olivia Dean"
+    },
     {
       "title": "Boris Cherny’s Claude Code talk: project memory and parallel sessions",
       "source": "https://www.facebook.com/share/v/1EZ8hBfpUr/",
