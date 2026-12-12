@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:26:48+02:00",
+  "updated": "2026-12-12T19:26:50+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Boris Cherny’s Claude Code talk: project memory and parallel sessions",
+      "source": "https://www.facebook.com/share/v/1EZ8hBfpUr/",
+      "trello": "https://trello.com/c/al0aHupm/433-boris-chernys-claude-code-talk-project-memory-and-parallel-sessions",
+      "platform": "Facebook",
+      "duration": "unknown",
+      "type": "WATCH",
+      "hook": "TechNews highlights three topics from Claude Code creator Boris Cherny’s talk: CLAUDE.md project instructions, memory, and running sessions in parallel.",
+      "published": null,
+      "added": "2026-12-12",
+      "channel": "TechNews"
+    },
     {
       "title": "The AI Takeover Has Completely Backfired.",
       "source": "https://www.youtube.com/watch?v=7jKH8ROESz0",
