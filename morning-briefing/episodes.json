@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-12",
+      "title": "Eisenkot’s first moves, Astra’s safety test, and Copilot’s counting fix",
+      "description": "Maya and Alex cover Israel’s handover, world news, markets and AI financing, three science stories, and the latest on HashiCorp and Copilot reporting.",
+      "seconds": 908
+    },
+    {
       "date": "2026-12-11",
       "title": "Eisenkot takes office, Wall Street sells off, and Helm changes schema validation",
       "description": "Maya and Alex cover Israel’s new cabinet, world news, market quotes, Gemini and AI governance, three research stories, and what to test before upgrading Helm or Argo CD.",
