@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:26:00+02:00",
+  "updated": "2026-12-13T03:27:55+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,54 @@
     }
   ],
   "items": [
+    {
+      "title": "Tyler Cowen and Dwarkesh Patel Predict the Future | Interesting Times",
+      "source": "https://www.youtube.com/watch?v=b-jsSfh0a9M",
+      "trello": "https://trello.com/c/MnnuL04L/438-tyler-cowen-and-dwarkesh-patel-predict-the-future-interesting-times",
+      "platform": "YouTube",
+      "duration": "49:40",
+      "type": "WATCH",
+      "hook": "Tyler Cowen and Dwarkesh Patel discuss what frontier AI labs may know that outsiders don't, how quickly AI might spread through the economy, and whether models could become conscious.",
+      "published": "2026-10-15",
+      "added": "2026-12-13",
+      "channel": "Interesting Times"
+    },
+    {
+      "title": "The Europa Concept (Full Documentary)",
+      "source": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+      "trello": "https://trello.com/c/NunJGIsX/437-the-europa-concept-full-documentary",
+      "platform": "YouTube",
+      "duration": "1:02:47",
+      "type": "WATCH",
+      "hook": "NASA traces the nearly 30-year effort to launch Europa Clipper and explains how the spacecraft will assess whether Jupiter's icy moon could support life.",
+      "published": "2026-12-03",
+      "added": "2026-12-13",
+      "channel": "NASA"
+    },
+    {
+      "title": "Worst-case scenario for AI | Daniel Kokotajlo and Lex Fridman",
+      "source": "https://www.youtube.com/watch?v=HSlxgT_ENqM",
+      "trello": "https://trello.com/c/XmmQ4zZb/436-worst-case-scenario-for-ai-daniel-kokotajlo-and-lex-fridman",
+      "platform": "YouTube",
+      "duration": "21:35",
+      "type": "WATCH",
+      "hook": "A clip from Lex Fridman's interview with Daniel Kokotajlo walks through a hypothetical AI loss-of-control scenario and discusses why monitoring and transparency matter.",
+      "published": "2026-12-09",
+      "added": "2026-12-13",
+      "channel": "Lex Clips"
+    },
+    {
+      "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
+      "source": "https://www.youtube.com/watch?v=H09zz0PMOIQ",
+      "trello": "https://trello.com/c/C4ffDZb3/435-he-made-12-predictions-most-came-true-prepare-for-the-great-ai-reckoning-michael-cembalest",
+      "platform": "YouTube",
+      "duration": "1:58:18",
+      "type": "WATCH",
+      "hook": "J.P.",
+      "published": "2026-12-03",
+      "added": "2026-12-13",
+      "channel": "The Diary Of A CEO and Eye on the Market"
+    },
     {
       "title": "Olivia Dean: Tiny Desk Concert",
       "source": "https://www.youtube.com/watch?v=5-UCY71UzSM",
