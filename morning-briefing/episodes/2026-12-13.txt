@@ -1,0 +1,124 @@
+Tel Aviv rallies, OpenAI’s math manuscripts, and the next Kubernetes release
+Morning Briefing • December 13, 2026
+
+Maya: It's Sunday, December thirteenth. On the Morning Briefing: competing rallies in Tel Aviv, a first look at OpenAI's new batch of math proofs, and what platform teams should watch as Kubernetes approaches its next release. Alex, what happened at the rallies?
+
+Alex: Thousands attended a rally in support of Gadi Eisenkot's new government. A separate opposition demonstration led to clashes with police. The Times of Israel reported that police had arrested twenty-four people and that five officers were injured at the time of its update. Benjamin Netanyahu backed the opposition demonstrations. The arrest figure was an initial update, not necessarily the final count.
+
+Maya: One of Eisenkot's coalition commitments was an independent state commission into the October seventh attack and the failures around it. Is that commission in place?
+
+Alex: Not as of the morning reporting we could verify. The government was expected to move toward approving it. Under the state commission process, Supreme Court President Isaac Amit would appoint the members. Israeli media report that his predecessor, Esther Hayut, is the leading candidate to chair it. That's a reported preference, not an appointment.
+
+Maya: Washington is getting a new Israeli ambassador, too. Eisenkot named career diplomat Ron Prosor to succeed Yechiel Leiter. U.S. Ambassador Mike Huckabee said he expects cooperation with the new government to continue. Washington has also signaled it wants stronger enforcement against extremist settler violence.
+
+Alex: There's a second Washington story. The Trump administration is reportedly tying authorization of civilian nuclear cooperation with Saudi Arabia to Riyadh normalizing relations with Israel through the Abraham Accords. Saudi sources pushed back, warning that linking the two could jeopardize the nuclear agreement. It's a reported condition in negotiations, not an agreement or a Saudi commitment to normalize.
+
+Maya: And the other diplomatic openings?
+
+Alex: Egyptian President Abdel Fattah el-Sissi reaffirmed Egypt's commitment to its peace treaty with Israel. Israeli Foreign Minister Yair Lapid spoke with his Egyptian counterpart and agreed to meet him. Morocco's King Mohammed the Sixth expressed hope for better relations under the new government. Those are diplomatic signals, not evidence that policy has already changed.
+
+Maya: In Gaza, Israeli military operations continued. The Israeli military and the Shin Bet said they killed eight Hamas operatives whom they accused of violating the ceasefire. Palestinian sources reported additional civilian deaths. The Associated Press reported that a couple was killed and that their child, delivered by emergency surgery after the strike, was critically ill. Those are separately sourced reports; the military statement does not account for all the casualties reported by Palestinian sources.
+
+Alex: Abroad, Serbia declared three days of national mourning after a factory disaster near Belgrade. Its government confirmed eleven deaths and said one thousand seven hundred seventy-two people sought hospital care. That's newer than the earlier count of more than sixteen hundred injured, and hospital visits aren't a count of severe injuries. Nearby residents were evacuated, the cause is under investigation, and Israel offered assistance.
+
+Maya: The United States avoided a federal shutdown. A stopgap bill passed Congress and was signed on Saturday. It extends most federal funding through March nineteenth, twenty twenty-seven. That buys time, but it also hands the bigger budget fight to the next Congress, where Democrats are set to hold majorities in both chambers.
+
+Alex: Belgium couldn't get a budget deal. Prime Minister Bart De Wever resigned after talks within his five-party coalition broke down, and King Philippe accepted the government's resignation. That's a domestic political crisis at a time when European governments are being pressed to reconcile fiscal constraints with higher defense spending.
+
+Maya: And in Spain, Carles Puigdemont returned to Catalonia after nine years in self-imposed exile, apart from a brief appearance in twenty twenty-four. An amnesty cleared the way for his return. He renewed his push for Catalan independence, so his return closes one legal chapter without settling the political dispute.
+
+Alex: Saudi and Houthi hostilities have intensified. Houthi health authorities said at least fifty-seven people were killed in a strike on a detention facility in northern Yemen, which they attributed to Saudi Arabia. Reuters carried an earlier figure of fifty-five from Houthi-run media. The toll wasn't independently verified. Saudi authorities reported intercepting renewed attacks aimed at Riyadh, and fighting also reached Aden, where Yemen's internationally recognized government is based.
+
+Maya: One final note from the morning news sweep: we found no newly confirmed major Israeli civilian aviation emergency, hijacking, or overseas terrorist attack against Jewish targets in the sources reviewed. That only describes the coverage we checked. Alex, what's on the economic calendar?
+
+Alex: Markets remain cautious after last week's selloff. Persistent inflation, the prospect of restrictive interest rates, and the cost of financing AI infrastructure are all weighing on sentiment. The European Central Bank, the Bank of England, and the Bank of Japan have decisions this week. Market previews point toward increases, but those are expectations, not decisions.
+
+Maya: What will tell us whether the caution is justified?
+
+Alex: In the U.S., watch retail sales for clues about consumer demand, producer prices for inflation pressure further up the supply chain, and business activity reports for signs of resilience or slowdown. Oracle and Micron also report earnings. Their updates can help distinguish demand for AI infrastructure from the question of whether the investment can pay for itself. Financing conditions matter especially for companies that rely on outside capital.
+
+Maya: That brings us to the Wall Street Journal's reporting on OpenAI. Is it a revenue decline or a miss against a plan?
+
+Alex: A miss against internal targets, according to the Journal. It reports that almost every business segment was behind for the quarter at the point it examined. The business product was forty-two percent short of its internal goal, and reported advertising revenue was nearly twenty percent below expectations. That does not mean either business shrank by that amount. The figures are from internal information, not audited public statements, and the quarter wasn't over.
+
+Maya: The report ties the miss to a muted reception for the earlier G P T six point two Astra model, reduced spending by some large customers, and stronger competition from Google's Gemini. That pressure matters for a company reported to have around seven hundred and fifty billion dollars in computing commitments while preparing for a possible public listing next year. A listing isn't confirmed.
+
+Alex: The takeaway isn't that customers have stopped caring about model quality. It's that quality now competes with cost and actual adoption. Buyers can switch when another model does the job at a price that works. What did OpenAI publish on the research side?
+
+Maya: On December twelfth its research repository added twelve mathematical manuscripts generated by an unreleased AI model. Among them are proposed results concerning the A B C conjecture in number theory and the extended Riemann hypothesis for Dedekind zeta functions. Some include formal proof code in Lean, a system that checks whether the logical steps follow from the assumptions.
+
+Alex: And what exactly is that check worth?
+
+Maya: It's strong evidence about the formal statement that Lean actually checked. It doesn't tell us on its own that someone translated the original conjecture into that statement without changing the meaning or sneaking in a stronger assumption. That's the distinction mathematicians are reviewing. The proposed breakthroughs aren't settled just because some proof code runs.
+
+Alex: The software engineering analogy is a test suite that passes but encodes the wrong acceptance criteria. Generative AI suggests a solution; a deterministic check can reject invalid steps. You still need an independent reviewer to ask whether the check tests the right thing.
+
+Maya: Axios tracked named model releases at OpenAI and Anthropic and found that some launches are now weeks apart rather than months. Anthropic told Axios that Claude writes more than ninety percent of the code changes merged into its core codebase. That's a company-reported metric about code changes, not a measure of how much research the model can do on its own.
+
+Alex: It does suggest a possible feedback loop: models help engineers and researchers build the next generation of tools, which can make subsequent research faster. But release cadence isn't a straight line to exponentially improving intelligence. If you're moving faster, independent evaluations, regression tests, and safety checks become more valuable, not less.
+
+Maya: Two research stories. The first, published December ninth in Nature, looks at oligodendrocytes, the cells that make the insulation around nerve fibers. The researchers found that signaling from two fibroblast growth factors can push mature cells into a state associated with damage to that insulation. The state appeared reversible, and blocking the signal reduced disease-related changes in a mouse model of multiple sclerosis.
+
+Alex: So it's a route worth studying, not a treatment that's been shown to work in people. What's the second?
+
+Maya: Chalmers researchers reported in Joule that they could estimate how much capacity a used lithium ion battery cell had lost in about three minutes, without a record of its prior use. They measured the cell's response to short charging and discharging pulses and tried the method across different battery chemistries.
+
+Alex: That could make it easier to inspect used electric vehicle batteries, sort cells for second-life energy storage, and decide what to refurbish or recycle. The study was on cells. It doesn't establish commercial deployment or tell us that a whole vehicle battery can already be certified that quickly.
+
+Maya: Let's close with platform engineering. The Kubernetes project lists one point thirty-seven point four as stable, with an upstream release date of December eighth, one day earlier than the original brief cited. The one point thirty-eight point zero release candidate, R C one, was published December tenth. It's the second candidate, because the sequence started at zero.
+
+Alex: General availability for one point thirty-eight point zero is scheduled for December sixteenth. That's not a promise that Azure Kubernetes Service will offer it that day. We haven't verified A K S availability for the December patches. Microsoft rolls out versions region by region, so check its release tracker for the regions your clusters use.
+
+Maya: What's on the Kyverno milestone?
+
+Alex: One point nineteen point three is targeted for December eighteenth, not guaranteed. Two open issues are worth following. In some private registry setups, image pull secrets on a pod can override the credentials that the controller is configured to use for image verification, including identity-based authentication. Separately, the milestone tracks a concurrency issue in the expression cache that can crash the controller. The fixes are still pending. Teams with centralized image verification should watch both before planning a rollout.
+
+Maya: And on HashiCorp?
+
+Alex: The December eleventh security bulletin says H C P Terraform remains suspended while HashiCorp investigates unauthorized access and hardens the service. It said a small group of affected customers was notified directly. No revised upgrade guidance or confirmed restoration turned up in the sources we checked. Watch the official bulletin and status page rather than assuming that a planned upgrade addresses the hosted-service issue.
+
+Maya: The Sunday scan found no newly confirmed breaking change, material security issue, deprecation, or methodology change requiring immediate action. It didn't turn up a substantial new GitHub Copilot or other agentic developer tooling release. Weekend coverage was limited, and we didn't verify additional significant updates in Azure networking, Terraform, Helm, Argo C D, KEDA, Backstage, Azure Functions, or observability.
+
+Alex: So the practical list is short: track Kubernetes general availability, check your A K S regions for patches, follow Kyverno's registry and stability fixes, and monitor the HashiCorp incident. None of those calls for an immediate infrastructure change on today's evidence. That's the Sunday Morning Briefing.
+
+Public sources
+
+Israel
+- Tel Aviv arrests and injuries: https://www.timesofisrael.com/liveblog_entry/24-arrested-as-police-work-to-clear-right-wing-protesters-on-tel-aviv-highway-5-officers-injured/
+- Rallies, Egypt and the civilian toll in Gaza: https://apnews.com/article/605b5a05d0d54e8ab7e312193ff87972
+- Inquiry and reported chair: https://www.timesofisrael.com/former-high-court-chief-hayut-said-favored-to-chair-oct-7-state-inquiry/
+- Ron Prosor: https://www.timesofisrael.com/liveblog_entry/eisenkot-taps-veteran-diplomat-ron-prosor-as-next-ambassador-to-us/
+- Mike Huckabee: https://www.timesofisrael.com/liveblog_entry/huckabee-says-trump-administration-will-work-with-new-israeli-government-without-a-hiccup/
+- Saudi nuclear negotiations: https://www.timesofisrael.com/trump-conditioning-authorization-of-saudi-nuclear-deal-on-israel-normalization-report/amp/
+- Egypt and Morocco diplomacy: https://www.timesofisrael.com/liveblog-december-12-2026/
+- Israeli military statement on Gaza: https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-eight-hamas-operatives-in-gaza-over-past-day-targeted-four-others-overnight/
+
+World
+- Serbia's official update: https://www.srbija.gov.rs/vest/en/291774/11-people-killed-in-explosion-in-baric.php
+- Serbia evacuation and investigation: https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/
+- Israel's assistance offer: https://www.timesofisrael.com/liveblog_entry/lapid-says-he-spoke-with-serbian-fm-offered-assistance-after-defense-facility-blast-wounds-hundreds/
+- U.S. funding legislation: https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf
+- Belgium's government: https://apnews.com/article/7387c2c0395712eb8b83150719cc2684
+- Puigdemont's return: https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html
+- Yemen, Houthi authorities' latest toll: https://www.reviewjournal.com/?p=3926149
+- Yemen, earlier report from Reuters: https://theprint.in/world/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says/3125082/
+- Saudi and Yemen developments: https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates
+
+Markets, AI and research
+- Economic calendar and rate expectations: https://www.yieldupdate.com/markets/week-ahead-oracle-producer-prices-retail-sales-ecb-boe-boj-decisions
+- Oracle earnings calendar: https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx
+- OpenAI financial reporting: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98
+- OpenAI math release notes: https://github.com/openai/math/blob/main/history.md
+- Independent review of the extended Riemann manuscript: https://www.math.uwaterloo.ca/~mrubinst/openai_erh/
+- Release cadence analysis and Anthropic statement: https://www.axios.com/2026/12/12/ai-models-pace-pinpoint
+- Nature paper on oligodendrocytes: https://www.nature.com/articles/s41586-026-11415-5
+- Chalmers on the Joule battery study: https://news.cision.com/chalmers/r/three-minute-test-reveals-battery-cell-health%2Cc4434424
+
+Platform engineering
+- Upstream Kubernetes release dates: https://kubernetes.io/releases/patch-releases/
+- Kubernetes release candidate: https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1
+- Kubernetes release schedule: https://github.com/kubernetes/sig-release/blob/master/releases/release-1.38/README.md
+- Azure Kubernetes Service release tracker: https://learn.microsoft.com/en-us/azure/aks/release-tracker
+- Kyverno milestone: https://github.com/kyverno/kyverno/milestone/132
+- HashiCorp bulletin: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844/1
+- HashiCorp incident status: https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W

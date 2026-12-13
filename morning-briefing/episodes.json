@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-13",
+      "title": "Tel Aviv rallies, OpenAI’s math manuscripts, and the next Kubernetes release",
+      "description": "Maya and Alex cover Israel and world news, the week ahead in markets, AI-generated proofs, battery and myelin research, and updates for platform teams.",
+      "seconds": 839
+    },
+    {
       "date": "2026-12-12",
       "title": "Eisenkot’s first moves, Astra’s safety test, and Copilot’s counting fix",
       "description": "Maya and Alex cover Israel’s handover, world news, markets and AI financing, three science stories, and the latest on HashiCorp and Copilot reporting.",
@@ -36,12 +42,6 @@
       "title": "Israel’s confidence vote, Bitcoin’s rebound, and testing AI agents",
       "description": "The full two-host briefing: Israel and world news, markets, AI and science, and platform engineering.",
       "seconds": 987
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Coalition talks, cryptography, and AKS",
-      "description": "The full two-host briefing: Israel and world news, finance and tech, science, and DevOps.",
-      "seconds": 730
     }
   ]
 }
