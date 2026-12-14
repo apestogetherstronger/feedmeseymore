@@ -1,0 +1,101 @@
+Israel’s diplomatic reset, Asia’s tech rebound, and Copilot decision models
+December 14, 2026
+
+Maya: Good morning. It's Monday, December fourteenth. Israel's new government is trying to reset some relationships abroad while facing its first fights at home. We'll also look at the rebound in Asian markets, three research stories, and a change in how engineering teams can use GitHub Copilot.
+
+Alex: Let's start with the diplomatic reset. What did Yair Lapid actually announce?
+
+Maya: He said Israel intends to send an ambassador back to Spain, reopen its embassy in Ireland, and revive the Negev Summit in Morocco. He also wants closer European ties and to rebuild bipartisan support in the United States. Those are policy intentions, not a list of moves already completed.
+
+Alex: And the first meeting between Gadi Eisenkot and Donald Trump is being arranged for next week at Mar-a-Lago. That's separate from this week's G Twenty in Miami. Eisenkot reportedly passed on attending the summit, judging it too soon after he took office. The two offices were still working out the bilateral meeting at the time of the reports.
+
+Maya: What's the first real test back home?
+
+Alex: Conscription. Defense Minister Avigdor Liberman asked military officials to work up a draft framework within sixty days. A reported arrest of an ultra-Orthodox man accused of evading the draft prompted protests and criticism from coalition minister Yitzhak Goldknopf. A deadline to write a framework is not a deadline to pass a law, and the coalition has yet to agree on the substance.
+
+Maya: There were two separate enforcement stories. Authorities reported nine arrests after a confrontation over demolitions at unauthorized West Bank outposts. Police said there was stone throwing and that people tried to damage Palestinian vehicles. Separately, police reported sixteen more arrests at a Sunday evening anti-government protest in Tel Aviv, after disturbances on Saturday. Benjamin Netanyahu said he would oppose the government through nonviolent means.
+
+Alex: Two other Israel-related reports are still incomplete. Anna Komets, a psychologist with Israeli and Russian citizenship, was reportedly detained after arriving at a Moscow-area airport from Israel. Contact was lost and Israel's Foreign Ministry is looking into it. Reports have offered possible explanations, but the grounds for detention are not independently established.
+
+Maya: And Palestinian outlets reported deaths after an Israeli strike near United Nations relief agency facilities in central Gaza. Israel's military said it targeted militants. The public accounts didn't establish the identities of the people killed. Those are separate claims, and one doesn't settle the other.
+
+Alex: To Ukraine. Trump said Vladimir Putin agreed to two holiday pauses, from December thirty-first through January second, and January sixth through eighth. A proposed prisoner exchange would involve about seventeen hundred people on each side. Volodymyr Zelenskyy welcomed the idea of pauses but criticized continuing Russian strikes and Putin's inclusion in the G Twenty. A promised pause isn't a lasting agreement or proof that fighting has stopped.
+
+Maya: What should we watch at the summit itself?
+
+Alex: The Miami summit begins today. Trump is expected to meet China's Xi Jinping, with the two countries' trade truce due to expire on January tenth. Extending it is an aim, not yet an outcome. Putin is expected to participate remotely.
+
+Maya: Reporting from the Strait of Hormuz is more contradictory. Iran claimed that five tankers had hit mines. The United States denied any tankers had been hit, and the count isn't independently established. Saudi Arabia's defense minister was reportedly preparing to urge Washington to de-escalate with Iran.
+
+Alex: Canada and India, meanwhile, concluded negotiations on a trade agreement after years of strained relations. The reported scope is tariff reductions or eliminations covering more than ninety-five percent of bilateral trade. Concluding negotiations is separate from implementing those changes.
+
+Maya: In Serbia, Reuters initially reported thirteen deaths in the factory disaster near Belgrade and subsequently updated that to fourteen. Authorities tightened security around military facilities and were still investigating the cause. Sabotage had not been ruled out, but investigators hadn't established it.
+
+Alex: The morning sweep also picked up reports of suspected arson at a Jewish-owned restaurant in Florida and an alleged threat against a Texas synagogue. Arrests were reported in both cases, though independent corroboration was limited. The sweep did not identify a major Israeli civilian aviation emergency.
+
+Maya: Turning to markets, Asian shares started the week higher, led by technology and chip companies, and U.S. stock futures pointed up. Oil's earlier decline has eased some inflation worries, although the dollar remains strong and government borrowing yields elevated. Technology earnings and central bank decisions this week will help test whether the rebound holds.
+
+Alex: So markets can bounce without investors suddenly believing every AI investment will pay off.
+
+Maya: Exactly. Reuters reported stabilization efforts in South Korea, Taiwan and China after AI-related losses. Some foreign investors have been looking outside chip-heavy markets, including at India and at software and other computing businesses. The question isn't simply whether chips are in demand today. It's whether the data-center buildout beyond twenty twenty-seven earns enough to justify what it costs. Stabilization measures can damp volatility, but they can't answer that.
+
+Alex: And that buildout needs much more than chips. Trade reporting says Seagate already has commitments for next year's hard-drive production. We haven't independently confirmed the scope against its filings. But there's a clear reason mechanical disks matter: training data, generated content, and retained archives all need somewhere to live. Bulk storage could be a bottleneck even if processors are available.
+
+Maya: A different kind of technology demo came from Hyprlabs. Its wheeled Roobot was shown taking food to a customer's table. The company's pitch is one machine that can handle roads, sidewalks, and indoor floors, without handing off a delivery at the door. One staged or supervised demonstration doesn't establish how reliably or economically that works at scale.
+
+Alex: On fusion, Shanghai's Energy Singularity was reported to have held plasma for about five and a half hours in its H H seventy tokamak. The company separately documented a run longer than ten thousand seconds at ten million degrees Celsius. Those are reported operating milestones, not evidence that the machine generated more energy than it consumed or that it's ready to supply power. The detailed conditions of the longer run still matter.
+
+Maya: And in medicine, Kite and its collaborators reported longer follow-up for anito-cel, an experimental treatment for multiple myeloma. It's a CAR T-cell therapy, which means a patient's own immune cells are modified to recognize a target on the cancer. Among one hundred seventeen heavily pretreated patients, the estimated share alive without progression at eighteen months was sixty-nine percent.
+
+Alex: That's encouraging, but what does it not tell us?
+
+Maya: The study followed a single treatment group, so it doesn't settle how anito-cel compares with other treatments. Serious side effects and longer-term safety matter too. The U.S. Food and Drug Administration is reviewing it, and the sponsor cites December twenty-third as a target decision date. That isn't an approval.
+
+Alex: Astronomers at the Asteroid Institute used one month of Rubin Observatory observations to identify around six thousand two hundred candidate objects moving through the solar system. Their software links observations that might look unrelated at first. That's a useful way to scale up the search, but a candidate catalog isn't the same as thousands of confirmed discoveries. Follow-up and orbit checks matter.
+
+Maya: To DevOps. No immediate breaking change was confirmed. The two Copilot reports both have official changelog entries. GitHub announced general availability of G P T six point three Astra on December eleventh, with a gradual rollout on eligible plans and business policy controls. Its intended uses include longer coding tasks and terminal work.
+
+Alex: GitHub's early tests say it matched or beat six point two Astra on terminal tasks while using fewer tokens and steps. That's vendor evidence, not independent benchmarking. I would run both on the same representative jobs and compare success, token use, time, and cost. An infrastructure example is a job that repeatedly checks a Terraform plan, diagnoses an error, and proposes a configuration fix.
+
+Maya: The second release is a December twelfth public preview of decision models for Copilot's software development kit and command line. Rather than paying for a full conversation turn, a script can request a structured yes or no, a choice, or a score, and receive probabilities. The kit supports up to thirty-two questions over the same context in one request. These are for programmatic use, not a new entry in the interactive model picker.
+
+Alex: Where would you use that?
+
+Maya: To suggest whether Terraform drift is expected, whether an incident needs escalation, whether a pipeline failure looks like infrastructure or application trouble, or whether a harder question needs a stronger model. It can also recommend which repository maintenance workflow fits, or flag an agent evaluation result for closer review. None of those model outputs should grant permission to change anything.
+
+Alex: The design I'd test has four layers. A reasoning model plans and investigates. A decision model classifies and routes. Ordinary code handles predictable loops, tool calls, filtering, and aggregation. Then tests, a deterministic Terraform plan, and Open Policy Agent rules verify the result. That's a proposed architecture, not an integrated GitHub product.
+
+Maya: Start with a small, read-only drift evaluation. Investigate the decision interface, pair it with programmatic tool calling for controlled reads, benchmark the two Astra versions, and measure cost per verified successful fix. Keep permissions and any approval to change infrastructure outside the model. A cheaper classification is only a win if it doesn't hide cases that should have been escalated.
+
+Alex: Finally, the HashiCorp continuous-integration security investigation remains open. No material change was confirmed beyond the December eleventh update. Keep following the official bulletin rather than drawing conclusions about customer data from the absence of a new notice. The brief didn't confirm other significant releases across Azure, Kubernetes, Terraform, Helm, Argo C D, KEDA, Kyverno, or Backstage.
+
+Maya: That's Monday's Morning Briefing. Thanks for listening.
+
+Sources and further reading:
+https://www.timesofisrael.com/liveblog_entry/lapid-says-he-hopes-to-restore-ties-with-spain-and-ireland-israel-will-answer-questions-about-actions-of-its-previous-government/
+https://www.timesofisrael.com/eisenkot-and-trump-working-on-first-meeting-next-week-to-be-held-at-mar-a-lago/
+https://www.timesofisrael.com/liveblog_entry/meeting-idf-chief-liberman-sets-plan-to-draft-conscription-bill-within-60-days/
+https://www.timesofisrael.com/liveblog_entry/utj-minister-goldknopf-slams-arrest-of-haredi-draft-dodger-as-a-disgrace/
+https://www.timesofisrael.com/liveblog_entry/9-arrested-as-settlers-attacked-security-forces-demolishing-west-bank-outposts/
+https://www.timesofisrael.com/liveblog_entry/16-arrested-as-right-wing-protesters-again-try-to-block-central-tel-aviv-highway/
+https://www.jpost.com/diaspora/article-918041
+https://www.timesofisrael.com/liveblog_entry/israeli-airstrike-near-unrwa-facilities-in-central-gaza-reportedly-kills-4/
+https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/
+https://apnews.com/article/545cf38e4968ca9689ce69ba973835df
+https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/
+https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/
+https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/
+https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/
+https://www.fox13news.com/news/accused-arsonist-arrested-after-fire-forces-st-petersburg-restaurant-close-two-days
+https://www.israel.com/news/man-25-arrested-over-claude-chatbot-threats-to-san-antonio-synagogue
+https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/
+https://www.reuters.com/business/finance/doubt-abounds-asias-once-hot-ai-trade-governments-step-2026-12-13/
+https://hypr.co/blog/meet-roobot-the-worlds-first-robo-courier
+https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/
+https://www.nejm.org/doi/full/10.1056/NEJMoa2610130
+https://www.kitepharma.com/news/press-releases/2026/12/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures
+https://b612foundation.org/thor-discoveries-in-rubin-observatory-data-frequently-asked-questions/
+https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
+https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
+https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844/1
+https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage
