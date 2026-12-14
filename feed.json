@@ -8,18 +8,6 @@
   ],
   "items": [
     {
-      "title": "The Case for AI Optimism | DHH & Tobi Lütke",
-      "source": "https://www.youtube.com/watch?v=AabK-NTWK5s",
-      "trello": "https://trello.com/c/bmUSNgAH/440-the-case-for-ai-optimism-dhh-tobi-l%C3%BCtke",
-      "platform": "YouTube",
-      "duration": "1:29:35",
-      "type": "WATCH",
-      "hook": "DHH and Tobi Lütke argue that AI expands what small software teams can build, and discuss what that could mean for Shopify and open source.",
-      "published": "2026-12-13",
-      "added": "2026-12-14",
-      "channel": "David Senra"
-    },
-    {
       "title": "The Two Frontiers of Intelligence — Satya Nadella",
       "source": "https://x.com/satyanadella/status/2129601701812592963?s=19",
       "trello": "https://trello.com/c/o75HkhNq/439-the-two-frontiers-of-intelligence-satya-nadella",
@@ -30,6 +18,18 @@
       "published": "2026-12-06",
       "added": "2026-12-13",
       "channel": "Satya Nadella"
+    },
+    {
+      "title": "The Case for AI Optimism | DHH & Tobi Lütke",
+      "source": "https://www.youtube.com/watch?v=AabK-NTWK5s",
+      "trello": "https://trello.com/c/bmUSNgAH/440-the-case-for-ai-optimism-dhh-tobi-l%C3%BCtke",
+      "platform": "YouTube",
+      "duration": "1:29:35",
+      "type": "WATCH",
+      "hook": "DHH and Tobi Lütke argue that AI expands what small software teams can build, and discuss what that could mean for Shopify and open source.",
+      "published": "2026-12-13",
+      "added": "2026-12-14",
+      "channel": "David Senra"
     },
     {
       "title": "Tyler Cowen and Dwarkesh Patel Predict the Future | Interesting Times",
