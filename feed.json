@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:25:37+02:00",
+  "updated": "2026-12-15T03:28:29+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -8,16 +8,16 @@
   ],
   "items": [
     {
-      "title": "I Interviewed 40 Of The Best Software Engineering Minds, They All Agreed On This",
-      "source": "https://www.youtube.com/watch?v=p_Gz-FDv-6I",
-      "trello": "https://trello.com/c/pjNXekP1/442-i-interviewed-40-of-the-best-software-engineering-minds-they-all-agreed-on-this",
+      "title": "ישראל הערבית?",
+      "source": "https://www.youtube.com/watch?v=BsEqA6o7reU",
+      "trello": "https://trello.com/c/pjNXekP1/442-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%AA",
       "platform": "YouTube",
-      "duration": "14:00",
+      "duration": "15:53",
       "type": "WATCH",
-      "hook": "Dave Farley finds a common principle across more than 40 interviews: shorten the time it takes to learn whether a change works.",
-      "published": "2026-12-02",
+      "hook": "A Hebrew explainer starts with a description that sounds like Israel, then asks what the comparison can tell us about Kuwait.",
+      "published": "2026-12-14",
       "added": "2026-12-15",
-      "channel": "Modern Software Engineering"
+      "channel": "הדרך הקלה"
     },
     {
       "title": "לאן הולכים מכאן? | קונסטנטין קיסין ויהונתן אדירי בבנייני האומה",
