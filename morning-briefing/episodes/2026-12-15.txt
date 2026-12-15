@@ -1,0 +1,87 @@
+Israel’s state inquiry, AI infrastructure costs, and Terraform’s restart plan
+December 15, 2026 — Morning Briefing
+
+Maya: Good morning. It's Tuesday, December fifteenth. Israel has approved a state inquiry into the October Seventh failures. We'll also look at why an earnings beat did not settle worries about artificial intelligence spending, and why Terraform customers may have to turn operations back on themselves.
+
+Alex: Let's start in Israel. What did the cabinet decide, and how far back will the inquiry look?
+
+Maya: Gadi Eisenkot's cabinet unanimously approved an independent state commission of inquiry. Its remit reaches beyond the immediate failures to earlier strategic decisions, including Israel's 2005 disengagement from Gaza and Hamas's takeover there in 2007. Bereaved families welcomed the move. Former prime minister Benjamin Netanyahu argued that the commission would be politically biased. That's his objection, not a finding about the commission.
+
+Alex: There's another test for the coalition. According to reporting citing Israel's public broadcaster, Eisenkot agreed with United Torah Judaism to temporarily halt arrests for draft evasion while a new conscription law is worked out. The proposal was expected to reach the next cabinet meeting. A reported commitment to a vote is not the same as a freeze already in force.
+
+Maya: European Union foreign policy chief Kaja Kallas said she sees encouraging signs from the new government on Gaza and on enforcement against extremist settler violence. She outlined those priorities ahead of a planned visit. It's an opening for talks, not a declaration that those issues have been resolved.
+
+Alex: The other regional news is more tense. President Donald Trump said the decision on any renewed Israeli action against Iran was Israel's to make. Itamar Ben Gvir accused Eisenkot of withholding information about Iranian threats, and former defense minister Israel Katz alleged that Eisenkot had shelved a proposed joint operation with the United States. Those allegations were not independently substantiated.
+
+Maya: Separately, Israel's military said it struck underground Hezbollah infrastructure in Lebanon's eastern Bekaa Valley. It said it had detected renewed activity and efforts to rebuild military capabilities. That explanation is the Israeli military's account.
+
+Alex: And in Jerusalem, firefighters brought the high-rise fire at Migdal Ha'ir under control. The fire service reported rescuing fifty-three people who had been trapped. Several people were taken to hospital, including two reported seriously injured. The morning brief found no newly confirmed Israeli civilian aviation emergency or hijacking.
+
+Maya: At the Group of Twenty summit in Florida, British prime minister Andy Burnham and German chancellor Friedrich Merz pressed Russia to end the war in Ukraine. Vladimir Putin appeared remotely and denied that Russia had invaded Ukraine, despite Russia's full-scale invasion. What came out of the ceasefire talks?
+
+Alex: Trump said Russia had agreed to an additional three-day Christmas pause and urged both sides toward an agreement. That would supplement the temporary pauses previously discussed for New Year's and Orthodox Christmas. Merz welcomed the announcement but said a temporary pause was not a substitute for real peace negotiations. An announced pause is not evidence that it has taken hold.
+
+Maya: On Turkey, Trump said Ankara had agreed to give up its Russian air defense system, potentially clearing a longstanding obstacle to US fighter aircraft sales between the two NATO allies. Talks are making progress, but there was no final aircraft sale to report.
+
+Alex: In the Gulf, Iran's Revolutionary Guards claimed an attack targeting US communications infrastructure in Kuwait. Kuwait reported intercepting drones, but the alleged damage has not been independently established. Separately, Saudi Arabia said it intercepted a Houthi missile targeting Riyadh.
+
+Maya: And in Brazil, Indigenous leader Raoni Metuktire died at an estimated age of ninety-four, according to the institute that bears his name. The Kayapó leader spent decades defending Indigenous lands and campaigning internationally against Amazon deforestation.
+
+Alex: Turning to markets: Monday's US selloff carried through to Asian trading Tuesday morning, undoing the tentative recovery. Technology and chipmakers remained under pressure as investors questioned how AI infrastructure spending would pay off. Financial shares were also weak. Investors leaned toward government bonds and the US dollar, cryptocurrencies weakened, and oil remained subdued.
+
+Maya: The next guideposts are US producer inflation and upcoming central-bank decisions in the euro area, Britain, and Japan. Broadly, investors are still defensive about both the return on AI investment and the direction of monetary policy. Oracle's results illustrate why. How can revenue beat expectations while the story disappoints?
+
+Alex: Revenue is what Oracle recognized during the quarter. Its backlog is contracted business expected to turn into revenue later. Revenue exceeded estimates, but Oracle said its backlog shrank as some deals were removed following new US rules on remote access to advanced AI chips. Strong demand doesn't immunize a signed deal from a regulatory change. Investors are also watching how construction gets financed, how quickly contracts turn into revenue, and whether the computing services earn an attractive margin.
+
+Maya: DeepSeek released V four point one Flash, build twelve fourteen, on December fourteenth. It reports training across Nvidia and Huawei Ascend nine-fifty D T accelerators, a sign of an effort to diversify the hardware used for training. What's the change a team might notice first?
+
+Alex: Parallel tool calls. If three tool requests don't depend on one another, an agent can launch them together instead of waiting for each in turn. DeepSeek also reports improvements in longer autonomous tasks, computer use, coding, and mathematical reasoning. The company left the API identifier and pricing unchanged, so an existing integration can start getting different behavior without changing what it calls.
+
+Maya: Let's put the benchmarks in context. DeepSeek reports sixty-one point one percent on Terminal Bench four point one, eighty-three point three percent on OS World two point one, and sixty-five point seven percent on its cited research-math benchmark. Those are vendor-reported results. The computer-use score is on an official offline subset, and the math set is private. They don't tell you how your own workflows will behave.
+
+Alex: So measure both quality and time. Parallel calls can shorten a run even if the model is no better at choosing what to do. And because the identifier stayed the same, repeat your own regression tests against real workflows rather than treating the model name as a fixed version.
+
+Maya: ClickHouse announced a five-hundred-million-dollar Series E led by Goldman Sachs Alternatives, at a twenty-five-billion-dollar valuation. It is expanding from analytical databases into managed Postgres, observability, security, and AI engineering through Langfuse. What's the argument behind the expansion?
+
+Alex: A user sees one request, but an autonomous agent might issue hundreds of database queries while trying to answer it. That is ClickHouse's illustration of the workload, not a rule for every agent. It changes concurrency and infrastructure costs, and it makes the databases, processing, monitoring, and evaluation around the model as relevant as the chips and inference itself.
+
+Maya: In science, a Nature Aging paper published December ninth received fresh coverage. Researchers tested an experimental oral compound in mice and reported protection against cartilage damage associated with aging or joint injury. What was it designed to do?
+
+Alex: It activates chaperone-mediated autophagy, a process that helps cells clear damaged proteins and becomes less effective with age. The hypothesis is to address a process involved in cartilage deterioration rather than chiefly managing symptoms such as pain or inflammation. This is preclinical evidence. It does not establish safety, effectiveness, or a treatment for people.
+
+Maya: Finally, HashiCorp says it's preparing to bring hosted H C P Terraform back following the unauthorized-access incident. Its Monday update targeted eight p.m. Eastern, which was three a.m. Tuesday in Israel. The public incident notice we checked still described an investigation and a target, not confirmed restoration.
+
+Alex: Even when the hosted service is back, infrastructure execution isn't supposed to restart on its own. HashiCorp says customers will need to deliberately re-enable operations for each tenant. Check the official status before reactivating, and wait for explicit vendor guidance before restoring automated software upgrades. Don't infer that an earlier precaution ended just because the service comes back.
+
+Maya: The Cloud Security Alliance highlighted why a hosted execution platform needs careful access controls. Potential exposure paths include cloud-provider credentials, state files that can hold secrets, repository authentication tokens, workspace environment variables, saved plans, and agent authentication tokens. Those are classes of sensitive data to review, not evidence that all six were taken in this incident.
+
+Alex: There's a useful design idea here. Keep an execution cutoff independent of the AI and the pipeline logic. During an incident, drift detection can keep running. Root cause analysis and remediation pull requests can continue with restricted permissions. Allow plans only in trusted environments, centrally block applies, and make dependency upgrades independently suspendable.
+
+Maya: In other words, teams can still learn what changed and verify what a proposed fix would do without allowing automation to change infrastructure. That's a proposed architecture, not a new Terraform feature. For teams affected today, check the tenant status first, hold upgrades until guidance changes, and review access to state and stored credentials. In the longer term, build the central cutoff outside the agent's control.
+
+Alex: The platform brief found no additional significant infrastructure releases or material new agent-tooling announcements. Coverage was concentrated on HashiCorp, not evidence that nothing changed across Azure, Kubernetes, or the rest of the ecosystem.
+
+Maya: That's your Morning Briefing for Tuesday, December fifteenth. Thanks for listening.
+
+Public sources
+Israel inquiry: https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry/
+Inquiry scope: https://www.timesofisrael.com/the-daily-edition/2026-12-14/
+Draft-arrest proposal: https://jbiznews.com/eisenkot-agrees-to-freeze-draft-evasion-arrests-of-yeshiva-students-pending-cabinet-vote/
+Kallas remarks: https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en
+Trump on Iran: https://www.jpost.com/international/article-918082
+Israeli opposition claims: https://www.timesofisrael.com/liveblog_entry/ben-gvir-accuses-eisenkot-of-hiding-recent-iranian-attempts-to-attack-israel/
+Lebanon strikes: https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-eastern-lebanon-2026-12-14/
+Jerusalem fire: https://www.timesofisrael.com/liveblog-december-15-2026/
+G20 and Ukraine: https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine
+G20 and Turkey: https://www.washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia/
+Kuwait: https://www.criticalthreats.org/analysis/iran-update-december-14-2026
+Saudi Arabia (Reuters): https://www.streetinsider.com/Reuters/Boom%2Bheard%2Bin%2BRiyadh%2Bas%2BSaudi%2Bcoalition%2Bsays%2Bit%2Bintercepted%2BHouthi%2Bballistic%2Bmissile/27470515.html
+Raoni Metuktire: https://www.kptv.com/2026/12/14/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-dies-94/
+Markets: https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102
+Oracle: https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/
+DeepSeek: https://api-docs.deepseek.com/updates/
+DeepSeek model card: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+ClickHouse: https://clickhouse.com/blog/clickhouse-raises-500-million-series-e
+Cartilage research: https://www.nature.com/articles/s43587-026-01279-9
+HashiCorp incident: https://status.hashicorp.com/incidents/jknxdtrf
+Cloud Security Alliance: https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/CSA_research_note_hcp_terraform_breach_state_credentials_20261212-csa-styled.pdf
