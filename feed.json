@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:26:45+02:00",
+  "updated": "2026-12-15T23:25:35+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "You Use AI Every Day At Work. You Might Still Be Falling Behind.",
+      "source": "https://www.youtube.com/watch?v=oFqTwZolwws",
+      "trello": "https://trello.com/c/bhv0Iyy8/446-you-use-ai-every-day-at-work-you-might-still-be-falling-behind",
+      "platform": "YouTube",
+      "duration": "24:02",
+      "type": "WATCH",
+      "hook": "Nate B Jones argues that daily AI use can still leave skills lagging if workplace tools lack access, permissions or useful context. He suggests diagnosing those constraints before blaming the model and bringing lessons from small experiments back to work.",
+      "published": "2026-12-15",
+      "added": "2026-12-15",
+      "channel": "AI News & Strategy Daily | Nate B Jones"
+    },
     {
       "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
       "source": "https://www.youtube.com/watch?v=OvlxQGTuwow",
