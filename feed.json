@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:28:29+02:00",
+  "updated": "2026-12-15T21:26:45+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,42 @@
     }
   ],
   "items": [
+    {
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "source": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "trello": "https://trello.com/c/aP1EACF6/443-openais-gpt-63-astra-is-getting-harder-to-control",
+      "platform": "YouTube",
+      "duration": "6:13",
+      "type": "WATCH",
+      "hook": "A quick way to hear the creator’s interpretation before reading the system card.",
+      "published": "2026-12-15",
+      "added": "2026-12-15",
+      "channel": "Two Minute Papers"
+    },
+    {
+      "title": "The Most Terrifying Virus on Earth",
+      "source": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+      "trello": "https://trello.com/c/QBAt8tDi/444-the-most-terrifying-virus-on-earth",
+      "platform": "YouTube",
+      "duration": "15:59",
+      "type": "WATCH",
+      "hook": "An illustrated overview narrated by John Green.",
+      "published": "2026-12-15",
+      "added": "2026-12-15",
+      "channel": "Kurzgesagt – In a Nutshell"
+    },
+    {
+      "title": "פרק #1287 - תמר עילם גינדין ומה שקורה באיראן",
+      "source": "https://www.youtube.com/watch?v=-6jonctIzBo",
+      "trello": "https://trello.com/c/vUTcOlKg/445-%D7%A4%D7%A8%D7%A7-1287-%D7%AA%D7%9E%D7%A8-%D7%A2%D7%99%D7%9C%D7%9D-%D7%92%D7%99%D7%A0%D7%93%D7%99%D7%9F-%D7%95%D7%9E%D7%94-%D7%A9%D7%A7%D7%95%D7%A8%D7%94-%D7%91%D7%90%D7%99%D7%A8%D7%90%D7%9F",
+      "platform": "YouTube",
+      "duration": "1:29:52",
+      "type": "WATCH",
+      "hook": "פרק ארוך למי שרוצה לשמוע חוקרת איראן על ההתפתחויות שם, בעברית.",
+      "published": "2026-12-15",
+      "added": "2026-12-15",
+      "channel": "גיקונומי - Geekonomy - פרקי הוידאו של ראם"
+    },
     {
       "title": "ישראל הערבית?",
       "source": "https://www.youtube.com/watch?v=BsEqA6o7reU",
