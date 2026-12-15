@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:26:11+02:00",
+  "updated": "2026-12-15T03:25:37+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,30 @@
     }
   ],
   "items": [
+    {
+      "title": "I Interviewed 40 Of The Best Software Engineering Minds, They All Agreed On This",
+      "source": "https://www.youtube.com/watch?v=p_Gz-FDv-6I",
+      "trello": "https://trello.com/c/pjNXekP1/442-i-interviewed-40-of-the-best-software-engineering-minds-they-all-agreed-on-this",
+      "platform": "YouTube",
+      "duration": "14:00",
+      "type": "WATCH",
+      "hook": "Dave Farley finds a common principle across more than 40 interviews: shorten the time it takes to learn whether a change works.",
+      "published": "2026-12-02",
+      "added": "2026-12-15",
+      "channel": "Modern Software Engineering"
+    },
+    {
+      "title": "לאן הולכים מכאן? | קונסטנטין קיסין ויהונתן אדירי בבנייני האומה",
+      "source": "https://www.youtube.com/watch?v=Pf39EJxpRhg",
+      "trello": "https://trello.com/c/bZd5bB24/441-%D7%9C%D7%90%D7%9F-%D7%94%D7%95%D7%9C%D7%9B%D7%99%D7%9D-%D7%9E%D7%9B%D7%90%D7%9F-%D7%A7%D7%95%D7%A0%D7%A1%D7%98%D7%A0%D7%98%D7%99%D7%9F-%D7%A7%D7%99%D7%A1%D7%99%D7%9F-%D7%95%D7%99%D7%94%D7%95%D7%A0%D7%AA%D7%9F-%D7%90%D7%93%D7%99%D7%A8%D7%99-%D7%91%D7%91%D7%A0%D7%99%D7%99%D7%A0%D7%99-%D7%94%D7%90%D7%95%D7%9E%D7%94",
+      "platform": "YouTube",
+      "duration": "1:38:46",
+      "type": "WATCH",
+      "hook": "Constantine Kisin and Yonatan Adiri discuss the future of democracies, Israel’s place in a changing world, and AI.",
+      "published": "2026-12-14",
+      "added": "2026-12-15",
+      "channel": "עלינו - הנכדים המייסדים"
+    },
     {
       "title": "The Two Frontiers of Intelligence — Satya Nadella",
       "source": "https://x.com/satyanadella/status/2129601701812592963?s=19",
