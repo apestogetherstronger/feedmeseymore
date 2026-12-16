@@ -1,0 +1,105 @@
+Morning Briefing | December 16, 2026
+Israel’s judicial repeal, the G20 trade talks, and Terraform’s return
+
+Maya: Good morning. It's Wednesday, December sixteenth. Today: another vote reversing Israel's judicial overhaul, trade diplomacy at the G Twenty, and two dates to put on your engineering calendar. First, what happened at New York's JFK airport?
+
+Alex: An El Al aircraft headed for Tel Aviv and an Endeavor Air jet operating for Delta Connection made contact during ground operations on Tuesday. El Al canceled its departure. The Port Authority reported three minor injuries; those involved declined treatment. The airport continued operating. The distinction worth making is that this happened on the ground before takeoff.
+
+Maya: In Israel, the Knesset repealed legislation that weakened the attorney general. It had allowed ministers to disregard the attorney general's legal opinions and given the cabinet authority to dismiss her. This follows last week's repeal of changes to judicial appointments. So this is the reversal of another piece of the previous government's judicial overhaul, not a vote on an entirely new judicial system.
+
+Alex: There's also a diplomatic first. Morocco's King Mohammed the Sixth appointed Zineb Bentahila as the country's first ambassador to Israel on Monday. The countries normalized ties six years ago under the Abraham Accords. The appointment is a step toward upgrading Morocco's liaison office to an embassy, not confirmation that a full embassy has opened.
+
+Maya: Is there a similar shift with Europe?
+
+Alex: There's an opening, not a completed reset. European Union foreign policy chief Kaja Kallas visited Jerusalem and said the new government presented an opportunity to improve ties. Brussels is reviewing the proposed restrictions on Israeli participation in part of its Horizon Europe research program. The proposal targeted access for startups to a particular funding program, not all research cooperation. A review is not a final decision.
+
+Maya: Two more stories from Jerusalem. Police arrested three people after confrontations at an anti-government demonstration. Media also reported attacks on Arab motorists and a bus driver. Those reports are separate from the confirmed arrests, and the full circumstances aren't settled. And on Gaza, Prime Minister Gadi Eisenkot denied approving a proposed arrangement to train Palestinian police. That conflicts with accounts from Likud and the Board of Peace. The disagreement leaves open who would be responsible for policing and how an arrangement would be approved.
+
+Alex: Let's go to Florida. Donald Trump and Xi Jinping met at the end of the G Twenty summit in Doral. Trade was central, and energy cooperation was among the topics reported around the talks. What they didn't produce was a publicly announced breakthrough. January tenth remains the date to watch for the existing trade truce, with key disagreements unresolved.
+
+Maya: Yet there were agreements around the summit. What was actually announced?
+
+Alex: The United States and India confirmed an interim bilateral trade agreement. The White House also announced a deal with Vietnam involving broad cuts to tariffs on American exports and commitments to buy American commercial aircraft. Separately, Canada, Brazil and Mexico announced a framework for deeper cooperation on trade and investment, critical minerals, food security and climate policy. That's a framework, not a new free trade agreement. For those three countries the common thread is diversification at a time of greater United States trade pressure.
+
+Maya: Russia and Ukraine released five hundred prisoners each on Tuesday in the first phase of a larger exchange. Separately, in a Reuters interview, Volodymyr Zelenskyy said he would consider stepping aside and not running again if doing so brought the war to an end. He said he had declined a proposal to hold talks in Moscow. Neither the exchange nor that conditional offer amounts to a peace deal.
+
+Alex: In the Strait of Hormuz, reports say a second Qatari liquefied natural gas carrier was damaged within a week. Responsibility for the latest incident remained unconfirmed. It's another reminder of the risk to energy shipments through that narrow passage. And in West Bengal, India, rescuers have been trying to reach miners after a coal mine explosion. Early reports said at least fifty workers were trapped, with difficult conditions from gas and debris and no contact after more than thirty-six hours. Later Reuters reporting said rescuers had recovered bodies. The early figure describes the people initially trapped, not a confirmed current count underground.
+
+Maya: To the economy now. The broad mood was defensive: Wall Street fell again and Asian trading was volatile. Tuesday's United States producer price release showed headline prices easing as goods, including energy, became cheaper, but a firmer picture underneath, especially in services. That reinforced expectations among investors that the Federal Reserve could raise rates again in January. That's a market expectation, not a Fed decision.
+
+Alex: Government bonds drew defensive interest, the dollar stayed firm, and oil was subdued amid concerns about demand. Today's United States retail sales and industrial production releases are the next tests of whether spending and output are holding up. No stock-by-stock rundown, but there is a separate development worth understanding about the cloud business.
+
+Maya: Oracle's December fourteenth earnings release said it signed forty-two billion dollars in new cloud infrastructure contracts during the quarter with customers including Google and Meta. It also reported getting cloud capacity into service faster. A signed contract is not the same as recognized revenue, and demand for computing doesn't tell you what it costs to deliver or what margin it earns. That helps explain why enthusiasm for infrastructure can coexist with a cautious technology market.
+
+Alex: Speaking of demand, OpenAI published a study on December fifteenth comparing enterprise use of its products. Its typical firms, near the median, more than doubled their use over the year. But the leading ten percent pulled away: they generated about four point nine times as many output tokens per active user as a typical firm in May, and eight point one times as many by November. Output tokens are units of what the model produces, not a count of completed tasks. Regular use of agents that can operate websites and software was seven times as common among the leaders.
+
+Maya: Does that show seven times the productivity?
+
+Alex: Not at all. It's a vendor's measure of usage, not independent evidence of productivity gains. For engineering teams the useful question is what people are doing repeatedly. Investing in reusable workflows, infrastructure, verification and governance may matter more than simply giving another group a chatbot login.
+
+Maya: Google is making a similar argument about creative workflow, though with music rather than code. Lyria Four starts with an editable song outline. You can work out sections, tempo, instruments and lyrics before generating the track. Then you can revise particular sections, isolate and replace individual parts, or keep the vocals while changing the arrangement.
+
+Alex: It can also take uploaded recordings or a hummed melody as a reference, and Google says tracks can run up to about five minutes. It's rolling out across Google Flow Music, the Gemini app, AI Studio and the Gemini API. The interesting change isn't simply longer output. It's that changing one part doesn't have to mean throwing away everything you liked about the rest.
+
+Maya: Two research stories from the National Institutes of Health. First, pharmacogenomics: how inherited differences can affect how a person responds to a drug. In a study of nearly a hundred thousand people in the All of Us program, everyone studied carried at least one relevant variant, and about a quarter had previously been prescribed a potentially mismatched medication. Omeprazole and pantoprazole, used for acid reflux, and the cholesterol drug atorvastatin were common examples.
+
+Alex: A potential mismatch isn't proof that anyone experienced side effects or that a medicine failed. It does make the case for studying whether testing in advance can help clinicians choose drugs and doses over a patient's lifetime. This episode is reporting the research, not advising anyone to change a prescription.
+
+Maya: The second story looks at two persistent synthetic chemicals, P F O A and P F O S, in the family known as P F A S. They have been used in industrial and consumer products and don't readily break down in the environment. An NIH-highlighted analysis associated higher blood levels with a greater risk of estrogen receptor negative breast cancer, a more aggressive subtype. That is an association, not proof that these chemicals caused a particular cancer. The briefing relied on the NIH's summary rather than a separate review of the methods and effect sizes.
+
+Alex: Time for platform engineering. First date: January twenty-seventh, twenty twenty-seven. Microsoft says global personal access tokens for Azure DevOps stop working that day. An organization-scoped token isn't the same as a global one, but Microsoft still recommends minimizing personal access tokens. Administrators can restrict token creation to an approved list of users.
+
+Maya: Where would you look for the tokens people forgot?
+
+Alex: Start with shared Python scripts, internal developer portals, automation agents and integrations. The preferred replacement is Microsoft Entra authentication. Use managed identities for supported Azure-hosted workloads or service principals for supported unattended integrations. Entra access tokens typically last around an hour, limiting exposure compared with long-lived credentials. This is the change in today's engineering brief that needs the most immediate work from customers.
+
+Maya: The second date is December twenty-eighth. HashiCorp says H C P Terraform service is restored after the security incident affecting its continuous integration systems and cloud environment. But auto-approve for applies is off across workspaces; teams have to choose whether and when to re-enable it.
+
+Alex: HashiCorp says it found no evidence its signing keys were compromised and verified the integrity of its published software. It rebuilt hosting and deployment infrastructure, rotated internal credentials, removed bots from its GitHub organization, and tightened network segmentation. Those are separate assurances from the simple fact that the service is back online.
+
+Maya: And the deadline?
+
+Alex: Standard and Premium customers have until December twenty-eighth to retrieve the temporarily extended audit logs going back to November twenty-sixth. Export them before the window closes if relevant to your investigation. And before restarting automated HashiCorp software upgrades, check the current security guidance. Restoration alone isn't a reason to assume earlier precautions were withdrawn.
+
+Maya: On Azure Kubernetes Service, Microsoft issued advisory A K S twenty twenty-six zero zero zero nine to address two control plane vulnerabilities across supported versions, including long-term support versions. Microsoft handles the hotfix automatically; customers don't need to perform a Kubernetes version upgrade for this fix. December tenth was the target for completing rollout, but the brief could not verify completion for every cluster. Check the advisory and rollout status for your environment.
+
+Alex: Upstream Kubernetes version one point thirty-eight is scheduled for today. At our check we hadn't verified that the final release had shipped, so monitor the official release rather than upgrading on the strength of a calendar date. No other major infrastructure release was independently verified, including for Helm, Argo C D, KEDA, Kyverno, Backstage, Azure Functions or observability tooling. Some changelogs were older, and no significant new GitHub Copilot release was verified either.
+
+Maya: One idea to take into your next engineering sprint. Microsoft's new Foundry guidance shows how to put prompt agent changes through a GitHub Actions pipeline. What do you gain by separating the creation of an agent version from promotion?
+
+Alex: You can review exactly what changed in Git, then build the same configuration every time. Version the instructions, model and tools together. Run automated evaluations for task success, security, cost and regressions. Compare the candidate with what's in production before approving it. After promotion, monitor the version and have a rollback path. This applies to infrastructure troubleshooting, pipeline or policy remediation, and internal developer platform assistants.
+
+Maya: And for a Terraform drift assistant?
+
+Alex: A practical adaptation is to build a reusable test set of past drift scenarios, what a correct diagnosis looks like, and which Terraform plan outcomes are acceptable. Rerun the tests when you change the instructions, model or tools. That's a proposed engineering practice, not a feature baked into Terraform. Keep the actual plan as a check on the proposed fix.
+
+Maya: So the engineering priorities are to audit global Azure DevOps tokens, preserve the HashiCorp logs if they apply to you, review the upgrade guidance, and confirm the Kubernetes rollout before assuming anything. From the rest of the show, watch the January trade deadline, today's United States data, and the difference between AI use and measurable results. That's the Morning Briefing for Wednesday, December sixteenth.
+
+Sources
+JFK incident: https://apnews.com/article/d8b5a120990f054a3068c2cf3c04264b
+Knesset repeal: https://www.timesofisrael.com/knesset-repeals-law-that-gutted-ags-powers-erasing-final-core-component-of-judicial-overhaul/
+Moroccan ambassador: https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/
+EU press conference: https://www.eeas.europa.eu/eeas/israel-press-conference-high-representativevice-president-kaja-kallas-and-yair-lapid-minister_en
+Horizon Europe review: https://www.euronews.com/2026/12/15/eu-reviews-plan-to-suspend-israeli-start-ups-from-research-programme-as-reset-takes-first-
+Jerusalem protests: https://www.timesofisrael.com/liveblog-december-16-2026/
+Gaza policing dispute: https://www.timesofisrael.com/liveblog-december-15-2026/
+Trump and Xi: https://apnews.com/article/8c93a32c9f9637ec74d31b4d4e047150
+Trade truce timeline: https://www.ft.com/content/eed97b94-b0c5-4792-9e73-81df858db77a
+Canada, Brazil and Mexico joint statement: https://www.pm.gc.ca/en/news/statements/2026/12/15/statement-prime-minister-carney-president-lula-and-president-sheinbaum
+White House on India and Vietnam: https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/
+Prisoner exchange: https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/
+Zelenskyy interview: https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/
+Qatari tanker: https://news.bloomberglaw.com/international-trade/qatari-lng-tanker-damaged-after-attack-in-strait-of-hormuz
+West Bengal mine rescue: https://theprint.in/world/bodies-of-four-miners-found-from-at-least-50-trapped-in-indian-coal-mine/3127719/
+US producer prices: https://www.bls.gov/news.release/ppi.htm
+US markets: https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/
+Oracle earnings release: https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/
+OpenAI enterprise usage study: https://openai.com/index/enterprise-ai-in-2027/
+Google on Lyria 4: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+NIH medication-response summary: https://www.nih.gov/news-events/nih-research-matters/gene-variations-affect-medication-response-common
+NIH PFAS summary: https://www.nih.gov/news-events/nih-research-matters/two-pfas-chemicals-linked-aggressive-breast-cancer
+Azure DevOps personal access tokens: https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/
+HashiCorp security update: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844/1
+AKS advisory: https://github.com/Azure/AKS/issues/6156
+Kubernetes release calendar: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+Microsoft Foundry agent delivery: https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/
