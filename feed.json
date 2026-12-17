@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:25:35+02:00",
+  "updated": "2026-12-17T03:27:09+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,90 @@
     }
   ],
   "items": [
+    {
+      "title": "Extended Interview: Anthropic CEO Dario Amodei",
+      "source": "https://www.youtube.com/watch?v=drOg1MMECHI",
+      "trello": "https://trello.com/c/vpxEGEfR/497-extended-interview-anthropic-ceo-dario-amodei",
+      "platform": "YouTube",
+      "duration": "1:21:01",
+      "type": "WATCH",
+      "hook": "Dario Amodei discusses potential medical applications of AI, risks at the frontier and the case for guardrails as AI systems improve.",
+      "published": "2026-12-14",
+      "added": "2026-12-17",
+      "channel": "60 Minutes"
+    },
+    {
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "source": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+      "trello": "https://trello.com/c/ejJLJVaR/496-andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+      "platform": "YouTube",
+      "duration": "1:06:31",
+      "type": "WATCH",
+      "hook": "Amazon’s CEO discusses enterprise AI at AWS, how software engineering is changing, the power demands of data centers, and open versus closed models.",
+      "published": "2026-12-16",
+      "added": "2026-12-17",
+      "channel": "All-In Podcast"
+    },
+    {
+      "title": "Why Ukraine is secretly fighting wars in Africa",
+      "source": "https://www.youtube.com/watch?v=YyrA8VNj71I",
+      "trello": "https://trello.com/c/nF6eIKy8/495-why-ukraine-is-secretly-fighting-wars-in-africa",
+      "platform": "YouTube",
+      "duration": "14:00",
+      "type": "WATCH",
+      "hook": "CaspianReport examines reported Ukrainian involvement in conflicts in Africa and frames it in the context of competition with Russia.",
+      "published": null,
+      "added": "2026-12-17",
+      "channel": "CaspianReport"
+    },
+    {
+      "title": "AI, jobs and the future of the economy",
+      "source": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "trello": "https://trello.com/c/yoZvKgnF/494-ai-jobs-and-the-future-of-the-economy",
+      "platform": "YouTube",
+      "duration": "50:53",
+      "type": "WATCH",
+      "hook": "Hannah Fry talks with economist Alex Imas about how AI could change work, earnings and economic growth.",
+      "published": null,
+      "added": "2026-12-17",
+      "channel": "Google DeepMind"
+    },
+    {
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "source": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "trello": "https://trello.com/c/XbxwkBaa/493-deepseeks-new-ai-this-is-where-it-gets-insane",
+      "platform": "YouTube",
+      "duration": "7:34",
+      "type": "WATCH",
+      "hook": "A short tour of DeepSeek V4.1 Flash 1214 from Two Minute Papers.",
+      "published": null,
+      "added": "2026-12-17",
+      "channel": "Two Minute Papers"
+    },
+    {
+      "title": "Why can't Europe bend Israel to its will?",
+      "source": "https://www.youtube.com/watch?v=QHqrpTzNhOE",
+      "trello": "https://trello.com/c/g4WJvYaV/492-why-cant-europe-bend-israel-to-its-will",
+      "platform": "YouTube",
+      "duration": "14:54",
+      "type": "WATCH",
+      "hook": "A Hebrew-language commentary asking why Europe’s relative power does not always translate into leverage over Israel.",
+      "published": null,
+      "added": "2026-12-17",
+      "channel": "הדרך הקלה"
+    },
+    {
+      "title": "The African Dictator Iceberg Begins",
+      "source": "https://www.youtube.com/watch?v=ElVSJc7ya7c",
+      "trello": "https://trello.com/c/2J1CCVzW/491-the-african-dictator-iceberg-begins",
+      "platform": "YouTube",
+      "duration": "52:15",
+      "type": "WATCH",
+      "hook": "The opening installment of RealLifeLore’s series surveying authoritarian rulers in African history.",
+      "published": "2026-12-16",
+      "added": "2026-12-17",
+      "channel": "RealLifeLore"
+    },
     {
       "title": "You Use AI Every Day At Work. You Might Still Be Falling Behind.",
       "source": "https://www.youtube.com/watch?v=oFqTwZolwws",
