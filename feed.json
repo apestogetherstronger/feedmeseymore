@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:27:09+02:00",
+  "updated": "2026-12-17T21:25:59+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "ישראל מסתבכת בסוריה?",
+      "source": "https://www.youtube.com/watch?v=6QRdnDuDcBY",
+      "trello": "https://trello.com/c/UBhsXL0Q/498-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%A1%D7%AA%D7%91%D7%9B%D7%AA-%D7%91%D7%A1%D7%95%D7%A8%D7%99%D7%94",
+      "platform": "YouTube",
+      "duration": "17:26",
+      "type": "WATCH",
+      "hook": "A Hebrew-language look at Israel’s involvement in Syria and why Mount Hermon is part of the story.",
+      "published": "2026-12-17",
+      "added": "2026-12-17",
+      "channel": "הדרך הקלה"
+    },
     {
       "title": "Extended Interview: Anthropic CEO Dario Amodei",
       "source": "https://www.youtube.com/watch?v=drOg1MMECHI",
