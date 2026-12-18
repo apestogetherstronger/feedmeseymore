@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-18",
+      "title": "Eisenkot’s Trump meeting, Gemini’s two-way voice, and Kubernetes security patches",
+      "description": "Maya and Alex cover Israel and world news, central banks, Gemini Live, AI supply-chain security and oversight, two science stories, and KEDA and Argo CD upgrade checks.",
+      "seconds": 986
+    },
+    {
       "date": "2026-12-17",
       "title": "Israel’s Syria strike investigation, the EU–India trade deal, and Kubernetes 1.38",
       "description": "Maya and Alex cover the investigation into the UN facility strike in Syria, world news, the market rebound, AI hardware and security, science, and Kubernetes upgrade checks.",
@@ -36,12 +42,6 @@
       "title": "Eisenkot’s first moves, Astra’s safety test, and Copilot’s counting fix",
       "description": "Maya and Alex cover Israel’s handover, world news, markets and AI financing, three science stories, and the latest on HashiCorp and Copilot reporting.",
       "seconds": 908
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Eisenkot takes office, Wall Street sells off, and Helm changes schema validation",
-      "description": "Maya and Alex cover Israel’s new cabinet, world news, market quotes, Gemini and AI governance, three research stories, and what to test before upgrading Helm or Argo CD.",
-      "seconds": 1267
     }
   ]
 }
