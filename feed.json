@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T03:25:30+02:00",
+  "updated": "2026-12-18T05:25:35+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+      "source": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+      "trello": "https://trello.com/c/azXDWogp/505-reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy",
+      "platform": "YouTube",
+      "duration": "59:50",
+      "type": "WATCH",
+      "hook": "Reid Hoffman argues that AI makes coding, experimentation and company building cheaper, but explains why adoption won't reach every part of the economy at the same pace.",
+      "published": "2026-12-14",
+      "added": "2026-12-18",
+      "channel": "a16z"
+    },
+    {
+      "title": "This solution defies* expectations",
+      "source": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "trello": "https://trello.com/c/LraqEtIO/506-this-solution-defies-expectations",
+      "platform": "YouTube",
+      "duration": "17:18",
+      "type": "WATCH",
+      "hook": "An animated probability puzzle shows how linearity of expectation can make a tangled calculation much simpler, then offers further challenges.",
+      "published": "2026-12-17",
+      "added": "2026-12-18",
+      "channel": "3Blue1Brown"
+    },
     {
       "title": "Agentic Offensive Frameworks | State of Cybercrime Ep. 55",
       "source": "https://www.youtube.com/watch?v=iBA1g7T7hro",
