@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:25:59+02:00",
+  "updated": "2026-12-18T03:25:30+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Agentic Offensive Frameworks | State of Cybercrime Ep. 55",
+      "source": "https://www.youtube.com/watch?v=iBA1g7T7hro",
+      "trello": "https://trello.com/c/ASRcnIPF/504-agentic-offensive-frameworks-state-of-cybercrime-ep-55",
+      "platform": "YouTube",
+      "duration": "31:10",
+      "type": "WATCH",
+      "hook": "Varonis discusses the risks of more automated cyberattacks, what defenders should know, and preparation for post-quantum security.",
+      "published": "2026-12-17",
+      "added": "2026-12-18",
+      "channel": "Varonis"
+    },
+    {
+      "title": "The AI Doomsday Scenario - with Nate Soares",
+      "source": "https://www.youtube.com/watch?v=WuAo8WSKcGI",
+      "trello": "https://trello.com/c/vUY2mCGx/503-the-ai-doomsday-scenario-with-nate-soares",
+      "platform": "YouTube",
+      "duration": "1:13:53",
+      "type": "WATCH",
+      "hook": "Hasan Minhaj interviews Nate Soares about his argument that advanced AI could escape human control, and why developers keep racing.",
+      "published": "2026-12-16",
+      "added": "2026-12-18",
+      "channel": "Hasan Minhaj"
+    },
+    {
+      "title": "פרופ' איציק בן ישראל: בגלל נתניהו איראן קרובה מתמיד לפצצה, ישראל זנחה את תפיסת הביטחון האסטרטגית שלה",
+      "source": "https://www.youtube.com/watch?v=sT66N64nMyg",
+      "trello": "https://trello.com/c/Tgmby992/502-%D7%A4%D7%A8%D7%95%D7%A4-%D7%90%D7%99%D7%A6%D7%99%D7%A7-%D7%91%D7%9F-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%92%D7%9C%D7%9C-%D7%A0%D7%AA%D7%A0%D7%99%D7%94%D7%95-%D7%90%D7%99%D7%A8%D7%90%D7%9F-%D7%A7%D7%A8%D7%95%D7%91%D7%94-%D7%9E%D7%AA%D7%9E%D7%99%D7%93-%D7%9C%D7%A4%D7%A6%D7%A6%D7%94-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%96%D7%A0%D7%97%D7%94-%D7%90%D7%AA-%D7%AA%D7%A4%D7%99%D7%A1%D7%AA-%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%94%D7%90%D7%A1%D7%98%D7%A8%D7%98%D7%92%D7%99%D7%AA-%D7%A9%D7%9C%D7%94",
+      "platform": "YouTube",
+      "duration": "1:00:22",
+      "type": "WATCH",
+      "hook": "Guy Katzovich interviews Itzik Ben-Israel about Israel’s security doctrine and his assessment of Iran.",
+      "published": "2026-12-13",
+      "added": "2026-12-18",
+      "channel": "הפודקאסט של גיא קצוביץ'"
+    },
+    {
+      "title": "Episode #1288 - Daniel Bachmat, Mathematics and AI (Again)",
+      "source": "https://www.youtube.com/watch?v=bYC-JbmzGPI",
+      "trello": "https://trello.com/c/ejpbaKMl/501-episode-1288-daniel-bachmat-mathematics-and-ai-again",
+      "platform": "YouTube",
+      "duration": "1:06:01",
+      "type": "WATCH",
+      "hook": "A Hebrew conversation about how AI is changing mathematics, with research and mathematical reasoning at the center.",
+      "published": "2026-12-17",
+      "added": "2026-12-18",
+      "channel": "גיקונומי - Geekonomy"
+    },
+    {
+      "title": "The Whisky War",
+      "source": "https://www.youtube.com/watch?v=uujEUQwsMME",
+      "trello": "https://trello.com/c/gOu1BWXx/500-the-whisky-war",
+      "platform": "YouTube",
+      "duration": "3:43",
+      "type": "WATCH",
+      "hook": "A short history of the Canada–Denmark dispute over Hans Island, remembered for its exchanges of bottles rather than battles.",
+      "published": "2026-12-17",
+      "added": "2026-12-18",
+      "channel": "CGP Grey"
+    },
+    {
+      "title": "Big New Announcement with Anthropic's Dario Amodei (EXCLUSIVE)",
+      "source": "https://www.youtube.com/watch?v=GZ5yON9Bhpk",
+      "trello": "https://trello.com/c/h2PWT3mM/499-big-new-announcement-with-anthropics-dario-amodei-exclusive",
+      "platform": "YouTube",
+      "duration": "59:57",
+      "type": "WATCH",
+      "hook": "Cleo Abram asks Anthropic’s CEO how the company balances faster AI progress with release decisions and safety commitments.",
+      "published": "2026-12-17",
+      "added": "2026-12-18",
+      "channel": "Cleo Abram"
+    },
     {
       "title": "ישראל מסתבכת בסוריה?",
       "source": "https://www.youtube.com/watch?v=6QRdnDuDcBY",
