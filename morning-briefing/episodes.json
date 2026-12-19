@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-19",
+      "title": "Gaza’s competing plans, Huawei’s chip targets, and Argo CD security fixes",
+      "description": "Maya and Alex cover Israel and world news, the broader market rebound, the AI chip supply chain, two research stories, and updates for platform teams.",
+      "seconds": 851
+    },
+    {
       "date": "2026-12-18",
       "title": "Eisenkot’s Trump meeting, Gemini’s two-way voice, and Kubernetes security patches",
       "description": "Maya and Alex cover Israel and world news, central banks, Gemini Live, AI supply-chain security and oversight, two science stories, and KEDA and Argo CD upgrade checks.",
@@ -36,12 +42,6 @@
       "title": "Tel Aviv rallies, OpenAI’s math manuscripts, and the next Kubernetes release",
       "description": "Maya and Alex cover Israel and world news, the week ahead in markets, AI-generated proofs, battery and myelin research, and updates for platform teams.",
       "seconds": 839
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Eisenkot’s first moves, Astra’s safety test, and Copilot’s counting fix",
-      "description": "Maya and Alex cover Israel’s handover, world news, markets and AI financing, three science stories, and the latest on HashiCorp and Copilot reporting.",
-      "seconds": 908
     }
   ]
 }
