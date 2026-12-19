@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:25:35+02:00",
+  "updated": "2026-12-19T03:25:25+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,18 @@
     }
   ],
   "items": [
+    {
+      "title": "If You're Starting a Business in 2027, Watch This",
+      "source": "https://www.youtube.com/watch?v=FuQXOnB-XUE",
+      "trello": "https://trello.com/c/YkDfVNSw/507-if-youre-starting-a-business-in-2027-watch-this",
+      "platform": "YouTube",
+      "duration": "15:14",
+      "type": "WATCH",
+      "hook": "Chamath Palihapitiya explains why he values a co-founder who can share the emotional load, and advises founders to research a few ideas, change course when evidence contradicts them, and start before everything feels perfect.",
+      "published": "2026-12-18",
+      "added": "2026-12-19",
+      "channel": "Chamath Palihapitiya"
+    },
     {
       "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
       "source": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
