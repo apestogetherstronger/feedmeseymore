@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:25:10.316Z",
+  "updated": "2026-12-20T23:25:02.617Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "source": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "platform": "YouTube",
+      "duration": "2:33:49",
+      "type": "WATCH",
+      "channel": "Lex Fridman",
+      "published": "2026-12-20",
+      "hook": "Claude Code creator Boris Cherny and Claude platform engineering lead Katelyn Lesse discuss coding-agent workflows, multi-agent systems, and harness engineering. Start at 18:28 for workflow strategies or 2:03:08 for harness engineering.",
+      "relevance": {
+        "score": 945,
+        "scale": 1000,
+        "reason": "Directly relevant to developer experience and agent evaluation: the Claude Code and platform engineering leads discuss how they work with coding agents and design their harnesses.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/3eII19cd/511-anthropic-claude-claude-code-ai-agents-the-future-of-programming-lex-fridman-podcast-507",
+      "added": "2026-12-21"
+    },
     {
       "title": "Before It’s Too Late: 6 Things You Should Do With Your Money Before the End of the Year",
       "source": "https://www.youtube.com/watch?v=3cxB4w-Uh5Q",
