@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-20",
+      "title": "Tel Aviv protests, AI hiring, and agent telemetry",
+      "description": "Maya and Alex cover Israel and world news, holiday markets and AI hiring, two science stories, and the OpenTelemetry change for GitHub Agentic Workflows.",
+      "seconds": 828
+    },
+    {
       "date": "2026-12-19",
       "title": "Gaza’s competing plans, Huawei’s chip targets, and Argo CD security fixes",
       "description": "Maya and Alex cover Israel and world news, the broader market rebound, the AI chip supply chain, two research stories, and updates for platform teams.",
@@ -36,12 +42,6 @@
       "title": "Israel’s diplomatic reset, Asia’s tech rebound, and Copilot decision models",
       "description": "Maya and Alex cover Israel and world news, the AI infrastructure trade, three research updates, and how to evaluate Copilot’s new decision models and Astra release.",
       "seconds": 716
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Tel Aviv rallies, OpenAI’s math manuscripts, and the next Kubernetes release",
-      "description": "Maya and Alex cover Israel and world news, the week ahead in markets, AI-generated proofs, battery and myelin research, and updates for platform teams.",
-      "seconds": 839
     }
   ]
 }

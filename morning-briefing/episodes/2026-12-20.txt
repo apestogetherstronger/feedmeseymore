@@ -1,0 +1,111 @@
+Maya: This is the Morning Briefing for Sunday, December twentieth, twenty twenty-six. We’ll start in Israel, then go around the world, look at markets and what AI is doing to hiring, and finish with two science stories and a practical update for platform engineers.
+
+Alex: What happened in Tel Aviv overnight?
+
+Maya: Thousands protested against Gadi Eisenkot’s government on Saturday evening. The protests again turned violent, and Israeli police said six officers were injured in disturbances on the Ayalon Highway. Benjamin Netanyahu addressed the rally remotely, called for the government to be brought down, and said he would keep opposing its reliance on Arab-led parties for parliamentary support.
+
+Alex: And the concern isn’t confined to the main rally. Eisenkot condemned an incident in which protesters prevented Knesset Speaker Matan Kahana from leaving a building. A member of Ra’am said right-wing protesters gathered outside party leader Mansour Abbas’s home. There are separate reports of escalating incitement directed at Supreme Court President Isaac Amit. Those reports are distinct from the confirmed injuries on the highway.
+
+Maya: In the West Bank, Israel’s military says it likely disrupted a serious plot, apparently linked to Hamas. Intelligence prompted a large reinforcement. The alert was later narrowed, and authorities pushed back on rumors of an imminent attack on the scale of October seventh. The military says it likely prevented a threat; that’s not confirmation of the rumors that circulated.
+
+Alex: What’s the latest on Gaza and Lebanon?
+
+Maya: Palestinian sources reported that three members of a family were killed in Gaza in a strike reported to have targeted a Hamas operative. That is one incident, not a total for the wider fighting. Separately, Reuters investigated Israel’s support for Palestinian armed groups in Gaza, including allegations that those groups have been used to extend Israeli control and displace residents. Those are reported allegations, not conclusions about every group or operation.
+
+Alex: In southern Lebanon, two people were killed in an Israeli strike, according to Lebanese state media. Israel’s military identified them as Hezbollah operatives and said they posed a threat to its forces. It was the first reported fatal Israeli strike there in weeks. The deaths and the military’s account of the targets are separate claims.
+
+Maya: In Washington, the Trump administration is advancing a proposed arms package for Israel worth roughly seven billion dollars. It covers both offensive and defensive equipment. Senior congressional Democrats objected to the handling and timing ahead of the holiday recess. A proposal moving forward doesn’t mean the sale is final or that anything has been delivered.
+
+Alex: Which brings us to Eisenkot’s first meeting with President Trump, expected Tuesday in Florida. According to Axios, Washington wants a joint approach on Iran and Gaza, Israeli military deployments in neighboring countries, and possible normalization with Saudi Arabia. It’s an agenda for discussion, not a set of agreements the two have already reached.
+
+Maya: Moving to the Black Sea, Romania’s president blamed Russia for recent strikes on three commercial vessels. Moscow, separately, has accused Ukraine of using agricultural shipping corridors to carry military supplies. That accusation isn’t independently established here. The larger point is that commercial shipping is under pressure as the war continues to harm civilians.
+
+Alex: In Bangladesh, security forces clashed with supporters of ousted leader Sheikh Hasina. The Associated Press reported at least seven deaths and sixty-one injuries. The clashes underscore how unsettled politics remain following her removal and amid uncertainty about her return from exile.
+
+Maya: Serbia is seeking international help to determine the cause of explosions at an industrial plant. Reporting put the injury toll above seventeen hundred. The request for outside expertise is about establishing what happened; the cause should not be treated as settled.
+
+Alex: In eastern Democratic Republic of the Congo, World Health Organization Director-General Tedros Adhanom Ghebreyesus arrived in Bunia and called for a humanitarian truce and safe access for health workers responding to Ebola. The response has made more headway in areas where teams can operate. In conflict-affected areas, insecurity still keeps help from reaching some communities.
+
+Maya: And on Ecuador’s coast, emergency teams searched for missing people after heavy rain triggered flash floods and landslides around San Vicente. The United Nations says flooding linked to El Niño has been worsening in the region. That’s an ongoing emergency, not simply a weather forecast.
+
+Alex: Let’s turn to markets. Is there actually a new trading signal this morning?
+
+Maya: No new trading session since the last briefing. The late-week recovery left investors somewhat more optimistic heading into the holidays, but December overall remains under pressure. The dollar is relatively strong, elevated borrowing costs are still weighing on bonds and growth-oriented investments, and the gap between shorter and longer U.S. government yields has narrowed. That’s a reason to watch growth expectations, not a recession prediction. The next focal point is Wednesday’s U.S. personal consumption expenditures price report, an inflation measure the Federal Reserve follows as it weighs policy for next year.
+
+Alex: The more striking economic story is hiring. Reuters found weakness in junior recruiting across several professions exposed to AI. Representatives at colleges in Chennai, Pune, and Jaipur estimated campus recruitment declines of ten to twenty percent, and a representative in Bhopal put the drop as high as fifty percent. Those are local reports, not estimates for India as a whole. Research in the United States, France, and South Korea points to pressure on some junior roles, while experienced hires have generally been more resilient.
+
+Maya: Do we know how much of that is AI?
+
+Alex: No. A softer market, changes in recruiting, and the volume of AI-assisted applications all complicate the picture. The evidence is consistent with AI contributing to the shift; it doesn’t make AI the only cause. The longer-term concern is that fewer entry-level opportunities can leave fewer people getting the experience to become senior specialists.
+
+Maya: And there’s a countertrend inside software hiring. In American and British software-development job postings, Indeed data reported by the Financial Times show mentions of agentic AI went from about one in twenty, or five percent, in January to more than one in eight, roughly twelve and a half percent, by November. Those roles often offer higher pay, even though overall software openings are still well below the twenty twenty-two peak.
+
+Alex: So the share of ads asking for that skill can rise even as the market remains tough overall. For engineers, the useful skills to build are orchestrating agents, evaluating their outputs, connecting tools, managing context, and checking that the result actually meets requirements. That’s more concrete than just putting AI on a résumé.
+
+Maya: In digital finance, Chainalysis estimates more than ten billion dollars in cryptocurrency was stolen from January through the start of December, up from four point three four billion dollars across all of last year. It counted about three hundred and fifty hacks against crypto services. The estimate is heavily influenced by a single exceptionally large theft. North Korea-linked groups are suspected of accounting for a majority of the losses, but that attribution and the dollar totals are estimates, not confirmed counts of every incident.
+
+Alex: Two measurement stories in science. First, researchers at the Okinawa Institute of Science and Technology built a diamond-based microwave amplifier that boosts very weak signals more than a thousandfold while adding very little noise. The work was announced in November and covered again this weekend. The device builds on the maser, an older relative of the laser that works with microwaves.
+
+Maya: What difference would that make for a quantum computer?
+
+Alex: Reading a qubit means detecting a very faint signal. If the amplifier adds too much noise, it becomes harder to tell what state was measured. The diamond device could help at that stage, but it was tested near absolute zero. This is a laboratory result, not a demonstration inside a large quantum computer.
+
+Maya: The other team used the South Pole Telescope to map how matter is distributed across a swath of the sky. They looked at microwave radiation left over from the early universe. Gravity bends that radiation as it passes through matter, so the distortions give researchers a way to infer where both ordinary and dark matter lie.
+
+Alex: A more sensitive map can help test models of how large-scale structures formed. But it measures gravity’s effects, not the identity of a dark matter particle. And the map covers the survey area, not the entire universe.
+
+Maya: Over to platform engineering. GitHub’s December eighteenth announcement says version one point four point fifteen of GitHub Agentic Workflows is a prerelease. It makes the current OpenTelemetry conventions for generative AI the default for built-in agent telemetry when you recompile workflows with that version.
+
+Alex: What breaks, and what doesn’t?
+
+Maya: The telemetry changes: span names and structure, along with attribute names and meanings. A span is the record of one operation within a trace. Existing dashboards or alert queries can miss those records when the names change. The workflow schema and lock-file format are unchanged. GitHub describes a temporary compatibility path, but don’t assume it preserves every custom query. Check the migration guide, recompile a test workflow and inspect the traces before you roll it out.
+
+Alex: The upside is a more portable way to observe agents. Think of an engineering team sending model calls, tool calls and execution traces from Copilot, Foundry or custom runtimes through a shared OpenTelemetry collection pipeline. Those records could flow into Azure Monitor or another backend. Microsoft supports these conventions in parts of its observability stack, but check which exports each runtime actually offers. The standard doesn’t make every implementation identical.
+
+Maya: What would you measure first?
+
+Alex: Start with the model and tokens consumed, so you can allocate spend. Capture tool duration to spot bottlenecks, and tool failure rates to find unreliable integrations. Then add four measurements that the basic telemetry alone can’t give you: task completion, how often humans had to step in, cost per successful task, and whether independent verification passed. A completed agent run isn’t necessarily a correct result.
+
+Maya: Can you give a concrete example without trusting the agent to grade itself?
+
+Alex: Take Terraform drift. Detect the drift, let an agent diagnose it and propose a pull request, then run a deterministic Terraform plan against the candidate change. Check that the plan has the expected infrastructure effect and no unrelated changes. Attach that verdict to the same trace as the diagnosis and pull request. Now you can compare models, prompts or orchestration by cost per verified fix, not just tokens per run. Keep ambiguous changes for human review. This is an implementation pattern, not a new integrated product.
+
+Maya: One date to put in the calendar: the upstream Kubernetes patch schedule lists December twenty-eighth, twenty twenty-six as the start of maintenance mode for version one point thirty-five, and February twenty-eighth, twenty twenty-seven as upstream end of life. Check your cluster inventory. Azure Kubernetes Service follows its own support schedule, including extended support arrangements, so don’t use the upstream dates as a substitute for your provider’s deadlines.
+
+Alex: We didn’t verify other significant stable releases in the covered tools today, including Azure networking and AKS, Terraform, Helm, Argo CD, KEDA, Kyverno, Backstage, Azure Functions or the Key Vault CSI driver. That’s a limit of the weekend check, not proof that nothing changed. The practical next steps are to test the telemetry migration before upgrading, check for Kubernetes one point thirty-five, and decide how you’ll measure verified agent outcomes before expanding adoption. Overall urgency is low to medium.
+
+Maya: That’s the Morning Briefing for December twentieth. Public reporting and technical documentation are linked in the transcript.
+
+Sources and further reading
+
+Israel
+Reuters — Tel Aviv protests: https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-violent-2026-12-19/
+Channel 13 — reported rise in incitement against Isaac Amit: https://13tv.co.il/item/news/domestic/crime-and-justice/amit-3-905526930/
+Times of Israel — assessment of the disrupted West Bank plot: https://www.timesofisrael.com/idf-says-it-likely-disrupted-terror-attack-plans-after-overnight-west-bank-troop-surge/
+Jerusalem Post — proposed U.S. arms package: https://www.jpost.com/israel-news/2026-12-19/live-updates-918680
+Associated Press — Gaza and Lebanon: https://apnews.com/article/01e64230ab21398794be81725bae3c84
+Reuters — Gaza militias investigation: https://www.reuters.com/investigations/gazas-new-gunmen-inside-palestinian-militias-working-israel-2026-12-17/
+Axios — Trump and Eisenkot meeting: https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda
+
+World
+Reuters — Romania's Black Sea allegation: https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/
+Reuters — Moscow's separate allegation: https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/
+Associated Press — Bangladesh: https://apnews.com/article/db8cfa6577cbd3b181e208b493a5ccf2
+Associated Press — Serbia: https://apnews.com/article/e3385e10545de7a929c7022408fab150
+Associated Press — Congo: https://apnews.com/article/78031a8d2f121a06f79c811125fe2cee
+Associated Press — Ecuador: https://apnews.com/article/f1d18667e016db512d30bfd39027476e
+United Nations OCHA — regional flooding: https://www.unocha.org/publications/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026
+
+Finance, technology and research
+Reuters — markets and the holiday week: https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/
+Reuters — junior recruitment: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
+Financial Times — Indeed software jobs data: https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da
+Chainalysis — cryptocurrency theft estimates: https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/
+OIST — diamond amplifier: https://www.oist.jp/news-center/news/2026/11/16/ultracold-diamond-microwave-laser-amplifies-quantum-signals-1000-fold
+University of Chicago — South Pole Telescope map, originally announced in September: https://news.uchicago.edu/story/south-pole-telescope-releases-clearest-map-ever-matter-distant-universe
+
+Platform engineering
+GitHub — Agentic Workflows telemetry release note: https://github.github.io/gh-aw/blog/2026-12-18-opentelemetry-genai-semantic-conventions/
+Microsoft — Foundry tracing: https://learn.microsoft.com/azure/foundry/observability/how-to/trace-agent-framework
+Kubernetes — upstream patch schedule: https://kubernetes.io/releases/patch-releases/
+Microsoft — Azure Kubernetes Service support policy: https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions
