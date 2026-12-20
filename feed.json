@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:25:25+02:00",
+  "updated": "2026-12-20T01:25:36.468Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
+      "source": "https://www.youtube.com/watch?v=2hJkprFnzhY",
+      "trello": "https://trello.com/c/rPpoMorJ/509-russia-ukraine-war-putin-zelenskyy-drones-and-the-future-of-warfare-lex-fridman-podcast-504",
+      "platform": "YouTube",
+      "duration": "2:53:49",
+      "type": "WATCH",
+      "hook": "Lex Fridman interviews Preston Stewart and Michael Kofman about the Russia–Ukraine war and its broader implications.",
+      "published": "2026-11-10",
+      "added": "2026-12-20",
+      "channel": "Lex Fridman",
+      "relevance": {
+        "score": 810,
+        "scale": 1000,
+        "reason": "Adds a long-form analyst perspective to day-to-day Ukraine coverage and helps put the conflict in a broader geopolitical context.",
+        "estimated": true
+      }
+    },
+    {
+      "title": "Rick Beato: Greatest Guitarists of All Time, History & Future of Music | Lex Fridman Podcast #492",
+      "source": "https://www.youtube.com/watch?v=1SJiTwbSI58",
+      "trello": "https://trello.com/c/XQJ1r2UR/508-rick-beato-greatest-guitarists-of-all-time-history-future-of-music-lex-fridman-podcast-492",
+      "platform": "YouTube",
+      "duration": "2:33:48",
+      "type": "WATCH",
+      "hook": "Lex Fridman talks with music educator and producer Rick Beato about guitarists, musical ideas, and the history and future of music.",
+      "published": "2026-02-28",
+      "added": "2026-12-20",
+      "channel": "Lex Fridman",
+      "relevance": {
+        "score": 720,
+        "scale": 1000,
+        "reason": "A long-form break from tech coverage that offers a musician’s perspective on how musical styles and ideas evolve.",
+        "estimated": true
+      }
+    },
     {
       "title": "If You're Starting a Business in 2027, Watch This",
       "source": "https://www.youtube.com/watch?v=FuQXOnB-XUE",
@@ -66,18 +102,6 @@
       "published": "2026-12-16",
       "added": "2026-12-18",
       "channel": "Hasan Minhaj"
-    },
-    {
-      "title": "פרופ' איציק בן ישראל: בגלל נתניהו איראן קרובה מתמיד לפצצה, ישראל זנחה את תפיסת הביטחון האסטרטגית שלה",
-      "source": "https://www.youtube.com/watch?v=sT66N64nMyg",
-      "trello": "https://trello.com/c/Tgmby992/502-%D7%A4%D7%A8%D7%95%D7%A4-%D7%90%D7%99%D7%A6%D7%99%D7%A7-%D7%91%D7%9F-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%92%D7%9C%D7%9C-%D7%A0%D7%AA%D7%A0%D7%99%D7%94%D7%95-%D7%90%D7%99%D7%A8%D7%90%D7%9F-%D7%A7%D7%A8%D7%95%D7%91%D7%94-%D7%9E%D7%AA%D7%9E%D7%99%D7%93-%D7%9C%D7%A4%D7%A6%D7%A6%D7%94-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%96%D7%A0%D7%97%D7%94-%D7%90%D7%AA-%D7%AA%D7%A4%D7%99%D7%A1%D7%AA-%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%94%D7%90%D7%A1%D7%98%D7%A8%D7%98%D7%92%D7%99%D7%AA-%D7%A9%D7%9C%D7%94",
-      "platform": "YouTube",
-      "duration": "1:00:22",
-      "type": "WATCH",
-      "hook": "Guy Katzovich interviews Itzik Ben-Israel about Israel’s security doctrine and his assessment of Iran.",
-      "published": "2026-12-13",
-      "added": "2026-12-18",
-      "channel": "הפודקאסט של גיא קצוביץ'"
     },
     {
       "title": "Episode #1288 - Daniel Bachmat, Mathematics and AI (Again)",
@@ -2056,18 +2080,6 @@
       "published": "2026-09-24",
       "added": "2026-09-26",
       "channel": "הדרך הקלה (@ezway)"
-    },
-    {
-      "title": "Mark Normand Roasts Everybody in Just 1 Minute!! #shorts — mark normand",
-      "source": "https://www.youtube.com/watch?v=-jfnCA3kwVU",
-      "trello": "https://trello.com/c/YwMzOfRg/137-mark-normand-roasts-everybody-in-just-1-minute-shorts-mark-normand",
-      "platform": "YouTube",
-      "duration": "1 min 11 sec.",
-      "type": "WATCH",
-      "hook": "A rapid topical stand-up clip.",
-      "published": "2026-09-23",
-      "added": "2026-09-27",
-      "channel": "mark normand"
     },
     {
       "title": "#standupcomedy #joke #comedy #funnyshorts #usashorts #standup — The Movie Snap",
