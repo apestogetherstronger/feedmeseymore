@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:25:36.468Z",
+  "updated": "2026-12-20T13:25:10.316Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Before It’s Too Late: 6 Things You Should Do With Your Money Before the End of the Year",
+      "source": "https://www.youtube.com/watch?v=3cxB4w-Uh5Q",
+      "platform": "YouTube",
+      "duration": "7:09",
+      "type": "WATCH",
+      "channel": "כאן | חדשות - תאגיד השידור הישראלי",
+      "published": "2026-12-18",
+      "hook": "In a short Kan News segment, Shaul Amsterdamsky highlights year-end money checks, including possible Israeli tax refunds and unnecessary bank fees.",
+      "relevance": {
+        "score": 860,
+        "scale": 1000,
+        "reason": "A short Israeli year-end finance checklist that connects directly to tax-refund and recurring-fee questions.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/RayPSQkL/510-before-its-too-late-6-things-you-should-do-with-your-money-before-the-end-of-the-year",
+      "added": "2026-12-20"
+    },
     {
       "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
       "source": "https://www.youtube.com/watch?v=2hJkprFnzhY",
