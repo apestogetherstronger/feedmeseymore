@@ -1,0 +1,1341 @@
+{
+  "version": 1,
+  "items": {
+    "YkDfVNSw": {
+      "score": 6,
+      "reason": "A quick gut check on picking a co-founder who can share the emotional load, not just fill a skills gap."
+    },
+    "azXDWogp": {
+      "score": 8,
+      "reason": "Skip to 8:18–11:45 for the shift from writing code to reviewing agent output; useful DevEx framing, not a verification playbook."
+    },
+    "LraqEtIO": {
+      "score": 9,
+      "reason": "A visual probability shortcut that rewards the same kind of puzzle-solving as good systems debugging."
+    },
+    "ASRcnIPF": {
+      "score": 8,
+      "reason": "A defender’s view of what changes when attackers can delegate work to agents."
+    },
+    "vUY2mCGx": {
+      "score": 7,
+      "reason": "A long-form case for AI risk, useful for separating loss-of-control arguments from near-term headlines."
+    },
+    "Tgmby992": {
+      "score": 8,
+      "reason": "A Hebrew perspective on Israeli security doctrine and how it shapes assessments of Iran.",
+      "estimated": true
+    },
+    "ejpbaKMl": {
+      "score": 8,
+      "reason": "AI and mathematical discovery in Hebrew, with more room for the reasoning than a launch video."
+    },
+    "gOu1BWXx": {
+      "score": 8,
+      "reason": "A four-minute geopolitical palate cleanser on how a tiny border dispute actually ended."
+    },
+    "h2PWT3mM": {
+      "score": 8,
+      "reason": "Useful for tracking how a frontier lab says it decides what to release and when."
+    },
+    "UBhsXL0Q": {
+      "score": 7,
+      "reason": "Hebrew context for following Israel’s decisions in Syria beyond the day’s headlines."
+    },
+    "vpxEGEfR": {
+      "score": 8,
+      "reason": "Compare how a frontier lab explains its public responsibilities in a mainstream interview."
+    },
+    "ejJLJVaR": {
+      "score": 8,
+      "reason": "A cloud operator’s perspective on the infrastructure and spending behind AI adoption."
+    },
+    "nF6eIKy8": {
+      "score": 7,
+      "reason": "Connects the Ukraine war to shifting influence in Africa, a less-covered geopolitical angle."
+    },
+    "yoZvKgnF": {
+      "score": 8,
+      "reason": "A useful counterweight to AI jobs predictions that ignore how workers and firms adapt."
+    },
+    "XbxwkBaa": {
+      "score": 7,
+      "reason": "A quick model-landscape catch-up if you’re comparing open models to hosted alternatives."
+    },
+    "g4WJvYaV": {
+      "score": 7,
+      "reason": "Unpacks which European pressure points matter for Israel rather than treating Europe as one actor."
+    },
+    "2J1CCVzW": {
+      "score": 6,
+      "reason": "Geopolitical background for when you want an overview rather than a deep country study."
+    },
+    "bhv0Iyy8": {
+      "score": 8,
+      "reason": "A practical management question: can a team keep using AI if it can’t agree what access it should get?"
+    },
+    "aP1EACF6": {
+      "score": 8,
+      "reason": "Useful for thinking about what happens when model capability outpaces the controls around it."
+    },
+    "QBAt8tDi": {
+      "score": 8,
+      "reason": "A visual, plain-language biology explainer rather than a medical or technical guide."
+    },
+    "vUTcOlKg": {
+      "score": 8,
+      "reason": "Hebrew regional expertise for understanding Iran beyond security headlines."
+    },
+    "pjNXekP1": {
+      "score": 7,
+      "reason": "A short Hebrew regional comparison for geopolitical context."
+    },
+    "bZd5bB24": {
+      "score": 7,
+      "reason": "A long-form Hebrew discussion linking technology, Israeli society, and political choices."
+    },
+    "o75HkhNq": {
+      "score": 9,
+      "reason": "An outcome-based way to measure whether an agent workflow is worth its cost."
+    },
+    "bmUSNgAH": {
+      "score": 8,
+      "reason": "Skip to the Shopify segment for what AI optimism looks like inside a software business."
+    },
+    "MnnuL04L": {
+      "score": 8,
+      "reason": "Start at 35:21 for a debate about what would count as evidence of widespread AI adoption.",
+      "estimated": true
+    },
+    "NunJGIsX": {
+      "score": 7,
+      "reason": "A good space documentary if you want the engineering tradeoffs behind a mission, not just the discovery.",
+      "estimated": true
+    },
+    "XmmQ4zZb": {
+      "score": 8,
+      "reason": "Start at 12:19 for the limits of monitoring opaque AI systems.",
+      "estimated": true
+    },
+    "C4ffDZb3": {
+      "score": 7,
+      "reason": "Start at 4:11 for the financing side of the AI buildout rather than broad market predictions.",
+      "estimated": true
+    },
+    "Rp2CiLzQ": {
+      "score": 8,
+      "reason": "A low-effort listening break: a compact live-band set rather than another tech interview."
+    },
+    "al0aHupm": {
+      "score": 7,
+      "reason": "Practical ideas for splitting coding-agent work across sessions without losing project context."
+    },
+    "G9ShX8Rq": {
+      "score": 9,
+      "reason": "Start at 0:36 for ownership, or 11:46 for deciding what is worth building.",
+      "estimated": true
+    },
+    "Do4cDUtu": {
+      "score": 9,
+      "reason": "Concrete verification loops and hybrid testing patterns for reviewing agent-written code."
+    },
+    "vEtzCNVb": {
+      "score": 9,
+      "reason": "A worked example to borrow when designing repeatable tests for an infrastructure agent."
+    },
+    "O9DvEGCf": {
+      "score": 7,
+      "reason": "A quick refresher on people skills that matter when getting teams to adopt changes."
+    },
+    "ZNRxNglm": {
+      "score": 7,
+      "reason": "A frontier-research story that connects AI to mathematical work rather than coding alone."
+    },
+    "sBLIae2J": {
+      "score": 7,
+      "reason": "Explains industrial bottlenecks that software alone can’t fix."
+    },
+    "58GM3HfV": {
+      "score": 7,
+      "reason": "Useful for comparing one AI timeline with concrete milestones, not as a forecast to take literally."
+    },
+    "aYVYORC3": {
+      "score": 7,
+      "reason": "A quick look at structuring messy decisions and presenting them clearly."
+    },
+    "ytHmAow1": {
+      "score": 8,
+      "reason": "A practical people-skills break for building stronger professional relationships."
+    },
+    "2vD53HlW": {
+      "score": 8,
+      "reason": "היכרות נגישה עם קהלת בעברית, בלי להיכנס לפרשנות אקדמית."
+    },
+    "WnKMgFsf": {
+      "score": 8,
+      "reason": "Shows how an eval can reward a passing answer while missing what the system actually learned."
+    },
+    "wfhQFxvh": {
+      "score": 9,
+      "reason": "Directly useful for DevEx: risk-tiered approvals and measuring AI value beyond hours saved."
+    },
+    "gIgmPSB2": {
+      "score": 8,
+      "reason": "Start at 07:57 for the distinction between getting an answer and understanding it."
+    },
+    "blYMhpiK": {
+      "score": 7,
+      "reason": "Try 32:02 if you’re interested specifically in the direction of multi-agent work."
+    },
+    "1RDCiHUI": {
+      "score": 9,
+      "reason": "A useful lens for deciding which coordination problems better models do not solve on their own."
+    },
+    "KsI2atsz": {
+      "score": 9,
+      "reason": "Names the debt you incur when code gets shipped faster than teams can understand or explain it."
+    },
+    "3AaU7gIc": {
+      "score": 8,
+      "reason": "A possible weekend experiment with spare Android hardware, without rooting it."
+    },
+    "KecD9Bgj": {
+      "score": 9,
+      "reason": "A delivery-team view of where AI changes the workflow rather than just the coding step."
+    },
+    "1QllJ0Kh": {
+      "score": 9,
+      "reason": "A software-factory postmortem: useful evidence before investing more in automation."
+    },
+    "9FTQnRcI": {
+      "score": 8,
+      "reason": "A useful way to explain why engineers still need to hold a mental model of agent-written code."
+    },
+    "gtDlmjIT": {
+      "score": 7,
+      "reason": "A contrasting approach to deciding when a reusable workflow beats a free-running agent."
+    },
+    "WOIOBrIH": {
+      "score": 7,
+      "reason": "Management and service lessons from outside software; more useful as perspective than as a playbook."
+    },
+    "TfbRby4t": {
+      "score": 7,
+      "reason": "A deeper listen for comparing long-run AI risk arguments."
+    },
+    "Sc9dfaho": {
+      "score": 9,
+      "reason": "A practitioner’s counterargument to AI takeover narratives, useful next to the more alarmed interviews."
+    },
+    "5BRZYRFD": {
+      "score": 6,
+      "reason": "A gaming-industry detour if you want to understand what went wrong at launch."
+    },
+    "zVHid1nk": {
+      "score": 7,
+      "reason": "דיון עברי בזהות יהודית וביחס העולמי לישראל, מזווית פרשנית."
+    },
+    "2mdkx0il": {
+      "score": 8,
+      "reason": "A local lens on how the AI economy could split workers and firms into very different experiences."
+    },
+    "4saxb2hH": {
+      "score": 9,
+      "reason": "Relevant to platform engineering: where to place the MCP boundary in a software factory."
+    },
+    "QqWmWcJc": {
+      "score": 9,
+      "reason": "A starting shortlist for comparing AI reviewers before running your own evals."
+    },
+    "zeKTrUMD": {
+      "score": 9,
+      "reason": "A checklist for which pieces a software factory needs besides coding agents."
+    },
+    "6ooPbVp1": {
+      "score": 8,
+      "reason": "An example of what human approval and agent handoffs look like in an open implementation."
+    },
+    "w9AGXd16": {
+      "score": 6,
+      "reason": "A contrasting political-media perspective; useful selectively, not as a news source."
+    },
+    "K0xJeX1i": {
+      "score": 7,
+      "reason": "A visual route into relativity through a question about galaxies."
+    },
+    "cV6TNZ11": {
+      "score": 6,
+      "reason": "A parenting perspective to compare with what actually works at home."
+    },
+    "EAUPWlsL": {
+      "score": 6,
+      "reason": "הקשר ישראלי יומיומי סביב הממ״ד, מזווית תרבותית ולא כהנחיות בטיחות."
+    },
+    "MfRNlphM": {
+      "score": 5,
+      "reason": "Useful for deciding whether the movie is worth your time before watching it."
+    },
+    "ZxMUlbUq": {
+      "score": 8,
+      "reason": "A historical and geopolitical lens on why military power doesn’t guarantee political outcomes."
+    },
+    "rIhK0cuv": {
+      "score": 7,
+      "reason": "An accessible jumping-off point for physics and perception; treat the headline as a hook."
+    },
+    "9ZyHCmR4": {
+      "score": 8,
+      "reason": "A systems walkthrough of what has to work for the internet to feel effortless."
+    },
+    "ckOGdK4J": {
+      "score": 7,
+      "reason": "Useful Azure platform reference for understanding firewall behavior and tradeoffs."
+    },
+    "DL7nPOJs": {
+      "score": 7,
+      "reason": "The physical side of networking: why optical fiber works, not how to configure another service.",
+      "estimated": true
+    },
+    "x3vPFafg": {
+      "score": 9,
+      "reason": "Design ideas for a personal agent that can follow up without being trusted with everything."
+    },
+    "zJIq0dvF": {
+      "score": 9,
+      "reason": "A concrete starting point for measuring agent reliability instead of judging demos."
+    },
+    "PPGrr59f": {
+      "score": 8,
+      "reason": "An economics counterpoint to the assumption that AI’s main role is replacing workers."
+    },
+    "6wxIoJ4u": {
+      "score": 8,
+      "reason": "A closer look at the geopolitical assumptions behind a widely discussed Taiwan risk window."
+    },
+    "RA5G9xTC": {
+      "score": 7,
+      "reason": "A strategy lens for separating durable tech shifts from isolated product announcements."
+    },
+    "4rT8zoOw": {
+      "score": 8,
+      "reason": "A useful counterweight when deciding how much control a personal AI service should have."
+    },
+    "H4RAOna6": {
+      "score": 5,
+      "reason": "הקשר אזורי בעברית, מעבר לשאלה הפשוטה אם מדינה היא ידידה או אויבת."
+    },
+    "ynFNAkrm": {
+      "score": 5,
+      "reason": "הפוגה קצרה בעברית בין כתבות וראיונות ארוכים."
+    },
+    "4grzqUQx": {
+      "score": 5,
+      "reason": "A primary-source view of how Netanyahu frames AI and the Israeli economy."
+    },
+    "o3eoIvMD": {
+      "score": 6,
+      "reason": "A firsthand testimony worth hearing in its own right, separate from policy coverage."
+    },
+    "sVa2TAop": {
+      "score": 8,
+      "reason": "Engineering history focused on how a wartime machine was built."
+    },
+    "SX6OboJc": {
+      "score": 8,
+      "reason": "A production example of designing memory around what an agent should learn over time."
+    },
+    "bWESpb9Y": {
+      "score": 10,
+      "reason": "A high-priority read for how software teams reorganize around agent output, not just how they prompt."
+    },
+    "tBye1BXB": {
+      "score": 8,
+      "reason": "A founder’s view of which startup opportunities change when prototyping is cheap.",
+      "estimated": true
+    },
+    "flnUen71": {
+      "score": 8,
+      "reason": "Useful for comparing personal-agent integrations and the permissions they require.",
+      "estimated": true
+    },
+    "wCpma8PH": {
+      "score": 9,
+      "reason": "A practical local-first starting point for experimenting without sending data to a hosted agent.",
+      "estimated": true
+    },
+    "0wIO9k1O": {
+      "score": 8,
+      "reason": "A model-architecture explainer for understanding what changes under the hood.",
+      "estimated": true
+    },
+    "ITMdesEA": {
+      "score": 7,
+      "reason": "A broad science update on cancer progress, best read as context rather than medical advice.",
+      "estimated": true
+    },
+    "FY4Cuixk": {
+      "score": 8,
+      "reason": "A guided setup to compare against shorter local-model tutorials.",
+      "estimated": true
+    },
+    "sPXTTbOU": {
+      "score": 8,
+      "reason": "A critique of coding-agent categories that can sharpen how you compare tools.",
+      "estimated": true
+    },
+    "RJgqcQ0I": {
+      "score": 8,
+      "reason": "A hands-on route to learning when small-model fine-tuning is worth trying.",
+      "estimated": true
+    },
+    "PzpsXNJ6": {
+      "score": 6,
+      "reason": "טיעון על התנהלות כלכלית בישראל; שימושי בעיקר להשוואת הנחות, לא כהמלצת השקעה.",
+      "estimated": true
+    },
+    "0nkwyBRa": {
+      "score": 7,
+      "reason": "A perspective on policy and identity in the Negev, worth comparing with independent coverage.",
+      "estimated": true
+    },
+    "kRXkVsed": {
+      "score": 7,
+      "reason": "מקור ישיר לעמדת בנט על הגיוס והיחסים בין הגושים.",
+      "estimated": true
+    },
+    "ERjujwAd": {
+      "score": 7,
+      "reason": "An investor’s framing of the AI buildout and chip concentration, not a market forecast to follow blindly.",
+      "estimated": true
+    },
+    "MquqLVqE": {
+      "score": 9,
+      "reason": "A checklist for when coding agents need stronger guardrails and reliable handoffs.",
+      "estimated": true
+    },
+    "fFgLhg2p": {
+      "score": 9,
+      "reason": "A useful reference for upskilling developers on when to delegate and when to verify.",
+      "estimated": true
+    },
+    "ZtsJiELu": {
+      "score": 9,
+      "reason": "Relevant if you’re deciding where Azure-native tooling fits in an agent stack.",
+      "estimated": true
+    },
+    "qSIU6m7C": {
+      "score": 9,
+      "reason": "A way to make context quality measurable rather than just adding more context."
+    },
+    "VL3CjQvr": {
+      "score": 7,
+      "reason": "A mathematician’s perspective on how AI may change the practice of science.",
+      "estimated": true
+    },
+    "0fDCCES2": {
+      "score": 6,
+      "reason": "A classic sci-fi revisit for when you want an entertainment break rather than another AI show.",
+      "estimated": true
+    },
+    "kVpvmvOz": {
+      "score": 7,
+      "reason": "Low priority for the feed: the premise is about an offensive tool, not defensive platform practice."
+    },
+    "CVAvjPWn": {
+      "score": 8,
+      "reason": "A concrete creative-AI experiment to compare with more controlled video workflows.",
+      "estimated": true
+    },
+    "roOKjK2y": {
+      "score": 7,
+      "reason": "Useful for distinguishing real robotics progress from comparisons to language-model breakthroughs.",
+      "estimated": true
+    },
+    "Q6jnh18h": {
+      "score": 10,
+      "reason": "A source-control case study for teams that need to review many agent-written changes."
+    },
+    "lZoXtUcj": {
+      "score": 9,
+      "reason": "Practical lessons in designing a CLI that an agent can operate reliably.",
+      "estimated": true
+    },
+    "Edjaaxh9": {
+      "score": 8,
+      "reason": "Ideas for managing repeatable personal tasks without treating all project context as public."
+    },
+    "KljW9Ocf": {
+      "score": 9,
+      "reason": "A case study in how a software team is reshaping delivery around agents.",
+      "estimated": true
+    },
+    "xJARTDWR": {
+      "score": 9,
+      "reason": "A vegetarian dinner idea that fits the easy home-cooking side of the feed."
+    },
+    "ML5mvG25": {
+      "score": 8,
+      "reason": "A practical comparison when choosing between personal AI services with different costs and access models.",
+      "estimated": true
+    },
+    "uyEG9lri": {
+      "score": 8,
+      "reason": "Specific workflow habits to test rather than treating one prompt as the secret."
+    },
+    "1dorWqIV": {
+      "score": 6,
+      "reason": "A movie decision aid with a spoiler-free starting point.",
+      "estimated": true
+    },
+    "aRZzmg0J": {
+      "score": 7,
+      "reason": "Adds geopolitical context to US–Canada tensions beyond the latest headline."
+    },
+    "ElNaFfUo": {
+      "score": 8,
+      "reason": "Useful background before deciding whether a non-generative model belongs in a local workflow.",
+      "estimated": true
+    },
+    "rJqOaZWB": {
+      "score": 9,
+      "reason": "Direct DevEx fit: reducing PR wait time without weakening review."
+    },
+    "3mCC45Wp": {
+      "score": 6,
+      "reason": "A lighter piece on exercise habits, not a personalized training plan.",
+      "estimated": true
+    },
+    "4jBN8g8m": {
+      "score": 7,
+      "reason": "רקע על דפוסי ההצבעה בחברה הערבית והמשמעות שלהם לקואליציות בישראל."
+    },
+    "M3FsFkXf": {
+      "score": 8,
+      "reason": "A prompt-and-context perspective to test against your own repeatable agent workflows.",
+      "estimated": true
+    },
+    "DPJmUH1y": {
+      "score": 7,
+      "reason": "A useful comparison for understanding why coalition incentives differ across voting systems."
+    },
+    "sZNUHXRx": {
+      "score": 8,
+      "reason": "A framework for thinking about how AI changes discovery and distribution on the web."
+    },
+    "MsjoO7zr": {
+      "score": 8,
+      "reason": "מחבר בין השפעת הבינה המלאכותית על עבודת המהנדסים לבין ההייטק בישראל."
+    },
+    "ei44zWr4": {
+      "score": 7,
+      "reason": "הקשר גאופוליטי בעברית להבנת המאבק על האזור."
+    },
+    "SDewdWe1": {
+      "score": 9,
+      "reason": "A sharp framing for platform teams that build the systems around software delivery."
+    },
+    "fvm5Pp9J": {
+      "score": 9,
+      "reason": "A firsthand look at how work changes inside an AI lab, useful alongside broad jobs predictions."
+    },
+    "7FpnqKYr": {
+      "score": 8,
+      "reason": "A practical question for personal agents: which admin work can be handed off and still verified?",
+      "estimated": true
+    },
+    "B8PAJMVn": {
+      "score": 6,
+      "reason": "A short perspective on using first principles when a decision has too many inherited assumptions."
+    },
+    "qFaisl6f": {
+      "score": 7,
+      "reason": "A perspective on professional visibility when good work alone doesn’t reach decision-makers."
+    },
+    "V9cSDos5": {
+      "score": 8,
+      "reason": "Career-development ideas for engineers who want to increase their scope deliberately."
+    },
+    "sgrPkKqz": {
+      "score": 8,
+      "reason": "A design reference for persistent agents with explicit boundaries and auditable state."
+    },
+    "jX0KvW9D": {
+      "score": 6,
+      "reason": "A light culture-and-politics detour, not an essential tech or news item."
+    },
+    "RC0os2MJ": {
+      "score": 8,
+      "reason": "A plain-language MCP explainer you could hand to colleagues new to the protocol.",
+      "estimated": true
+    },
+    "cRYc63Cd": {
+      "score": 8,
+      "reason": "A tangible example of connecting an AI assistant to hardware and seeing where the workflow breaks."
+    },
+    "LxYfptMi": {
+      "score": 8,
+      "reason": "דיון בעברית על הממ״חים, שימושי להבנת חלופות בתחום החינוך החרדי."
+    },
+    "0Q0gEQAy": {
+      "score": 10,
+      "reason": "A high-priority implementation reference for making AI-assisted delivery repeatable."
+    },
+    "eNMnehlK": {
+      "score": 9,
+      "reason": "Directly relevant to what reviewers and maintainers still need to understand after delegating code generation."
+    },
+    "6KgSUMnc": {
+      "score": 7,
+      "reason": "סקירה עברית רחבה של הגלים הטכנולוגיים בבינה מלאכותית."
+    },
+    "aQPEUjHv": {
+      "score": 9,
+      "reason": "An accessible astrobiology detour for the science side of the feed."
+    },
+    "PXztvUNv": {
+      "score": 8,
+      "reason": "An MCP tooling update worth checking against the capabilities your platform actually needs.",
+      "estimated": true
+    },
+    "2mGQhm9L": {
+      "score": 8,
+      "reason": "A parenting lens to compare with everyday situations rather than a universal rule."
+    },
+    "qTES0t7v": {
+      "score": 6,
+      "reason": "ראיון תרבותי בעברית, להפוגה מתוכן טכני ופוליטי."
+    },
+    "Yxs82szO": {
+      "score": 8,
+      "reason": "Useful for comparing how a cloud vendor makes one agent available across tools and devices."
+    },
+    "IEXl5loI": {
+      "score": 8,
+      "reason": "A deeper listen on why flashy AI math results don’t settle core open problems."
+    },
+    "00l9PF82": {
+      "score": 7,
+      "reason": "An overview of NASA priorities for following spaceflight beyond individual launches.",
+      "estimated": true
+    },
+    "N72RrZhk": {
+      "score": 7,
+      "reason": "הקשר בעברית למדיניות של קטאר ולתפקידה באזור."
+    },
+    "VhUJWKgL": {
+      "score": 8,
+      "reason": "Useful technical background for separating predictable scaling from one-off model benchmarks.",
+      "estimated": true
+    },
+    "saZuOWm6": {
+      "score": 7,
+      "reason": "A general midlife perspective, best treated as prompts for reflection rather than prescriptions."
+    },
+    "nPmqiKlD": {
+      "score": 9,
+      "reason": "A structured technical route into how language models are built; suitable for focused study.",
+      "estimated": true
+    },
+    "Lwg9Q4O3": {
+      "score": 9,
+      "reason": "Connects the economics of AI to a practical platform question: how to evaluate handoffs, not just individual agents."
+    },
+    "nyo34sjc": {
+      "score": 8,
+      "reason": "A deeper study option for tracing how model capability, compute and systems design interact.",
+      "estimated": true
+    },
+    "qdmORlJc": {
+      "score": 8,
+      "reason": "A lens on the maintenance tradeoffs behind a familiar DevOps tool.",
+      "estimated": true
+    },
+    "KKfKcH3J": {
+      "score": 6,
+      "reason": "A practitioner’s take on where the advertised developer workflow falls short."
+    },
+    "KDtayut0": {
+      "score": 7,
+      "reason": "Long-form context on space and AI infrastructure straight from the operators, with their incentives in mind.",
+      "estimated": true
+    },
+    "wA0HcZ3l": {
+      "score": 8,
+      "reason": "A primary-source view of Microsoft’s AI strategy, useful for enterprise adoption context.",
+      "estimated": true
+    },
+    "rK7ShKgZ": {
+      "score": 9,
+      "reason": "A concrete example to compare when trying to cut coding-agent token cost.",
+      "estimated": true
+    },
+    "cH4VAt6P": {
+      "score": 9,
+      "reason": "A useful case in how simplifying tool interfaces can improve agent evals.",
+      "estimated": true
+    },
+    "6rWNeh2D": {
+      "score": 9,
+      "reason": "A practical checklist for verifying reusable skills before making them available to developers.",
+      "estimated": true
+    },
+    "MlFXbfKy": {
+      "score": 9,
+      "reason": "A useful argument for investing in evaluation and scaffolding before swapping models.",
+      "estimated": true
+    },
+    "yqnkaNB8": {
+      "score": 8,
+      "reason": "A research perspective on coordinating agents and assessing what they do.",
+      "estimated": true
+    },
+    "SEhshxEf": {
+      "score": 5,
+      "reason": "A provocation about which parts of a workflow humans still perform for AI products."
+    },
+    "JnKVCLzP": {
+      "score": 7,
+      "reason": "A Hebrew interview on the resilience of the Israeli economy and the tradeoffs of a stronger shekel.",
+      "estimated": true
+    },
+    "DqO49J14": {
+      "score": 7,
+      "reason": "A Hebrew take on AI and the job market; compare its timing claims against evidence.",
+      "estimated": true
+    },
+    "MnaSfOAs": {
+      "score": 7,
+      "reason": "Geopolitical background on why battlefield advantages need not translate into strategic success.",
+      "estimated": true
+    },
+    "QUQDEV1j": {
+      "score": 8,
+      "reason": "A concrete local-knowledge workflow to compare with more opaque personal assistants.",
+      "estimated": true
+    },
+    "RWDMkoKd": {
+      "score": 6,
+      "reason": "Useful when deciding how much customization a local-agent harness actually needs."
+    },
+    "iUjpodxa": {
+      "score": 8,
+      "reason": "A structured option for learning language modeling beyond demos and product coverage.",
+      "estimated": true
+    },
+    "pB57EpWH": {
+      "score": 8,
+      "reason": "A systems-thinking lens for improving software delivery with shorter feedback loops.",
+      "estimated": true
+    },
+    "gyAGADx5": {
+      "score": 5,
+      "reason": "A reference for evaluating shared organizational memory and where access needs to be constrained."
+    },
+    "WlHi9Jyx": {
+      "score": 7,
+      "reason": "An accessible physics discussion; useful for distinguishing an intriguing result from a settled discovery.",
+      "estimated": true
+    },
+    "ksHAwoQl": {
+      "score": 5,
+      "reason": "סקירה אזורית בעברית, שימושית כרקע ולא כתחליף לדיווח חדשותי."
+    },
+    "YwMzOfRg": {
+      "score": 5,
+      "reason": "A one-minute comedy break between longer queued items."
+    },
+    "s5vsSnXZ": {
+      "score": 5,
+      "reason": "A quick entertainment break rather than an informational recommendation."
+    },
+    "X8qRUCrk": {
+      "score": 6,
+      "reason": "A broad industry roundup for comparing model competition, economics, and consumer tooling."
+    },
+    "I2sf2WJv": {
+      "score": 7,
+      "reason": "A physics explainer on what empty space might mean beyond the everyday intuition."
+    },
+    "IqkuKvfw": {
+      "score": 6,
+      "reason": "A short way to catch up on Meta’s product direction without watching the full event."
+    },
+    "uFVPqbOP": {
+      "score": 8,
+      "reason": "זווית ישראלית על חוות שרתים והעלויות המקומיות של תשתיות AI."
+    },
+    "h9CG9z4Q": {
+      "score": 8,
+      "reason": "A quick practitioner take to complement the more technical Jev setup guides."
+    },
+    "wn2w9KtK": {
+      "score": 7,
+      "reason": "מקור ישיר לעמדות של יאיר גולן, לשמיעה לצד סיקור פוליטי רחב יותר."
+    },
+    "tsM4nAKj": {
+      "score": 7,
+      "reason": "A physics claim worth examining for what was actually measured, not just what the headline declares."
+    },
+    "TnrkIWpU": {
+      "score": 7,
+      "reason": "Useful for a founder’s view of operating and acquiring software businesses."
+    },
+    "MrhEvIvQ": {
+      "score": 6,
+      "reason": "A quick model-capability roundup to compare with your own verification tests."
+    },
+    "krgnYidC": {
+      "score": 6,
+      "reason": "A storytelling breakdown for the classic sci-fi side of the feed."
+    },
+    "G85VUK1Y": {
+      "score": 6,
+      "reason": "זווית על שוק הנדל״ן בישראל ב־2027, שכדאי להשוות לנתוני עסקאות ולא לראות כתחזית ודאית."
+    },
+    "QJoNs6uE": {
+      "score": 6,
+      "reason": "A perspective on developer morale and what AI does and doesn’t change about the job."
+    },
+    "EG87QCaw": {
+      "score": 6,
+      "reason": "A craft-focused listening break about how people make creative decisions."
+    },
+    "blfmex7a": {
+      "score": 7,
+      "reason": "A broad software-career perspective to compare with more hands-on platform engineering reads."
+    },
+    "7t5saoqi": {
+      "score": 5,
+      "reason": "Useful as Meta’s own explanation of Muse, alongside independent cost and privacy checks."
+    },
+    "FXgjf9D5": {
+      "score": 8,
+      "reason": "A clear distinction between AI behavior and evidence of consciousness, useful amid bigger claims."
+    },
+    "fzQs85s1": {
+      "score": 9,
+      "reason": "A shortlist of practical retrieval projects to compare with a lightweight learning prototype."
+    },
+    "fjraglOb": {
+      "score": 8,
+      "reason": "A structured way to study what self-improvement means for agent systems and how to test it."
+    },
+    "KsjNBXnu": {
+      "score": 10,
+      "reason": "A strong strategy piece on agent interfaces replacing some app interactions, relevant beyond code generation."
+    },
+    "DbY6VGPP": {
+      "score": 5,
+      "reason": "הפוגה מדעית בעברית על האופן שבו אנחנו חושבים."
+    },
+    "j0RvSlJp": {
+      "score": 5,
+      "reason": "Geopolitical context for why Afghanistan’s incentives toward the US may have changed."
+    },
+    "A8pXCPcR": {
+      "score": 8,
+      "reason": "A strategy read for spotting when the AI ecosystem is shifting beneath existing workflows."
+    },
+    "Swd5a24s": {
+      "score": 8,
+      "reason": "Useful for comparing how long-running agents conserve context and recover from interruptions."
+    },
+    "XSBlN9zn": {
+      "score": 9,
+      "reason": "Direct DevOps fit: practical ways to track and reduce Copilot token use.",
+      "estimated": true
+    },
+    "x6iGzr9Y": {
+      "score": 9,
+      "reason": "Direct fit for a platform team: the test system, not the agent, should decide whether generated code works."
+    },
+    "j6iIUv7z": {
+      "score": 7,
+      "reason": "Historical background for understanding why political coordination in the Arab world is hard.",
+      "estimated": true
+    },
+    "qL0lMfUP": {
+      "score": 5,
+      "reason": "An infrastructure and architecture detour about the tradeoffs of unusual airport design."
+    },
+    "x630lyx5": {
+      "score": 7,
+      "reason": "A quick introduction to post-labor economics; useful as a framing, not a prediction."
+    },
+    "MbSahNld": {
+      "score": 9,
+      "reason": "A starter checklist for diagnosing bad retrieval, stale state, or overloaded context.",
+      "estimated": true
+    },
+    "f7kHY6oP": {
+      "score": 8,
+      "reason": "A practical way to look for AI opportunities outside crowded model and coding categories.",
+      "estimated": true
+    },
+    "aZuTL30H": {
+      "score": 7,
+      "reason": "A career perspective about broadening your skills, more motivational than technical."
+    },
+    "dbs3SlBG": {
+      "score": 6,
+      "reason": "הקשר לחקיקה שמשפיעה על עסקים קטנים בישראל, לא ייעוץ משפטי."
+    },
+    "kZA5IRNU": {
+      "score": 8,
+      "reason": "A historical overview of governance and geography in African states, best paired with country-specific accounts."
+    },
+    "cwcZLj4Y": {
+      "score": 9,
+      "reason": "A concrete example of agent-assisted review from a team that builds coding tools."
+    },
+    "MyLLRvRH": {
+      "score": 9,
+      "reason": "Useful when testing whether a proposed SaaS advantage lasts once AI makes features easier to copy."
+    },
+    "uyPl2RD0": {
+      "score": 10,
+      "reason": "A candidate workflow for running longer agent work without blocking your local session."
+    },
+    "kIl690MF": {
+      "score": 8,
+      "reason": "דיון בעברית על אימוץ AI, שימושי להשוואה עם הדיון הגלובלי בתחום."
+    },
+    "bJ902PXX": {
+      "score": 9,
+      "reason": "A short visual science break on how the Sun works."
+    },
+    "qS9QvP39": {
+      "score": 7,
+      "reason": "עוד זווית גאופוליטית בעברית, אם מחפשים הסבר ולא רק כותרת."
+    },
+    "JvAMSx9y": {
+      "score": 7,
+      "reason": "ראיון עברי להבנת הסגנון והעמדות של חילי טרופר ממקור ראשון."
+    },
+    "8IIiH5AU": {
+      "score": 9,
+      "reason": "Useful for deciding what senior engineers should still own as coding gets cheaper."
+    },
+    "A0n65g7p": {
+      "score": 6,
+      "reason": "A visual explainer to listen to for perspective rather than to extract a work checklist."
+    },
+    "PPAVLiDL": {
+      "score": 8,
+      "reason": "A founder’s view of what happens to the design–engineering boundary with AI tools."
+    },
+    "qVkYQTfC": {
+      "score": 4,
+      "reason": "A contrarian personal-finance argument to examine, not a reason to change a savings plan."
+    },
+    "aGZxP772": {
+      "score": 9,
+      "reason": "Useful for distinguishing interpretability evidence from loose claims that models think like people."
+    },
+    "hY4riYBR": {
+      "score": 9,
+      "reason": "An accessible look at early civilization for a history break between work reads."
+    },
+    "PDiH7Uf7": {
+      "score": 9,
+      "reason": "A science interview on what gene editing can and cannot yet do, separate from health decisions."
+    },
+    "8DMQSNhb": {
+      "score": 8,
+      "reason": "מקרה מבחן מקומי של פיתוח יוקרה בתל אביב, להקשר ולא להערכת שווי."
+    },
+    "ZsiPwx0s": {
+      "score": 7,
+      "reason": "A Hebrew comedy break for when you want something short and light."
+    },
+    "5wBOpg6j": {
+      "score": 8,
+      "reason": "A useful way to think about cost moving from model inference into execution and follow-through."
+    },
+    "gE4Qxu9B": {
+      "score": 8,
+      "reason": "A buy-versus-build framing for choosing which software-factory pieces a platform team should own."
+    },
+    "fmZmZO0h": {
+      "score": 6,
+      "reason": "General security awareness, less useful than a concrete advisory for day-to-day DevOps."
+    },
+    "O8NK3eMd": {
+      "score": 8,
+      "reason": "סיפורים אישיים בעברית שמוסיפים הקשר לדיון על ישראלים שעוברים לחו״ל."
+    },
+    "RiW8l2x5": {
+      "score": 8,
+      "reason": "Executive context for planning security budgets and comparing open versus hosted AI, not technical attack guidance."
+    },
+    "lp8nkmEP": {
+      "score": 6,
+      "reason": "A US political explainer to round out the more region-specific news queue."
+    },
+    "Psi4GIRf": {
+      "score": 6,
+      "reason": "זווית בעברית על השפעה פוליטית, שכדאי להפריד בה בין טענות לראיות."
+    },
+    "kpTNPN5r": {
+      "score": 9,
+      "reason": "Useful for asking which feedback loops make generated code dependable after the demo."
+    },
+    "LBNa8LHA": {
+      "score": 8,
+      "reason": "Practical coding-agent habits to test against your current workflow rather than adopting all at once."
+    },
+    "0zMiDWkQ": {
+      "score": 8,
+      "reason": "A clear physics detour on time when you want something substantial but not work-related."
+    },
+    "X9Y5ABIp": {
+      "score": 9,
+      "reason": "Direct DevEx fit: what engineers still own when writing code is no longer the bottleneck."
+    },
+    "AJwUOjE6": {
+      "score": 9,
+      "reason": "Useful for prioritizing the human skill that complements rather than duplicates coding agents."
+    },
+    "vs54WKi4": {
+      "score": 8,
+      "reason": "Practical batch-prep ideas for faster family meals; check which fit a vegetarian kitchen."
+    },
+    "n9HbGRDu": {
+      "score": 7,
+      "reason": "הקשר עברי לדיון על המחיר הכלכלי של חרם בינלאומי על ישראל."
+    },
+    "veBdIZAi": {
+      "score": 6,
+      "reason": "A creative-video reference for stylized AI editing, not a production tutorial."
+    },
+    "NALpLSUi": {
+      "score": 6,
+      "reason": "A superhero storytelling breakdown for a lighter watch."
+    },
+    "nbymvQgq": {
+      "score": 7,
+      "reason": "Long-form semiconductor context from a primary industry figure; useful if you want the Taiwan angle."
+    },
+    "ccLdEfKT": {
+      "score": 6,
+      "reason": "A quick item to track competition in frontier models, with the speculative framing kept in view."
+    },
+    "uvpPcIr5": {
+      "score": 6,
+      "reason": "A high-level thought experiment about work and money, not a practical planning basis."
+    },
+    "QlDrWeOW": {
+      "score": 7,
+      "reason": "Useful when comparing what business outcome an AI subscription actually pays for."
+    },
+    "n3VCBluf": {
+      "score": 8,
+      "reason": "A compact shared vocabulary for explaining agentic engineering to colleagues."
+    },
+    "NUQytzLa": {
+      "score": 9,
+      "reason": "A useful counterargument when deciding which safeguards belong in a harness rather than the model."
+    },
+    "rJtEsGG2": {
+      "score": 6,
+      "reason": "A broad market-risk perspective, not a timed signal to act."
+    },
+    "Z028jWgh": {
+      "score": 6,
+      "reason": "A light complexity-theory discussion; more perspective than a rigorous treatment."
+    },
+    "brebk6Dq": {
+      "score": 8,
+      "reason": "A personal recovery account, not generalizable treatment advice."
+    },
+    "ERbrwM27": {
+      "score": 7,
+      "reason": "Industry context for why streaming seasons can have long gaps."
+    },
+    "oC1ZkzR6": {
+      "score": 9,
+      "reason": "A practical starting model for the pieces of an AI-assisted delivery platform."
+    },
+    "62wXjd7c": {
+      "score": 9,
+      "reason": "A useful reference for structuring the harness around feedback, checks and review."
+    },
+    "8fRd2Aiq": {
+      "score": 9,
+      "reason": "A practical comparison for deciding how to speed up delivery without removing verification."
+    },
+    "29jc08Sf": {
+      "score": 8,
+      "reason": "A science-and-product explanation of what a brain–computer interface is meant to do."
+    },
+    "zT5JFs0M": {
+      "score": 7,
+      "reason": "הקשר גאופוליטי לפולין, לאוקראינה ולמתחים עם מוסדות האיחוד האירופי."
+    },
+    "iHwU0lzy": {
+      "score": 8,
+      "reason": "A useful dissenting view when deciding whether a factory is right for every engineering team."
+    },
+    "PKiduuS5": {
+      "score": 8,
+      "reason": "Looks at what becomes scarce when the cost of producing software falls."
+    },
+    "ClwJrQSm": {
+      "score": 7,
+      "reason": "A geography breakdown explaining the shape of settlement rather than just showing a map."
+    },
+    "tjkNvHGV": {
+      "score": 7,
+      "reason": "A perspective on where AI can help physics and where claims still need evidence."
+    },
+    "hJyIDxmu": {
+      "score": 8,
+      "reason": "A lighter framework for choosing leverage over raw effort."
+    },
+    "pk9krQC6": {
+      "score": 6,
+      "reason": "ראיון אישי בעברית, להפוגה מהסיקור היומי."
+    },
+    "GcpKFD3y": {
+      "score": 7,
+      "reason": "A strategic lens for deciding whether to invest in agent workflow infrastructure or a thin model wrapper."
+    },
+    "1ryOdBKO": {
+      "score": 8,
+      "reason": "A useful high-level discussion of AI and a famous unsolved problem, not a solution claim."
+    },
+    "NqTvEAQx": {
+      "score": 6,
+      "reason": "A career forecast to compare with observed hiring rather than take literally."
+    },
+    "ZnfobvS6": {
+      "score": 9,
+      "reason": "Direct DevEx relevance: local speedups don’t fix organizational queues or review bottlenecks."
+    },
+    "hVzB6Cvw": {
+      "score": 7,
+      "reason": "An accessible look at hard math problems that are still out of reach for AI."
+    },
+    "H915zM4L": {
+      "score": 6,
+      "reason": "רקע דמוגרפי על הגירה מישראל, שימושי מול כותרות שלא תמיד מפרידות בין יציאה לחזרה."
+    },
+    "x0wDzafu": {
+      "score": 7,
+      "reason": "A broad science story on prevention progress; not individualized medical advice."
+    },
+    "70BiyabN": {
+      "score": 8,
+      "reason": "A discussion prompt for how homework should change when students can ask AI for answers."
+    },
+    "RQ0YSrbP": {
+      "score": 7,
+      "reason": "A useful check on broad AI displacement stories; look at what the research actually measured."
+    },
+    "slmckNN4": {
+      "score": 7,
+      "reason": "Ideas for structuring coding-agent work around context and checks, not prompt tricks."
+    },
+    "XowP5p8Y": {
+      "score": 8,
+      "reason": "Useful for avoiding an unnecessary vector database when a simpler retrieval design suffices."
+    },
+    "81vHgkOS": {
+      "score": 9,
+      "reason": "Direct fit for reviewing code quality against maintainability, not just passing tests."
+    },
+    "fWCdLoBD": {
+      "score": 8,
+      "reason": "A perspective on software design choices you can check against small real examples."
+    },
+    "va1A62td": {
+      "score": 6,
+      "reason": "A practitioner’s take on morale when coding work shifts toward supervising output."
+    },
+    "DR6oqwf9": {
+      "score": 6,
+      "reason": "General health content, worth less than individualized advice for making a diet decision."
+    },
+    "BKu8w2Ap": {
+      "score": 9,
+      "reason": "Direct fit for surfacing mistakes that an agent’s own success report may hide."
+    },
+    "Kh7dqIA7": {
+      "score": 9,
+      "reason": "A structured foundation for the Kubernetes concepts behind day-to-day AKS work."
+    },
+    "4EfoqhmC": {
+      "score": 7,
+      "reason": "A geopolitical explanation focused on incentives that keep a conflict going."
+    },
+    "WdLF8q9f": {
+      "score": 7,
+      "reason": "A founder’s counterargument to chasing crowded software markets in the AI age."
+    },
+    "flzOrwKr": {
+      "score": 7,
+      "reason": "Useful career context on engineering job risk, not a prediction about any specific role."
+    },
+    "G5q20Bez": {
+      "score": 6,
+      "reason": "A long-range jobs forecast to compare with more grounded labor-market analysis."
+    },
+    "ocOnpMRv": {
+      "score": 8,
+      "reason": "A career lens for finding work that still needs judgment, context or relationships."
+    },
+    "aOpj2Sje": {
+      "score": 9,
+      "reason": "Strong fit for DevEx leadership: connects engineering labor trends to team and platform choices."
+    },
+    "Kgsw4omp": {
+      "score": 9,
+      "reason": "A useful argument for separating code appearance from evidence that it works and can be maintained."
+    },
+    "uBczDsMu": {
+      "score": 7,
+      "reason": "An accessible geology and preparedness explainer for the science side of the feed."
+    },
+    "w3Gzpdov": {
+      "score": 9,
+      "reason": "A case study for comparing how large teams organize and verify agent-assisted delivery."
+    },
+    "EvHv9d3C": {
+      "score": 8,
+      "reason": "Relevant to measuring whether improvements compound across an engineering organization."
+    },
+    "qV8Kfo6L": {
+      "score": 8,
+      "reason": "A useful counterpoint when deciding which engineering processes will survive rapid model improvement."
+    },
+    "OCsFjTVQ": {
+      "score": 9,
+      "reason": "A practical look at how a coding-agent team tests outputs instead of trusting a passing narrative."
+    },
+    "th6VXfb6": {
+      "score": 8,
+      "reason": "A science discussion for separating model-assisted discovery from claims of independent breakthroughs."
+    },
+    "3vxQYxRJ": {
+      "score": 9,
+      "reason": "An architecture reference for when one agent loop no longer fits the problem."
+    },
+    "D3FlwZDC": {
+      "score": 8,
+      "reason": "A work-design perspective on where persistent AI coworkers help and where they add coordination cost."
+    },
+    "PyoCwIZf": {
+      "score": 8,
+      "reason": "Useful leadership advice for making good engineering work visible without over-reporting."
+    },
+    "4Kkc5Ver": {
+      "score": 9,
+      "reason": "Direct fit for making agent context and instructions reusable across several repositories."
+    },
+    "bkvAmK5f": {
+      "score": 7,
+      "reason": "A light look at how language choices influence the experience of generating software with AI."
+    },
+    "jUhZaGJw": {
+      "score": 7,
+      "reason": "Useful as a quick model-news update, lower priority than hands-on evaluation articles."
+    },
+    "yTnOWcWv": {
+      "score": 7,
+      "reason": "פרשנות בעברית על יציבות המשטר באיראן, לא תחזית ודאית."
+    },
+    "l63hiclZ": {
+      "score": 8,
+      "reason": "A practical option to compare when looking for educational videos with a stopping point."
+    },
+    "RGCveD9u": {
+      "score": 7,
+      "reason": "A vendor perspective on enterprise AI adoption, worth comparing with customer evidence."
+    },
+    "i0yvwJ0J": {
+      "score": 7,
+      "reason": "A clear career discussion about judgment and problem selection when AI can produce answers."
+    },
+    "Ij3fLhBc": {
+      "score": 7,
+      "reason": "זווית מקומית על בניית חברת AI בישראל, יותר סיפור יזמי ממדריך מעשי."
+    },
+    "Ph6KY2x9": {
+      "score": 7,
+      "reason": "A short motivation piece, worth testing for any specific habit rather than as a whole system."
+    },
+    "SK3Vj0GP": {
+      "score": 9,
+      "reason": "A concrete look at how expectations change from senior to staff engineering."
+    },
+    "IsSAlkAA": {
+      "score": 6,
+      "reason": "A quick household science explainer about what recycling can and can’t address."
+    },
+    "QGuPDTc0": {
+      "score": 6,
+      "reason": "A speculative economics argument about compensation after automation, not a near-term prediction."
+    },
+    "CTvbGUJ4": {
+      "score": 9,
+      "reason": "A visual introduction to compression that makes an abstract engineering idea tangible."
+    },
+    "6uDQ5uAi": {
+      "score": 8,
+      "reason": "A useful index of AI tooling to narrow research before trying particular products."
+    },
+    "5pmXwZS8": {
+      "score": 7,
+      "reason": "Science context for why cancer researchers are optimistic, without the headline as a promise."
+    },
+    "xea63hOT": {
+      "score": 7,
+      "reason": "A wide-ranging interview for understanding an intelligence officer’s perspective, not a guide to methods."
+    },
+    "DHyOyEaI": {
+      "score": 8,
+      "reason": "A deep math-and-philosophy listen on questions behind Gödel, paradoxes and infinity."
+    },
+    "NMQ5qB7V": {
+      "score": 8,
+      "reason": "Direct creative-project fit: a practical alternative to outsourcing every video shot."
+    },
+    "bUTuiFjx": {
+      "score": 8,
+      "reason": "A cloud-leadership perspective on technical priorities for the next year, not a roadmap guarantee."
+    },
+    "M3f9Ulfh": {
+      "score": 9,
+      "reason": "A useful practitioner case study for how AI changes engineering collaboration from the inside."
+    },
+    "tjsf1qMf": {
+      "score": 7,
+      "reason": "דיון בעברית על הטיות בהערכת מודיעין וקבלת החלטות, מזווית פרשנית."
+    },
+    "arBdfkzR": {
+      "score": 8,
+      "reason": "A math explainer on the problem and reported progress, not evidence that the hypothesis is solved."
+    },
+    "2acrxcO7": {
+      "score": 9,
+      "reason": "A practical checklist for shipping agent-written changes without losing review standards."
+    },
+    "yGeNJK0M": {
+      "score": 9,
+      "reason": "A useful counterweight to overbuilding: get the tools and feedback working before scaling the factory."
+    },
+    "dISHn9nb": {
+      "score": 6,
+      "reason": "Low priority for this feed: security awareness framed through an offensive gadget rather than a defensive workflow."
+    },
+    "vWVdey3v": {
+      "score": 10,
+      "reason": "High-priority real-world comparison for designing how a team actually runs an AI software factory."
+    },
+    "GE6GhHJy": {
+      "score": 6,
+      "reason": "Economic context on AI, jobs and capital when you want a long-form argument rather than a coding tutorial.",
+      "estimated": true
+    }
+  }
+}
