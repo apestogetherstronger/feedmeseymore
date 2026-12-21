@@ -21,7 +21,7 @@ function node(tag,text,cls) {
   return el;
 }
 const mounted=new Map();
-let episodes=[], loaded=false, inFlight=false, renderedSignature='';
+let episodes=[], watchDates=new Set(), loaded=false, inFlight=false, renderedSignature='';
 function makeEpisode(e,list) {
   const path='./episodes/'+e.date, card=node('article','','episode');
   const row=node('p','','meta'), date=node('time',displayFormat.format(new Date(e.date+'T00:00:00Z')));
@@ -34,13 +34,14 @@ function makeEpisode(e,list) {
   audio.addEventListener('play',()=>list.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()}));
   const links=node('div','','links'), transcript=node('a','Transcript & sources'), download=node('a','Download MP3');
   transcript.href=path+'.txt'; download.href=audio.getAttribute('src'); download.download='';
-  links.append(transcript,download);
+  const watch=node('a','Watch with captions');watch.href='./watch.html?date='+e.date;watch.hidden=!watchDates.has(e.date);
+  links.append(watch,transcript,download);
   card.append(row,title,description,audio,links);
-  return {card,title,description,duration};
+  return {card,title,description,duration,watch};
 }
 function render() {
   const recent=visibleEpisodes(episodes);
-  const signature=JSON.stringify(recent.map(({date,title,description,seconds})=>[date,title,description,seconds]));
+  const signature=JSON.stringify(recent.map(({date,title,description,seconds})=>[date,title,description,seconds,watchDates.has(date)]));
   if(signature===renderedSignature)return;
   renderedSignature=signature;
   const status=document.querySelector('#status'), list=document.querySelector('#episodes');
@@ -60,6 +61,7 @@ function render() {
       // Newest-first dates never reorder existing cards. Keep players mounted.
       next=entry.card.nextElementSibling;
     }
+    entry.watch.hidden=!watchDates.has(e.date);
     const duration=' · '+Math.floor(e.seconds/60)+':'+String(e.seconds%60).padStart(2,'0');
     for(const [element,value] of [[entry.title,e.title],[entry.description,e.description],[entry.duration,duration]]) {
       if(element.textContent!==value)element.textContent=value;
@@ -75,6 +77,10 @@ async function reload() {
     const index=await r.json();
     if(index.version!==1 || !Array.isArray(index.episodes))throw Error('Invalid episode index');
     episodes=index.episodes; loaded=true; render();
+    try {
+      const wr=await fetch('./watch-index.json',{cache:'no-store'});
+      if(wr.ok){const w=await wr.json();if(w.version===1&&Array.isArray(w.dates)){watchDates=new Set(w.dates);render();}}
+    } catch {}
   } catch {
     if(loaded){render();return;}
     document.querySelector('#status').textContent='Episodes could not be loaded. Try refreshing this page.';
