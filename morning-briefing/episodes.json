@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-21",
+      "title": "Ben Gurion’s security breach, AI oversight, and AKS isolation",
+      "description": "Maya and Alex cover Israel and world news, cautious markets and AI financing, OpenAI's agent oversight reports, the science of tiny sparks, and what AKS, Kyverno and Argo CD users should check.",
+      "seconds": 890
+    },
+    {
       "date": "2026-12-20",
       "title": "Tel Aviv protests, AI hiring, and agent telemetry",
       "description": "Maya and Alex cover Israel and world news, holiday markets and AI hiring, two science stories, and the OpenTelemetry change for GitHub Agentic Workflows.",
@@ -36,12 +42,6 @@
       "title": "Israel’s state inquiry, AI infrastructure costs, and Terraform’s restart plan",
       "description": "Maya and Alex cover Israel and world news, defensive markets, DeepSeek and ClickHouse, cartilage research, and how teams can resume infrastructure operations safely.",
       "seconds": 697
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Israel’s diplomatic reset, Asia’s tech rebound, and Copilot decision models",
-      "description": "Maya and Alex cover Israel and world news, the AI infrastructure trade, three research updates, and how to evaluate Copilot’s new decision models and Astra release.",
-      "seconds": 716
     }
   ]
 }
