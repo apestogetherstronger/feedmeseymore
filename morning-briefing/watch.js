@@ -58,19 +58,27 @@ function linkedCoverage(items){
  for(const item of links){const a=el('a',item.label);a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';tray.append(a);}
  return tray;
 }
+function validChart(s){
+ return typeof s.chartSource==='string' && /^https:\/\//.test(s.chartSource) &&
+  Array.isArray(s.bars) && s.bars.length>0 &&
+  s.bars.every(pair=>Array.isArray(pair) && pair.length===2 &&
+   typeof pair[0]==='string' && pair[0].trim() && Number.isFinite(pair[1]) && pair[1]>=0 && pair[1]<=100);
+}
 function draw(s,i){
  $('section').textContent=s.section;$('topic').textContent=s.title;$('sub').textContent=s.sub;
  $('slidecount').textContent=' / '+(i+1)+' of '+data.slides.length;chapters.value=String(i);
  const v=$('visual');
  if(s.kind==='flow' && s.panels?.length){v.replaceChildren(diagram(s));}
- else if(s.kind==='chart'){
+ else if(s.kind==='chart' && validChart(s)){
   const g=el('div','','chart');
-  for(const [name,val] of (s.bars??[['Correct answers',51],['Random guessing',33]])){const row=el('div');const b=el('div',val+'%','bar');b.style.width=Math.max(0,Math.min(100,val))+'%';row.append(el('strong',name),b);g.append(row)}
+  for(const [name,val] of s.bars){const row=el('div');const b=el('div',val+'%','bar');b.style.width=Math.max(0,Math.min(100,val))+'%';row.append(el('strong',name),b);g.append(row)}
+  const source=el('a','Chart source');source.href=s.chartSource;source.target='_blank';source.rel='noopener noreferrer';g.append(source);
   v.replaceChildren(g);
  }else{
   const dia=s.kind==='isolation';const g=el('div','','cards'+(dia?' diagram':''));
-  const cards=dia&&s.cards.length===0?[['STANDARD PODS','Pod A + Pod B → shared host kernel'],['SANDBOXED POD','Pod → utility VM → separate guest kernel']]:s.cards;
+  const cards=dia&&s.cards.length===0?[['STANDARD PODS','Pod A + Pod B → shared host kernel'],['SANDBOXED POD','Pod → utility VM → separate guest kernel']]:(Array.isArray(s.cards)?s.cards:[]);
   for(const [a,b] of cards)g.append(tile(a,b));
+  if(s.kind==='chart'&&!g.childElementCount)g.append(tile('CHART UNAVAILABLE','No verified chart data is available for this story.'));
   const pic=photo(s.photo);
   const maps=(Array.isArray(s.maps)?s.maps:[]).slice(0,3).map(locator).filter(Boolean);
   const coverage=linkedCoverage(s.coverage);
