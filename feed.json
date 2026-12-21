@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:25:02.617Z",
+  "updated": "2026-12-21T19:25:52.821Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,96 @@
     }
   ],
   "items": [
+    {
+      "title": "Starship - Don't Panic",
+      "source": "https://www.youtube.com/watch?v=ySV9CaDPTak",
+      "platform": "YouTube",
+      "duration": "28:13",
+      "type": "WATCH",
+      "channel": "SpaceX",
+      "published": null,
+      "hook": "SpaceX presents its Starship program in a video from its own channel, offering the company’s perspective rather than an independent assessment.",
+      "relevance": {
+        "score": 760,
+        "scale": 1000,
+        "reason": "A first-party look at a major spaceflight program, relevant to an interest in science and ambitious engineering.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/ghrr3eDl/516-starship-dont-panic",
+      "added": "2026-12-21"
+    },
+    {
+      "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
+      "source": "https://www.youtube.com/watch?v=mdYvVIWqg_8",
+      "platform": "YouTube",
+      "duration": "2:03:27",
+      "type": "WATCH",
+      "channel": "The Diary Of A CEO and Joe Hudson | Art of Accomplishment",
+      "published": null,
+      "hook": "Joe Hudson discusses why people abandon goals and shares his coaching perspective on sticking with change.",
+      "relevance": {
+        "score": 670,
+        "scale": 1000,
+        "reason": "A long-form conversation about habits and behavior, with a looser fit than the engineering and science selections.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/4AvQtJ1h/515-coach-to-the-worlds-best-ceos-your-brain-makes-you-quit-your-goals-heres-the-fix-joe-hudson",
+      "added": "2026-12-21"
+    },
+    {
+      "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
+      "source": "https://www.youtube.com/watch?v=CbH_hTv5xfc",
+      "platform": "YouTube",
+      "duration": "18:56",
+      "type": "WATCH",
+      "channel": "AI News & Strategy Daily | Nate B Jones",
+      "published": null,
+      "hook": "Nate B. Jones offers seven predictions, including a shift in agent competition from releases toward reliably finishing work.",
+      "relevance": {
+        "score": 870,
+        "scale": 1000,
+        "reason": "The reliability angle is relevant to agent evaluation because it shifts attention from model releases to whether workflows deliver.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/rnroy1yt/514-7-ai-predictions-for-2027-and-why-you-can-stop-chasing-every-release",
+      "added": "2026-12-21"
+    },
+    {
+      "title": "AI Trends 2027: What's Next for AI Agents & Agentic AI?",
+      "source": "https://www.youtube.com/watch?v=2esNdX4-djY",
+      "platform": "YouTube",
+      "duration": "17:33",
+      "type": "WATCH",
+      "channel": "IBM Technology",
+      "published": null,
+      "hook": "IBM Technology looks ahead to 2027 with forecasts about how AI agents are built and how they might operate in real workflows.",
+      "relevance": {
+        "score": 900,
+        "scale": 1000,
+        "reason": "The short overview is relevant to platform engineering because it frames how agent design and deployment could evolve.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/ObL3X0wa/513-ai-trends-2027-whats-next-for-ai-agents-agentic-ai",
+      "added": "2026-12-21"
+    },
+    {
+      "title": "Once You Get Money, Upgrade These 6 Things Immediately",
+      "source": "https://www.youtube.com/watch?v=jvxvPGz0RA4",
+      "platform": "YouTube",
+      "duration": "16:56",
+      "type": "WATCH",
+      "channel": "A Life Engineered",
+      "published": null,
+      "hook": "The creator makes a case for six personal upgrades to prioritize once you have more money to spend.",
+      "relevance": {
+        "score": 700,
+        "scale": 1000,
+        "reason": "A change of pace from engineering coverage that connects to practical choices about what is worth paying for.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/bfCMdXBr/512-once-you-get-money-upgrade-these-6-things-immediately",
+      "added": "2026-12-21"
+    },
     {
       "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "source": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
