@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:25:52.821Z",
+  "updated": "2026-12-21T23:24:46.456690+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,24 @@
     }
   ],
   "items": [
+    {
+      "title": "7 AI Skills You Actually Need",
+      "source": "https://www.youtube.com/watch?v=q90cWKfItQU",
+      "platform": "YouTube",
+      "duration": "12:04",
+      "type": "WATCH",
+      "channel": "IBM Technology",
+      "published": null,
+      "hook": "IBM Technology presents seven skills for working with AI tools.",
+      "relevance": {
+        "score": 780,
+        "scale": 1000,
+        "reason": "A short overview for team-wide AI enablement, though broader than hands-on verification engineering.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/PMMxAS5P/517-7-ai-skills-you-actually-need",
+      "added": "2026-12-21"
+    },
     {
       "title": "Starship - Don't Panic",
       "source": "https://www.youtube.com/watch?v=ySV9CaDPTak",
