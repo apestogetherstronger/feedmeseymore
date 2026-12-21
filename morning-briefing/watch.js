@@ -30,6 +30,34 @@ function diagram(s){
  }
  return g;
 }
+
+function locator(m){
+ if(!m?.title||!Array.isArray(m.paths)||!Array.isArray(m.points)||!m.points.length)return null;
+ const f=el('figure','','locator');
+ const svgEl=(tag,attrs={},value)=>{const x=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);if(value!==undefined)x.textContent=value;return x;};
+ const svg=svgEl('svg',{viewBox:'0 0 360 190','aria-hidden':'true'});
+ for(const d of m.paths)if(typeof d==='string'&&/^[MLZ0-9, -]+$/.test(d))svg.append(svgEl('path',{d,'fill-rule':'evenodd',class:m.disputed?'locator-land disputed':'locator-land'}));
+ const list=el('ol','','locator-labels');
+ for(const [i,p] of m.points.entries()){
+  if(!Number.isFinite(p.x)||!Number.isFinite(p.y)||p.x<0||p.x>360||p.y<0||p.y>190||!p.label)continue;
+  svg.append(svgEl('circle',{cx:p.x,cy:p.y,r:10}),svgEl('text',{x:p.x,y:p.y+4,'text-anchor':'middle'},i+1));
+  list.append(el('li',p.label));
+ }
+ if(!list.childElementCount)return null;
+ const c=el('figcaption');c.append(el('strong',m.title),list);
+ if(m.note)c.append(el('p',m.note));
+ c.append(el('small','Locator only · Natural Earth outlines'+(m.disputed?' · Boundaries are generalized and do not imply recognition.':'') ));
+ f.append(svg,c);return f;
+}
+
+function linkedCoverage(items){
+ const links=(Array.isArray(items)?items:[]).slice(0,4).filter(p=>p&&typeof p.label==='string'&&p.label.trim()&&/^https:\/\//.test(p.url??''));
+ if(!links.length)return null;
+ const tray=el('section','','coverage-links');tray.setAttribute('aria-label','Publisher coverage');
+ tray.append(el('strong','View publisher coverage'));
+ for(const item of links){const a=el('a',item.label);a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';tray.append(a);}
+ return tray;
+}
 function draw(s,i){
  $('section').textContent=s.section;$('topic').textContent=s.title;$('sub').textContent=s.sub;
  $('slidecount').textContent=' / '+(i+1)+' of '+data.slides.length;chapters.value=String(i);
@@ -44,7 +72,14 @@ function draw(s,i){
   const cards=dia&&s.cards.length===0?[['STANDARD PODS','Pod A + Pod B → shared host kernel'],['SANDBOXED POD','Pod → utility VM → separate guest kernel']]:s.cards;
   for(const [a,b] of cards)g.append(tile(a,b));
   const pic=photo(s.photo);
-  if(pic){const grid=el('div','','photo-grid');grid.append(pic,g);v.replaceChildren(grid);}else v.replaceChildren(g);
+  const maps=(Array.isArray(s.maps)?s.maps:[]).slice(0,3).map(locator).filter(Boolean);
+  const coverage=linkedCoverage(s.coverage);
+  if(maps.length||coverage){
+   const media=el('div','','slide-media'+(maps.length&&(pic||coverage)?' with-photo':''));
+   if(pic||coverage){const photos=el('div','','media-story');if(pic)photos.append(pic);if(coverage)photos.append(coverage);media.append(photos);}
+   if(maps.length){const shelf=el('div','','locator-shelf');shelf.append(...maps);media.append(shelf);}
+   v.replaceChildren(media,g);
+  }else if(pic){const grid=el('div','','photo-grid');grid.append(pic,g);v.replaceChildren(grid);}else v.replaceChildren(g);
  }
 }
 function sync(){
