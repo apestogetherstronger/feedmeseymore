@@ -1,3 +1,5 @@
+Editorial clarification (December 21): The narration’s 51% refers to attempted questions about decisions rated 7 out of 7 for importance. Across all 266 attempted questions (out of 540 total), accuracy was 45%. Random guessing was the 33% benchmark. The audio and its captions are unchanged. Study: https://openai.com/index/human-oversight-of-ai-research/#oversight-of-agent-driven-decisions
+
 Morning Briefing — December 21, 2026
 Ben Gurion’s security breach, AI oversight, and AKS isolation
 
