@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:24:46.456690+02:00",
+  "updated": "2026-12-22T10:26:01.980864+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,74 @@
     }
   ],
   "items": [
+    {
+      "title": "Liad Agmon: AI, jobs and entrepreneurship in Israel",
+      "source": "https://www.youtube.com/watch?v=PkbcxYzuqkE",
+      "platform": "YouTube",
+      "duration": "57:54",
+      "type": "WATCH",
+      "channel": "The Guy Katsovich Podcast",
+      "published": "2026-12-21",
+      "hook": "Liad Agmon discusses his forecast of AI-driven job and wage disruption in Israel, how small AI-enabled teams change hiring and product work, shifts in venture funding, consumer businesses, and ways to maintain professional relevance and financial resilience. Forecasts are his views, not established outcomes.",
+      "relevance": {
+        "score": 850,
+        "scale": 1000,
+        "reason": "Connects Israeli employment and venture economics with AI-enabled team design and career decisions."
+      },
+      "trello": "https://trello.com/c/q0HZWWcs/521-liad-agmon-ai-jobs-and-entrepreneurship-in-israel",
+      "added": "2026-12-22"
+    },
+    {
+      "title": "Agentic AI for DevOps, SRE, and Platform Engineers Explained",
+      "source": "https://www.youtube.com/watch?v=AP3ZJ1B8Bnk",
+      "platform": "YouTube",
+      "duration": "26:17",
+      "type": "WATCH",
+      "channel": "DevOps & AI Toolkit",
+      "published": "2026-12-21",
+      "hook": "Viktor Farcic argues teams shift from operating platforms to managing agents via Kubernetes-style APIs, dry-run checks and admission policies. Production autonomy is tied to error budgets, with attention to harness ownership, correlated failures, and skills junior and senior engineers need.",
+      "relevance": {
+        "score": 950,
+        "scale": 1000,
+        "reason": "Concrete platform guardrails, agent orchestration and verification strategies are directly relevant to developer experience and SRE."
+      },
+      "trello": "https://trello.com/c/F4CyHYph/520-agentic-ai-for-devops-sre-and-platform-engineers-explained",
+      "added": "2026-12-22"
+    },
+    {
+      "title": "We are entering the software singularity — Boris Cherny",
+      "source": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "platform": "Blog",
+      "duration": "~6–8 min (estimated reading time).",
+      "type": "READ",
+      "channel": "Boris Cherny's Blog",
+      "published": "2026-12-21",
+      "hook": "What happens to engineering organizations when implementation becomes quicker than deciding what to build?",
+      "relevance": {
+        "score": 900,
+        "scale": 1000,
+        "reason": "First-person account of how AI changes DevEx bottlenecks, system design and delivery verification."
+      },
+      "trello": "https://trello.com/c/DoTN5UHX/519-we-are-entering-the-software-singularity-boris-cherny",
+      "added": "2026-12-22"
+    },
+    {
+      "title": "Stop Selling Software — Jacob Eiting",
+      "source": "https://x.com/jeiting/status/2135076783011815555?a=KG6IcTBg53E2YbVtfRk&s=19",
+      "platform": "X article",
+      "duration": "~7–9 minutes (estimated reading time).",
+      "type": "READ",
+      "channel": "Jacob Eiting (@jeiting)",
+      "published": null,
+      "hook": "When AI makes code cheap, what can your business sell that competitors cannot simply reproduce?",
+      "relevance": {
+        "score": 900,
+        "scale": 1000,
+        "reason": "Explores the strategic consequences of cheaper implementation and why customer value and distribution matter more than code volume."
+      },
+      "trello": "https://trello.com/c/Cko8uccD/518-stop-selling-software-jacob-eiting",
+      "added": "2026-12-22"
+    },
     {
       "title": "7 AI Skills You Actually Need",
       "source": "https://www.youtube.com/watch?v=q90cWKfItQU",
