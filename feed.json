@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:26:01.980864+02:00",
+  "updated": "2026-12-22T21:26:34.205+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,57 @@
     }
   ],
   "items": [
+    {
+      "title": "This guy is better than you?",
+      "source": "https://www.youtube.com/watch?v=z00kdqnPkmw",
+      "platform": "YouTube",
+      "duration": "15:38",
+      "type": "WATCH",
+      "channel": "The PrimeTime",
+      "published": "2026-12-22",
+      "hook": "The PrimeTime reacts to material involving streamer xQc and social posts, including an explicitly linked discussion of a vibe-coded game. The description identifies sources rather than providing a full argument; transcript not verified.",
+      "relevance": {
+        "score": 690,
+        "scale": 1000,
+        "reason": "A reaction-format perspective on AI-assisted development, with less concrete engineering guidance than a technical walkthrough."
+      },
+      "trello": "https://trello.com/c/MU2tBrkg/524-this-guy-is-better-than-you",
+      "added": "2026-12-22"
+    },
+    {
+      "title": "How Marvel Really Works, with Kevin Feige",
+      "source": "https://www.youtube.com/watch?v=AYJb2HVLPHY",
+      "platform": "YouTube",
+      "duration": "1:06:03",
+      "type": "WATCH",
+      "channel": "Cleo Abram",
+      "published": "2026-12-22",
+      "hook": "Kevin Feige explains how Marvel coordinates interconnected stories, chooses projects, approaches Doomsday, and considers AI in Hollywood. The official chapter list also covers creative decisions, franchise scale and handling setbacks.",
+      "relevance": {
+        "score": 820,
+        "scale": 1000,
+        "reason": "A behind-the-scenes look at franchise production and coherent world-building, relevant to creative video projects."
+      },
+      "trello": "https://trello.com/c/jbH563mx/523-how-marvel-really-works-with-kevin-feige",
+      "added": "2026-12-22"
+    },
+    {
+      "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
+      "source": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
+      "platform": "YouTube",
+      "duration": "18:44",
+      "type": "WATCH",
+      "channel": "AI News & Strategy Daily | Nate B Jones",
+      "published": "2026-12-22",
+      "hook": "Nate Jones argues there is still a market for specialized software despite leading coding agents. He discusses spending shifts, review bottlenecks, small software businesses and guarantees buyers need; the spending estimate is his cited claim, not independently verified.",
+      "relevance": {
+        "score": 880,
+        "scale": 1000,
+        "reason": "Connects AI coding to review capacity, differentiated software, and the economics of building developer tools."
+      },
+      "trello": "https://trello.com/c/aTzFpFEB/522-saas-isnt-dead-claude-code-and-codex-still-left-10-billion-a-year-for-everybody-else",
+      "added": "2026-12-22"
+    },
     {
       "title": "Liad Agmon: AI, jobs and entrepreneurship in Israel",
       "source": "https://www.youtube.com/watch?v=PkbcxYzuqkE",
