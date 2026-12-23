@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-23",
+      "title": "Trump and Eisenkot’s summit, cheaper AI, and an urgent policy-engine patch",
+      "description": "Maya and Alex cover Israel and world news, market uncertainty, the Claude and Kimi releases, two scientific developments, and checks for OPA, cert-manager and Azure Monitor.",
+      "seconds": 1362
+    },
+    {
       "date": "2026-12-22",
       "title": "Eisenkot’s first Trump summit, exclusive frontier AI, and verified agent orchestration",
       "description": "Maya and Alex cover Israeli and international news, markets and frontier AI access, three science stories, and GitHub Agentic Workflows and AKS updates.",
@@ -36,12 +42,6 @@
       "title": "Israel’s Syria strike investigation, the EU–India trade deal, and Kubernetes 1.38",
       "description": "Maya and Alex cover the investigation into the UN facility strike in Syria, world news, the market rebound, AI hardware and security, science, and Kubernetes upgrade checks.",
       "seconds": 878
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Israel’s judicial repeal, the G20 trade talks, and Terraform’s return",
-      "description": "Maya and Alex cover Israel and world news, producer inflation, enterprise AI and Lyria 4, two NIH studies, and what platform teams should do next.",
-      "seconds": 898
     }
   ]
 }
