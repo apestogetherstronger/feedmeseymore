@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:25:18.309+02:00",
+  "updated": "2026-12-24T05:25:45.037+02:00",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,40 @@
     }
   ],
   "items": [
+    {
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "source": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+      "platform": "YouTube",
+      "duration": "53:47",
+      "type": "WATCH",
+      "channel": "All-In Podcast",
+      "published": "2026-12-24",
+      "hook": "Jason interviews Hugging Face CEO Clément Delangue about open versus frontier AI models, the reported security incident and guardrails, Nvidia and AI economics, building versus renting AI, and robotics. Chapters verify the topics, not the claims.",
+      "relevance": {
+        "score": 900,
+        "scale": 1000,
+        "reason": "Model sourcing, AI security and build-versus-rent economics inform AI infrastructure and platform engineering decisions."
+      },
+      "trello": "https://trello.com/c/2bV59jAp/527-hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+      "added": "2026-12-24"
+    },
+    {
+      "title": "AI-native services: a $100B opportunity",
+      "source": "https://x.com/gregisenberg/status/2101760050108797268?a=kRuW3LJI5U-PLlqtRUw&s=19",
+      "platform": "X article",
+      "duration": "~15 min",
+      "type": "READ",
+      "channel": "Greg Isenberg",
+      "published": "2026-09-20",
+      "hook": "Isenberg argues for selling complete service outcomes using agents and human review: start with existing customer demand, document rules, turn errors into checks, and standardize delivery. The $100B figure is his estimate, not an established market size.",
+      "relevance": {
+        "score": 800,
+        "scale": 1000,
+        "reason": "The proposed rulebook and human review layer connect directly to AI verification and software-factory design."
+      },
+      "trello": "https://trello.com/c/N043MIb4/526-ai-native-services-a-100b-opportunity",
+      "added": "2026-12-23"
+    },
     {
       "title": "So You're Wondering Where All the Aliens Are?",
       "source": "https://www.youtube.com/watch?v=lTlqnlOp7Zk",
