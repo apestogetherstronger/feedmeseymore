@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:25:45.037+02:00",
+  "updated": "2026-12-25T01:25:37.934Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,23 @@
     }
   ],
   "items": [
+    {
+      "title": "No one believed this would happen — הדרך הקלה",
+      "source": "https://www.youtube.com/watch?v=z7JimcbNukY",
+      "platform": "YouTube",
+      "duration": "15:34",
+      "type": "WATCH",
+      "channel": "הדרך הקלה (The Easy Way)",
+      "published": "2026-12-24",
+      "hook": "The creator considers whether Lebanon’s confrontation with Hezbollah could lead to civil war, examining historical comparisons, the limits of military weakening, Lebanese institutions and Iranian influence. These are the creator’s analysis and scenarios, not established forecasts.",
+      "relevance": {
+        "score": 800,
+        "scale": 1000,
+        "reason": "A timely regional-geopolitics explainer about Lebanese state authority, Hezbollah and Iranian influence."
+      },
+      "trello": "https://trello.com/c/29OSM4xa/528-no-one-believed-this-would-happen-%D7%94%D7%93%D7%A8%D7%9A-%D7%94%D7%A7%D7%9C%D7%94",
+      "added": "2026-12-25"
+    },
     {
       "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
       "source": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
