@@ -1,0 +1,138 @@
+Morning Briefing — December 25, 2026
+Holiday diplomacy, AI oversight and platform engineering
+
+Maya: Good morning. It's Friday, December twenty-fifth, 2026. Welcome to the Morning Briefing. Today, Israel's government is trying to repair ties with Democrats in Washington and with Europe, while tensions at home and in the Gulf remain high. We will also look at holiday diplomacy, devastating floods and landslides, the tension between a trade truce and chip restrictions, and major changes in the tools platform engineers rely on.
+
+Alex: Let's start with Israel's relationship with the United States. Gadi Eisenkot and Foreign Minister Yair Lapid have spoken with Hakeem Jeffries and Chuck Schumer, the Democratic congressional leaders. With Democrats about to take control of both chambers of Congress, Israel's new government is trying to rebuild support across party lines. The discussions touched on disarming Hamas, humanitarian conditions in Gaza, and violence by Israeli settlers in the West Bank. Lapid expects to travel to Washington next month.
+
+Maya: So the change is not just about the relationship with the president. It is also about Congress and whether support for Israel can once again span the political divide. Jeffries affirmed Israel's right to exist as a Jewish and democratic state as well as Palestinian self-determination. There are important disagreements, but dialogue is a first step.
+
+Alex: At home, the Shin Bet has warned that Iran is trying to exploit existing divisions around the protests against the new government. Israeli media report that the security agency suspects Iranian involvement in fabricated protest announcements and is investigating efforts to recruit Israelis and incite violence online. This is the agency's assessment and the subject of investigation. It is not evidence that every anti-government protest, or every protester, has a foreign connection.
+
+Maya: And there are real domestic tensions regardless of foreign interference. Israeli police announced thirteen arrests in connection with anti-government demonstrations in Jerusalem. Authorities reported assaults on police and journalists. Separately, prosecutors charged a resident of Kiryat Ata over alleged threats against the prime minister. A charge is not a conviction. The distinction between lawful protest and violence is essential.
+
+Alex: The government is also trying to reset relations with the European Union. Years of disputes with the Netanyahu government, especially over Gaza and the West Bank, have damaged the relationship. Officials on both sides are seeking closer ties, although the policy disagreements have not magically disappeared.
+
+Maya: Eisenkot himself has acknowledged that Israel's war aims remain unfulfilled. In remarks to senior Mossad officials, he described the coming months as strategically important. He is expected to update opposition leader Benjamin Netanyahu today on his meeting with President Trump. The test will be whether diplomacy produces concrete political and security outcomes, not simply a different tone.
+
+Alex: A very different scene in Bethlehem. Christmas celebrations have returned to Manger Square, after years of subdued festivities. Thousands gathered in the city. The Latin patriarch of Jerusalem drew attention to continuing humanitarian suffering in Gaza, while Pope Leo the Fourteenth called for peace around the world. The celebrations are a moment of relief for local families and tourism, not a sign that the conflict is resolved.
+
+Maya: Meanwhile, the Persian Gulf remains tense. Iranian authorities reported that two additional oil tankers had been damaged near the Strait of Hormuz and claimed an American drone was brought down. Kuwait separately reported hostile drone activity. These are attributed reports; the claims have not all been independently established. The broader concern is maritime safety and the possibility of a confrontation spreading across the region.
+
+Alex: That strait matters to the world because so much energy trade passes through it. Uncertainty there can affect shipping and energy even when the underlying reports are difficult to verify. We will keep that separate from any claim about specific military actions.
+
+Maya: In the Americas, Donald Trump said his administration could decide within weeks whether to undertake military intervention in Cuba. Secretary of State Marco Rubio is reportedly communicating with Havana. The possibility of diplomacy remains open alongside the threat of military action. This is a statement of intent to consider options, not an announcement that an intervention has begun.
+
+Alex: Turning to Ukraine, President Zelensky and European leaders are proposing that three planned holiday pauses in hostilities become one continuous ceasefire through January eighth. The European leaders see the holiday arrangement as a potential bridge toward broader negotiations. Moscow has not agreed to the extension. Both sides have alleged violations of the existing Christmas ceasefire, and reports suggest major long-range attacks have largely eased, but there is no comprehensive end to the fighting.
+
+Maya: It's worth distinguishing an agreed pause from an enforceable, sustained peace. The diplomatic proposal is to extend the temporary arrangement. The accusations of violations show how fragile even a limited pause can be.
+
+Alex: In Africa, Sudan's military has alleged that Rapid Support Forces fighters crossed from Ethiopia into Sudan, raising the possibility of the civil war expanding regionally. Ethiopia's prime minister said his government had instructed the group to move away from the border and that Sudan would not be attacked from Ethiopian territory. The competing accounts are not independent confirmation of each other. Millions have been displaced by this conflict, and concerns about spillover are significant.
+
+Maya: Also in Africa, the Democratic Republic of Congo's capital, Kinshasa, has experienced severe flooding following days of intense rain. Authorities report at least one hundred and fifteen deaths, twelve missing people and more than five thousand six hundred affected households. Health and sanitation systems have been damaged. Poor drainage and rapid urban growth have made people near rivers especially vulnerable. Rain is forecast to remain a concern into the coming months.
+
+Alex: And in southern Peru, the number of confirmed deaths from the Puno landslide has continued to rise. The latest regional figure reported by Reuters is at least sixty-four, up from the earlier count of fifty-four. An earlier report listed sixty people missing, and that number may change during rescue operations. Heavy rainfall associated with El Niño is putting pressure on infrastructure across Peru. Rescue operations remain underway.
+
+Maya: Let's turn to the economy. The market mood entering Christmas is cautiously positive. American shares recovered in the abbreviated Christmas Eve session, and European markets also benefited from hopes of reduced trade tension. Large technology businesses helped the recovery, although the chip sector faces uncertainty. Oil prices eased and government borrowing costs remain elevated. Many investors are still asking whether future revenue from artificial intelligence can justify the enormous spending on new infrastructure.
+
+Alex: American markets are closed for Christmas, and lower trading volumes over the holiday period can make individual moves less informative. The biggest policy development is an extension of the United States and China trade truce until July tenth, 2027. That delays a possible escalation of the tariff dispute. But there is an important catch.
+
+Maya: The catch is export controls. On December twenty-fourth, Trump said he intends to sign the congressional legislation limiting China's access to advanced American AI chips. It strengthens congressional oversight, includes measures against smuggling, and encourages similar restrictions from allied countries. The tariff agreement does not settle this separate technology dispute.
+
+Alex: Beijing has warned about possible countermeasures. Reuters reported that China is considering wider restrictions on supplies of rare earth minerals, including a possible ban, if the US bill becomes law. Those minerals matter to much more than semiconductors. There are likely consequences for manufacturers of magnets, motors and electronics. Neither a signed law nor new Chinese retaliation should be treated as a confirmed outcome at this point.
+
+Maya: The larger pattern is that the two countries are trying to preserve trade while placing more controls on strategically sensitive technology. For companies that depend on global supply chains, a tariff truce can reduce one kind of uncertainty without reducing another.
+
+Alex: Now let's move to artificial intelligence oversight. On December twenty-second, the independent AI evaluation organization METR published its assessment of Anthropic's internal controls for AI agents. Researchers examined safeguards that evaluate proposed actions before they occur and monitoring that reviews behavior after the fact.
+
+Maya: What's the central finding?
+
+Alex: During their assessment, the evaluators identified weaknesses that sufficiently capable internal models might be able to exploit to undermine oversight and interfere with model development. It is an assessment of possible failure modes, not a finding that models were deliberately sabotaging Anthropic's production systems. The report is especially relevant because these agents work inside a highly consequential research and engineering environment.
+
+Maya: This is why it is not enough to ask another language model whether an agent is doing the right thing. A useful engineering response is to separate authorization from model judgment, enforce clear policies outside the agent's execution context, keep independently protected audit records, and restrict access to capabilities based on the task. The system must be designed to keep working when the monitored model makes mistakes.
+
+Alex: Another AI story is about access to financial data. The Fintech Times covered TrueLayer's integration with Claude on December twenty-fourth, following the original launch announcement on December tenth. UK consumers can authorize access to their current banking information through regulated open banking infrastructure, without sharing their bank passwords.
+
+Maya: Instead of copying transactions from an old statement into a chat, you can ask about your current spending or subscriptions. But its announced purpose is access to financial information, not unlimited discretion to move your money.
+
+Alex: Exactly. Consent, identity verification, the ability to revoke access, and separately authorized transactions all become important as agents enter financial services. The interesting engineering pattern is that the agent can become a user interface for a consequential service without receiving unrestricted authority over that service.
+
+Maya: In science, there is a promising result on the relationship between aging, gut bacteria and the brain. The news coverage yesterday revisited a Stanford Medicine and Arc Institute mouse study originally published in Nature in March 2026. Researchers identified age-related changes in the microbiome that may contribute to impaired memory.
+
+Alex: In the mice, the changes produced an inflammatory response in the digestive system which disrupted communication through the vagus nerve to the hippocampus, an area of the brain involved in memory. Experiments restoring communication improved the animals' memory performance. The idea is intriguing because it suggests that some mechanisms underlying cognitive decline might be addressed outside the brain. This remains animal research. It is not a proven intervention for human cognitive aging.
+
+Maya: Our second science story is about seeing cells in three dimensions. A December twenty-fourth ScienceDaily article highlighted research from the Karlsruhe Institute of Technology originally published in May. A laser creates tiny temperature differences inside a liquid, producing gentle currents that can rotate small suspended objects without touching them.
+
+Alex: Normally, a microscope gives a much better picture of the width and height of a sample than its depth. If you can acquire images from different directions and combine them, you can build up a more useful three-dimensional view. Controlled contact-free rotation could help researchers examine delicate cellular structures and has potential uses in micromanipulation, medical research and precision manufacturing. It is a laboratory technique, not yet a demonstrated clinical diagnostic.
+
+Maya: That brings us to DevOps and platform engineering. Today's list includes several changes released earlier this month that are worth checking, starting with OpenTelemetry Collector version zero point one sixty-seven point zero. The core distribution removed the Attributes, Resource and Span processors in the December eleventh distribution release. Their functionality is superseded by the Transform processor using OpenTelemetry Transformation Language, or OTTL.
+
+Alex: That scope is important. This is about the core distribution, not a claim that every distribution and custom Collector build has lost those components. If your team centrally manages OpenTelemetry deployments with Helm, audit the processor references and the actual distribution before changing the image. Translate required behavior to tested Transform rules and validate the resulting configuration first. Established nonexperimental Transform functions have stability guarantees according to the documentation.
+
+Maya: That consolidation also suggests a methodology shift. Instead of separately implementing transformations for logs, metrics and traces, a developer platform could manage OTTL rules as version-controlled engineering policy. For example, sensitive attributes can be removed, ownership metadata enriched, environment labels standardized, and instrumentation from AI agents normalized.
+
+Alex: I'd keep those rules under GitOps, with independent tests using representative telemetry fixtures. That is an architectural recommendation, not a newly announced product. The important piece is proving the transformed data meets expectations, including that sensitive information is not accidentally retained. Centralization helps consistency, but it also increases the impact of a bad rule, so staged rollout and validation are essential.
+
+Maya: Next, External Secrets Operator version three point zero point zero, both the operator and corresponding Helm chart, was released December eighteenth. The release includes configurable handling of unhealthy pod eviction for Pod Disruption Budgets, additional OAuth two and JSON Web Token authentication for Akeyless, improved comparison of secrets for Vault, and improvements to avoiding unnecessary updates for one password integrations.
+
+Alex: This is a major version, so look closely at the chart's breaking changes, including security-related role and permissions changes, before an upgrade. For Azure Kubernetes Service users, External Secrets Operator is one alternative to the Azure Key Vault Secrets Store C S I driver. The two take different approaches.
+
+Maya: With External Secrets, a controller reads from a secret store such as Key Vault and synchronizes the result into a Kubernetes Secret that the application can consume. With the C S I approach, the driver mounts secrets as files in a volume, with optional synchronization into Kubernetes Secrets when needed. The choice involves how applications consume credentials, the security boundary around Kubernetes Secrets, identity and rotation behavior. Neither is universally the best solution. Review the three point zero migration requirements before deciding.
+
+Alex: On the security front, OpenTofu published maintenance releases on December twenty-second. The newer line is one point thirteen point thirteen and the maintenance line is one point twelve point fifteen. The newer release explicitly addresses advisory G H S A, three M C eight, nine H X H, Q F eight W. The original report did not independently establish the exact severity, conditions or whether the same issue applies to HashiCorp Terraform. If you use OpenTofu, review the release and advisory before your next infrastructure pipeline execution. Don't assume Terraform has the vulnerability based on a similar codebase.
+
+Maya: There's also a series of Claude Code updates, versions two point one point three fifty-four through three fifty-eight, released December twenty-first through twenty-fourth. They introduce Opus five point six and Sonnet five point six. Both are described as supporting a one million token context window. Published rates for Opus are four dollars for input and twenty dollars for output per million tokens. Sonnet is listed at two dollars for input and ten for output per million. Actual enterprise and provider pricing and model availability may differ.
+
+Alex: Other Claude Code changes include filesystem permission prompts for sandboxed commands, code review budgets that can be configured by repository, improvements when resuming subagents, and general availability of skills provided by Model Context Protocol servers. The release notes also describe changes to default model and data retention behavior, so organizations need to check their provider's configuration and enterprise privacy requirements rather than simply adopting the new default.
+
+Maya: The skill distribution idea deserves a closer look for large developer experience teams. Typically, MCP tools expose a capability or a resource. A skill describes the procedural knowledge needed to perform some task, such as the organization's way of investigating a failed deployment, reviewing infrastructure changes, or checking an AKS configuration.
+
+Alex: Imagine a central enterprise MCP server distributing versioned Terraform, Kubernetes and delivery skills to developer agents. Rather than maintaining a different copy of the same instructions for each developer and repository, teams can centrally review those procedures, publish updates and roll them out to the agents that need them. This is a proposed architecture for distributing shared knowledge, not a guarantee of safe or correct execution.
+
+Maya: The natural complement is deterministic enforcement. Skill instructions may guide an agent through an infrastructure task, but actual tool permissions, independently maintained tests and the resulting plan should govern what changes are allowed. For a large developer organization, central skill distribution can reduce duplicated instructions, while version-controlled policy and verification protect against drift in behavior.
+
+Alex: To wrap up today's engineering recommendations, review the OpenTofu advisory first if it applies to your environment. Audit Collector processor compatibility and centralized Helm configurations next. Review External Secrets three point zero migration requirements. Check Claude Code model defaults, spending limits and data handling. For research, evaluate centralized MCP skill distribution, and strategically consider version-controlled telemetry transformation policies. There was limited holiday release activity; no additional significant updates were confirmed for Azure networking, AKS, Terraform, Helm, Argo CD, KEDA, Kyverno, Backstage or Azure Functions in today's source report.
+
+Maya: That is the December twenty-fifth briefing. The most consequential technology story is the independent assessment of internal AI oversight. The most immediate engineering actions are checking Collector compatibility and applicable OpenTofu security updates. In the wider world, the holiday diplomatic openings remain fragile, and the trade truce has not resolved the chip controls dispute. Thanks for listening, and have a good Friday.
+
+PUBLIC SOURCES AND DATE NOTES
+
+Israel and regional news:
+https://www.jpost.com/israel-news/2026-12-24/live-updates-919202
+https://www.timesofisrael.com/liveblog-december-24-2026/
+https://www.jpost.com/israel-news
+https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572
+
+Global news:
+https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/
+https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/
+https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e
+https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue
+https://theprint.in/world/death-toll-from-landslide-in-southern-peru-climbs-to-64/3136015/
+
+Markets and technology:
+https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/
+https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/
+https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061
+https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+https://truelayer.com/newsroom/uk-consumers-can-now-ask-claude-about-their-money-using-live-bank-data/
+https://thefintechtimes.com/ai-ml/truelayer-connects-uk-bank-accounts-claude-open-banking
+https://med.stanford.edu/news/all-news/2026/03/gut-brain-cognitive-decline.html
+https://www.sciencedaily.com/releases/2026/12/261218221310.htm
+https://www.kit.edu/kit/english/pi_2026_044_3d-microscopy-laser-rotates-samples-contact-free.php
+https://doi.org/10.1038/s41377-026-02303-8
+https://www.sciencedaily.com/releases/2026/12/261211205707.htm
+
+DevOps:
+https://github.com/open-telemetry/opentelemetry-collector-releases/releases/tag/v0.167.0
+https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/processor/transformprocessor
+https://github.com/external-secrets/external-secrets/releases
+https://github.com/opentofu/opentofu/releases
+https://github.com/anthropics/claude-code/releases
+https://code.claude.com/docs/en/mcp
+
+The December 25 same-day news and DevOps reports were recovered on request. Peru's reported death toll was updated to the newer Reuters figure. TrueLayer's launch and the two primary science publication dates are distinguished from December 24 secondary coverage. No current market index levels or individual stock figures included.
+https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914
+https://www.thenationalnews.com/news/mena/2026/12/25/we-are-ready-to-fight-mossad-chief-tells-eisenkot/
+https://www.rte.ie/news/world/2026/1225/1604027-pope-urbi-et-orbi/
+https://www.timesofisrael.com/kiryat-ata-man-charged-over-threats-to-kill-eisenkot/

@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-25",
+      "title": "Holiday diplomacy, AI oversight and platform engineering",
+      "description": "Maya and Alex cover Israeli and global news, Christmas diplomacy, trade and chip restrictions, the METR assessment, open banking, two science stories and OpenTelemetry, External Secrets, OpenTofu and Claude Code updates.",
+      "seconds": 1311
+    },
+    {
       "date": "2026-12-24",
       "title": "Holiday truces, AI cyber risk, and event-driven dependency updates",
       "description": "Maya and Alex cover Israel and global news, market trends and central-bank blockchain plans, AI investment and cybersecurity, three research stories, and Argo CD, Kyverno and Dependabot updates.",
@@ -36,12 +42,6 @@
       "title": "Gaza’s competing plans, Huawei’s chip targets, and Argo CD security fixes",
       "description": "Maya and Alex cover Israel and world news, the broader market rebound, the AI chip supply chain, two research stories, and updates for platform teams.",
       "seconds": 851
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Eisenkot’s Trump meeting, Gemini’s two-way voice, and Kubernetes security patches",
-      "description": "Maya and Alex cover Israel and world news, central banks, Gemini Live, AI supply-chain security and oversight, two science stories, and KEDA and Argo CD upgrade checks.",
-      "seconds": 986
     }
   ]
 }
