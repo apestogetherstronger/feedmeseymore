@@ -285,6 +285,86 @@ html[lang=he] #startText,html[lang=he] #board{direction:rtl}
  #challenge .bossName{font-size:.82em}
 }
 @media(prefers-reduced-motion:reduce){#vitals.hit #hp,#upgrade.show{animation:none}}
+.resources{display:flex;align-items:center;gap:.28em;padding-top:.14em}
+.resources #coins{margin-top:0}
+#durability{display:flex;direction:ltr;align-items:center;gap:.32em;background:#102643ed;color:white;padding:.05em .52em .05em .24em;border-radius:2em;box-shadow:inset 0 0 0 1px #ffffff40}
+.weaponIcon{width:1.55em;height:1.55em}
+.infinite{font:900 1.29em/1 Arial;color:#80fbe1}
+.wear{font:normal 14px Lilita;display:inline-flex;align-items:center;gap:.36em;color:inherit;white-space:nowrap}
+.wear i{display:block;background:#0b203bea;width:4.6em;height:.57em;border-radius:10px;box-shadow:inset 0 1px 2px #0617307a;overflow:hidden}
+.wear i b{display:block;height:100%;background:linear-gradient(#8affda,#18cbab);border-radius:inherit}
+.wear.low i b{background:linear-gradient(#ffca55,#ff503a)}
+.wear strong{font-weight:400;color:#fff2b3;border-radius:10px;background:#183b61;padding:0 .32em}
+#durability .wear{font-size:.95em}
+#durability .wear i{width:3.12em}
+#durability.danger{color:#ffcda0;box-shadow:inset 0 0 0 1.5px #ff7359}
+.forever{font:800 .78em Nunito;color:#0c816b}
+#durability .forever{color:#8dffe7}
+.shards{font:800 .8em Nunito;color:#b13a31}
+.weaponArt{display:grid;place-items:center;flex:none;width:2.42em;height:2.42em;background:linear-gradient(145deg,#326198,#112c54);border:2px solid #b5d2ed;border-radius:.67em}
+.weaponArt svg{width:82%;height:82%}
+.arm.equipped .weaponArt{border-color:#3fcca0}
+.arm:disabled:not(.equipped) .weaponArt{opacity:.64}
+.arm .weaponDetail{line-height:1.12;min-width:0}
+.arm .weaponDetail>bdi{color:#965005;font-size:.82em}
+#locker .arm .wear i{width:4.4em;height:.53em}
+#locker .arm em{white-space:nowrap;text-align:center;flex:none}
+.arm em .cost{display:flex;align-items:center;justify-content:center;direction:ltr;gap:4px}
+#locker .cost i{background:#ec9322;border:2px solid #fff580;box-shadow:0 0 0 1px #aa6107;width:11px;height:11px}
+#upgrade{line-height:1.12;z-index:2;pointer-events:none;padding:.28em .65em;gap:.6em;font-size:17px;box-shadow:0 3px 0 #0f1d4777,0 4px 13px #10254245}
+#upgrade svg{width:2em;height:2em}
+#upgrade[data-kind="broken"],#upgrade[data-kind="warning"]{border-color:#ff9476;background:#461d39ef;color:#ffad8e}
+#upgrade[data-kind="spare"],#upgrade[data-kind="loot"]{border-color:#8afde1;color:#7effe1}
+#upgrade span{color:white}
+#upgrade small{display:block;font:800 13px/1.18 Nunito}
+#upgrade button{background:linear-gradient(#ffe77e,#ffbd31);color:#452b1f;padding:.35em .65em;border-radius:24px;box-shadow:0 2px 0 #b37618;font-size:.94em}
+#upgrade:not([hidden])~#place{visibility:hidden}
+#hp{width:fit-content}
+#locker .arm .forever,#locker .arm .shards{display:block}
+#locker .arm .wear{display:flex;width:fit-content;margin-top:2px}
+#locker .arm .weaponDetail>bdi{display:inline-block;margin-inline-start:3px}
+#locker .arm .weaponDetail{padding:2px 0}
+#durability::before{content:"";position:absolute;inset:-4px 0}
+#durability{position:relative}
+@media(min-width:571px) and (max-width:729px){
+ #tasks,#challenge{left:54%}
+ #durability .wear i{width:2em}
+ #durability .wear strong{display:none}
+ #hud #vitals{font-size:10.5px}
+}
+@media(min-width:851px) and (max-width:1020px){
+ #hud #vitals{font-size:14px}
+}
+@media(max-width:360px){
+ #hud #vitals{font-size:10.5px}
+ #durability .wear i{width:2em}
+}
+@media(max-height:385px) and (orientation:landscape){
+ #upgrade:not([hidden])~#message{top:32%;font-size:1.32em}
+}
+@media(max-width:570px) and (max-height:730px){
+ #hud.inside #upgrade:not([hidden])~#message{top:215px}
+}
+html[lang=he] #upgrade{flex-direction:row-reverse}
+html[lang=he] #upgrade small,html[lang=he] .forever,html[lang=he] .shards{font-family:Ivrit;line-height:1.26}
+@media(min-width:571px) and (max-height:550px){
+ #upgrade{font-size:14px;top:calc(var(--safe) + 2.95em)}
+ #upgrade small{font-size:12px}
+}
+@media(max-width:570px){
+ #upgrade{font-size:14px;top:calc(var(--safe) + 7.55em)}
+ #upgrade small{font-size:12px}
+ #hud.inside #upgrade{top:calc(var(--safe) + 10.5em)}
+}
+@media(max-width:900px),(max-height:550px){
+ .arm{gap:6px}
+ .arm .weaponDetail small{font-size:12px}
+ #locker .arm em{font-size:14px;padding:4px 6px}
+}
+@media(max-height:440px){
+ #locker .arm{font-size:15px;padding:4px 6px}
+ .arm .weaponDetail small{display:none}
+}
 </style>
 <!-- Noto Sans Hebrew subset, Copyright 2010, 2012–2020 Google Inc., 2015–2020 Google LLC.
 SIL Open Font License 1.1
@@ -673,7 +753,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div id="preferences"><button id="language" data-skip>עִבְרִית</button><button id="resetHome"><svg class="icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 9M3 3v7h7"/></svg>Reset</button></div><div class="tools"><button id="sound" class="round" aria-label="Turn sound off" data-i="sound"></button><button id="help" class="round" aria-label="How to play">?</button></div>
 </main>
 <section id="hud" hidden>
-<div id="upgrade" role="status" hidden></div><div id="vitals"><div id="lostHeart" aria-hidden="true"><b>−1</b><span data-i="heart"></span></div><button id="mini" aria-label="View hero in 3D" title="View hero (H)"><i class="face"></i></button><div><div class="glass" id="hp"></div><div id="coins"><b></b><span>0</span></div></div></div>
+<div id="upgrade" role="status" hidden></div><div id="vitals"><div id="lostHeart" aria-hidden="true"><b>−1</b><span data-i="heart"></span></div><button id="mini" aria-label="View hero in 3D" title="View hero (H)"><i class="face"></i></button><div><div class="glass" id="hp"></div><div class="resources"><div id="coins"><b></b><span>0</span></div><button id="durability" data-skip></button></div></div></div>
 <button id="tasks" class="glass" aria-label="View quest map"><span data-i="chest"></span><span id="cCount"></span><i></i><span data-i="sword"></span><span id="eCount"></span><i></i><span data-i="ball"></span><span id="gCount"></span></button>
 <div id="challenge" class="glass" hidden></div><button id="door" class="primary" hidden></button><div id="place"></div>
 <div class="tools"><button id="world" class="round" aria-label="Map" data-i="map"></button><button id="pause" class="round" aria-label="Pause" data-i="pause"></button></div>
@@ -4532,12 +4612,24 @@ const pick=a=>a[Math.floor(rand()*a.length)], range=(a,b)=>a+(b-a)*rand();
 const touch=matchMedia('(pointer:coarse)').matches||navigator.maxTouchPoints>0;
 if(touch)$('#hud').classList.add('touch');
 const saveKey='recess.quest.v1', names=['Leo','Max'];
-function empty(){return {hero:0,opened:[],won:[],goals:0,coins:[],finished:false,mute:false,gear:[0,0,0,0],levels:[0,0,0,0],rides:[],master:false,ranges:[],gems:[],bossWins:[],forge:[0,0,0,0,0,0,0]}}
+function empty(){return {hero:0,opened:[],won:[],goals:0,coins:[],finished:false,mute:false,gear:[0,0,0,0],levels:[0,0,0,0],rides:[],master:false,ranges:[],gems:[],bossWins:[],forge:[0,0,0,0,0,0,0],stock:[0,0,0,0,0,0,0],issued:0,found:0,spent:0,dry:-1}}
 let data=empty(),canSave=true;
 try{Object.assign(data,JSON.parse(localStorage.getItem(saveKey))||{})}catch{canSave=false}
 function save(){try{localStorage.setItem(saveKey,JSON.stringify(data))}catch{canSave=false}}
 // Visible strings use one vocabulary across the menus, game, canvas and signs.
-const wordPairs=`Star stairs|מַדְרְגוֹת הַכּוֹכָבִים
+const wordPairs=`Durability|עֲמִידוּת
+Practice|אִמּוּן
+Unbreakable|לֹא נִשְׁבֶּרֶת
+Weapon found!|מְצָאתֶם נֶשֶׁק!
+Broken! School sword ready|הַנֶּשֶׁק נִשְׁבַּר! עָבַרְתֶּם לַחֶרֶב
+Broken! Spare equipped|הַנֶּשֶׁק נִשְׁבַּר! יֵשׁ לָכֶם חֲלוּפָה
+3 uses left|נוֹתְרוּ 3 שִׁמּוּשִׁים
+Broken|שָׁבוּר
+Buy|קְנִיָּה
+Auto-aim|כִּוּוּן אוֹטוֹמָטִי
+Find a bow or buy one in Gear|מִצְאוּ קֶשֶׁת אוֹ קְנוּ אַחַת בַּתִּיק
+Monsters sometimes drop weapons. Bosses always do. Tap Equip or find them in Gear. The bar shows uses left. When a weapon breaks, you use a spare or the school sword. You can buy replacements in Gear. Target practice is free.|מִפְלָצוֹת מַפִּילוֹת לִפְעָמִים כְּלֵי נֶשֶׁק, וּבוֹסִים תָּמִיד. לַחֲצוּ עַל בְּחִירָה אוֹ פִּתְחוּ אֶת הַתִּיק. הַמַּד מַרְאֶה כַּמָּה שִׁמּוּשִׁים נוֹתְרוּ. כְּשֶׁהַנֶּשֶׁק נִשְׁבָּר, עוֹבְרִים לְנֶשֶׁק חֲלוּפִי אוֹ לְחֶרֶב בֵּית הַסֵּפֶר. אֶפְשָׁר לִקְנוֹת נֶשֶׁק חָדָשׁ בַּתִּיק. אִמּוּן בִּקְלִיעָה לַמַּטָּרָה הוּא בְּחִנָּם.
+Star stairs|מַדְרְגוֹת הַכּוֹכָבִים
 Boss gate|שַׁעַר הַבּוֹס
 Team battle|קְרָב זוּגוֹת
 Jelly King|מֶלֶךְ הַגֵּ'לִי
@@ -4939,7 +5031,7 @@ function localize(){
  document.title=tr('Recess Quest');
  for(let el of [$('#home'),$('#boot'),$('#keys'),$('#moves'),$('.spinHint'),$('#heroPicker'),$('#closeModel'),$('#vitals'),$('#tasks'),$('#quick'),$('#hud .tools')])translateTree(el,true);
  $('#heroes').ariaLabel=tr('Hero preview');$('#language').textContent=he?'אַנְגְּלִית':'עִבְרִית';$('#language').ariaLabel=he?tr('Switch to English'):'Switch to Hebrew';
- muteLabel();menuLabel();renderWeapon();
+ muteLabel();menuLabel();renderWeapon();drawUpdate();
  if(player){
   let desc=['Ride bike','Wear skates','Walk'][ride];$('#cycle').ariaLabel=tr(desc);$('#cycle').title=tr(desc+' (B)');
   if(room)labelHall();
@@ -4958,7 +5050,7 @@ function renderWeapon(){
  let id=data.gear[0];
  $('#attack span').innerHTML=icon(id===6?'bow':'sword');
  $('#attack').lastChild.textContent=tr(['Sword','Maul','Cast','Spear','Spin','Blade','Shoot'][id]);
- $('#attack').ariaLabel=tr(id===6?'Shoot':'Attack')
+ $('#attack').ariaLabel=tr(id===6?'Shoot':'Attack');paintGauge()
 }
 
 let audioCtx,fx;
@@ -5462,35 +5554,186 @@ function fire(x,z,y,dir,foe,target,power,range,c){
  let halo=ring(g,c,0,0,0,.37,.04,9);halo.rotation.x=.36;g.rotation.y=dir;
  shots.push({g,x,z,y,dir,foe,target,power,range,c,id:data.gear[0],speed:foe?9:26})
 }
-// The reward is credited on defeat, even if the player leaves before the crystal lands.
-const drops=[];
-let upgradeTime=0;
+// A stack holds the remaining uses of the equipped copy plus full spares.
+// Copies earned in the original quests are issued once, including for pre-update saves.
+const usesPerWeapon=[0,10,12,12,10,16,18], replacementPrice=[0,9,9,9,9,15,6];
+function issueWeapons(){
+ for(let id=1;id<usesPerWeapon.length;id++){
+  if(!(data.issued & (1<<id)) && unlocked(gearList[0][id][2])){
+   data.stock[id]+=usesPerWeapon[id];
+   data.issued|=1<<id
+  }
+ }
+}
+function available(id){return id===0||data.stock[id]>0||id===6&&room?.stage===1}
+function copies(id){return id===0?1:Math.ceil(data.stock[id]/usesPerWeapon[id])}
+function remaining(id){return data.stock[id] ? 1+(data.stock[id]-1)%usesPerWeapon[id] : 0}
+function checkLoadout(){
+ issueWeapons();
+ if(!available(data.gear[0]))data.gear[0]=0
+}
+function equipWeapon(id){
+ if(!available(id))return false;
+ drawTime=0;data.gear[0]=id;applyKit();save();
+ return true
+}
+function weaponName(id){return tr(gearList[0][id][0])}
+function training(id){return id===6&&room?.stage===1}
+function weaponGauge(id){
+ if(id===0||training(id))return '<b class="forever">'+(id?tr('Practice'):tr('Unbreakable'))+'</b>';
+ const n=remaining(id),limit=usesPerWeapon[id],spares=copies(id)-1;
+ return '<span class="wear '+(n<=3?'low':'')+'" dir="ltr"><i><b style="width:'+100*n/limit+'%"></b></i><bdi>'+n+'/'+limit+'</bdi>'+(spares>0?'<strong>+'+spares+'</strong>':'')+'</span>'
+}
+function paintGauge(){
+ const el=$('#durability'),id=data.gear[0];
+ el.innerHTML=weaponIcon(id)+(id===0?'<b class="infinite">∞</b>':weaponGauge(id));
+ el.ariaLabel=el.title=weaponName(id)+' · '+(id===0?tr('Unbreakable'):training(id)?tr('Practice'):tr('Durability')+' '+remaining(id)+'/'+usesPerWeapon[id])+' · '+tr('Weapons');
+ el.classList.toggle('danger',id>0&&!training(id)&&remaining(id)<=3)
+}
+function useWeapon(id){
+ // The range supplies practice gear. A multi-hit swing or a beam + blade uses one charge.
+ if(!id||room&&(room.stage!==3||!room.enemies[0].life))return;
+ if(!data.stock[id])return;
+ data.stock[id]--;
+ if(data.stock[id]%usesPerWeapon[id]===0){
+  const spare=data.stock[id]>0;
+  if(!spare) equipWeapon(0);
+  notifyWeapon({id,kind:spare?'spare':'broken',time:2.35});
+  burst(player.x,player.y+1.58,player.z,[0xff6959,0xffda58,white],14);
+  sound(3,.64,.72)
+ }else if(remaining(id)===3)notifyWeapon({id,kind:'warning',time:1.65});
+ paintGauge();save()
+}
+// The first monster and every boss give a weapon. Limit unlucky runs to three misses.
+function rollWeapon(boss){
+ if(!boss && data.dry>=0 && data.dry<3 && Math.random()>=.35){data.dry++;return 0}
+ data.dry=0;
+ let pool=data.grove?[1,2,3,4,5,6]:[1,2,3,4,6];
+ const need=pool.filter(i=>!data.stock[i]);
+ if(need.length)pool=need;
+ const id=pool[Math.floor(Math.random()*pool.length)];
+ data.stock[id]+=usesPerWeapon[id];data.found|=1<<id;
+ if(data.gear[0]===id)paintGauge();
+ return id
+}
+const drops=[],updates=[];
+let upgradeTime=0,showingUpdate=null;
+function notifyWeapon(event){
+ // A warning or break needs to be seen immediately, even during a reward animation.
+ const urgent=['broken','spare','warning'].includes(event.kind);
+ if(urgent&&upgradeTime>0){
+  if(showingUpdate?.kind==='loot')updates.unshift(showingUpdate);
+  upgradeTime=0
+ }
+ if(event.kind==='broken'||event.kind==='spare'){
+  for(let i=updates.length-1;i>=0;i--)if(updates[i].kind==='warning')updates.splice(i,1)
+ }
+ if(event.kind==='loot'&&showingUpdate?.kind==='rank')upgradeTime=0;
+ if(event.kind==='rank'&&upgradeTime>0)return;
+ if(urgent)updates.unshift(event);else updates.push(event);
+ if(upgradeTime<=0)nextUpdate()
+}
+function nextUpdate(){
+ showingUpdate=updates.shift()||null;
+ upgradeTime=showingUpdate?.time||0;
+ drawUpdate()
+}
+function drawUpdate(){
+ const u=showingUpdate,ui=$('#upgrade');
+ ui.hidden=!u;ui.classList.remove('show');
+ if(!u){ui.replaceChildren();return}
+ const {kind,id,ranks}=u;
+ ui.dataset.kind=kind;
+ const label={warning:'3 uses left',broken:'Broken! School sword ready',spare:'Broken! Spare equipped',loot:'Weapon found!',rank:''}[kind];
+ const plus=ranks?' <bdi>+'+ranks+'</bdi>':'';
+ const caps=kind==='loot'&&id!==data.gear[0]&&data.stock[id];
+ ui.innerHTML=weaponIcon(id)+'<div dir="auto">'+(label?'<small>'+tr(label)+'</small>':'')+'<span>'+weaponName(id)+'</span>'+plus+'</div>'+(caps?'<button>'+tr('Equip')+'</button>':'');
+ if(caps)ui.querySelector('button').onclick=()=>{
+  if(mode!=='play'||trip)return;
+  if(equipWeapon(id)){sound(2,.5,1.3);nextUpdate()}
+ };
+ void ui.offsetWidth;ui.classList.add('show')
+}
 function strikePower(id,base){return base+data.levels[1]+Math.sqrt(data.forge[id])}
-function weaponDrop(x,z,id,ranks){
+function weaponDrop(x,z,id,ranks,boss=false){
+ // Grant before the animation, so leaving a room or reloading cannot lose the reward.
  data.forge[id]+=ranks;
- let g=group(scene,x,1.15,z),bright=ranks>1?0xffd657:0x57f3fa;
- let crystal=mesh(g,geo('crystal',()=>new T.OctahedronGeometry(1)),bright,0,0,0);
- crystal.scale.set(.38,.68,.38);ring(g,lemon,0,0,0,.74,.065,16);
- for(let s of [-1,1])box(g,white,0,.04,.43,s===1?.42:.11,s===1?.11:.42,.06);
- if(ranks>1)g.scale.setScalar(1.5);
- drops.push({g,x,z,age:0});
- const ui=$('#upgrade');ui.hidden=false;ui.classList.remove('show');
- ui.innerHTML=icon(id===6?'bow':'sword')+'<span dir="auto">'+tr(gearList[0][id][0])+'</span><b>+'+ranks+'</b>';
- void ui.offsetWidth;ui.classList.add('show');upgradeTime=ranks>1?4:2.3
+ let loot=rollWeapon(boss);
+ let g=group(scene,x,1.15,z),bright=boss?0xffd657:0x57f3fa;
+ if(loot){
+  // Pop the prize up next to the trophy, clear of the cup.
+  if(boss){x+=2.7*cos(yaw);z-=2.7*sin(yaw);g.position.set(x,1.15,z)}
+  const model=heroes[0].weapons[loot].clone();
+  model.visible=true;model.rotation.set(0,loot===6?PI/2:0,-.52);
+  model.position.set(loot===6?0:-.28,loot===6?0:-.54,0);g.add(model);
+  const halo=ring(g,0xffe575,0,0,0,1.36,.055,32);
+  halo.rotation.x=PI/2;
+  for(let i=0;i<6;i++)orb(g,lemon,1.36*sin(i*PI/3),0,1.36*cos(i*PI/3),.113);
+  notifyWeapon({kind:'loot',id:loot,time:4})
+ }else{
+  let crystal=mesh(g,geo('crystal',()=>new T.OctahedronGeometry(1)),bright,0,0,0);
+  crystal.scale.set(.38,.68,.38);ring(g,lemon,0,0,0,.74,.065,16);
+  for(let s of [-1,1])box(g,white,0,.04,.43,s===1?.42:.11,s===1?.11:.42,.06)
+ }
+ if(ranks){
+  if(!loot)notifyWeapon({kind:'rank',id,ranks,time:2.1});
+  else if(boss)updates.push({kind:'rank',id,ranks,time:2.3})
+ }
+ drops.push({g,x,z,age:0,loot})
 }
 function clearDrops(){
  for(let d of drops)d.g.removeFromParent();
- drops.length=0;upgradeTime=0;$('#upgrade').hidden=true
+ drops.length=0;updates.length=0;nextUpdate()
 }
 function tickDrops(dt){
- if(upgradeTime>0&&(upgradeTime-=dt)<=0)$('#upgrade').hidden=true;
+ if(upgradeTime>0&&(upgradeTime-=dt)<=0)nextUpdate();
  for(let i=drops.length-1;i>=0;i--){
-  let d=drops[i],t=d.age+=dt,u=clamp((t-.65)/.58,0,1),v=u*u*(3-2*u);
-  d.g.rotation.y=t*5;
-  d.g.position.set(d.x+(player.x-d.x)*v,1.2+1.25*sin(min(1,t/.64)*PI)+v*player.y+sin(v*PI),d.z+(player.z-d.z)*v);
+  let d=drops[i],t=d.age+=dt,u=clamp((t-(d.loot?1.06:.65))/.58,0,1),v=u*u*(3-2*u);
+  d.g.rotation.y=d.loot?yaw+sin(t*3)*.86:t*5;
+  if(d.loot)d.g.scale.setScalar(1.1-.86*v);
+  d.g.position.set(d.x+(player.x-d.x)*v,1.35+1.25*sin(min(1,t/.86)*PI)+v*player.y+sin(v*PI),d.z+(player.z-d.z)*v);
   if(u===1){d.g.removeFromParent();drops.splice(i,1);burst(player.x,player.y+1.3,player.z,[lemon,0x7fffff],9);sound(2,.37,1.59)}
  }
 }
+function weaponIcon(i){
+ const art=[
+  '<path fill="#e9fbff" d="M13 23V5l3-4 3 4v18"/><path fill="#71d9f9" stroke="none" d="M16 22V3l2 3v16"/>',
+  '<rect fill="#486ba3" x="5" y="4" width="22" height="10" rx="2"/><path fill="#ffd051" d="M6 3h3v12H6zM23 3h3v12h-3z"/><path fill="#ffef85" d="m16 5 4 4-4 4-4-4z"/>',
+  '<circle cx="16" cy="8" r="6.5" fill="#235b95" stroke="#ffc447" stroke-width="2"/><path fill="#57f3ff" d="m16 2 4 6-4 6-4-6z"/>',
+  '<path fill="#fda144" d="M14 15 11 11l3-1 2-9 2 9 3 1-3 4Z"/><path fill="#fffacf" d="M16 5v6" stroke="#fffacf"/>',
+  '<path fill="#ae7fff" d="M16 7Q9 8 6 3 1 10 6 17q5-6 10-5 5-1 10 5 5-7 0-14-4 5-10 4Z"/><path fill="#94f2ff" d="m16 4 3 5-3 6-3-6z"/>',
+  '<path fill="#32dda4" d="m12 21 1-14 3-6 3 6 1 14Z"/><path d="M16 5V18" stroke="#deffff"/>',
+  '<path fill="none" d="M4 5v22" stroke="#fff6cc"/><path fill="none" d="M4 5q17 11 0 22" stroke="#874020" stroke-width="4"/><path fill="none" d="M4 5q17 11 0 22" stroke="#ffd061" stroke-width="1.6"/><path d="M3 16h24" stroke="#ebf5ff" stroke-width="2"/><path d="M22 12l8 4-8 4 1-4Z" fill="#a2edff"/>'
+ ];
+ return '<svg class="weaponIcon" aria-hidden="true" viewBox="0 0 32 32"><g stroke="#1c3256" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="rotate('+(i===6?-45:40)+' 16 16)">'+
+ (i===6?'':'<rect fill="#97512a" x="14.4" y="8" width="3.2" height="21" rx="1.5"/><circle fill="#ffcc53" cx="16" cy="29" r="2"/>')+art[i]+
+ (i===0||i===5?'<path d="m9 19 7 1 7-1v4H9Z" fill="#ffcb39"/><circle cx="16" cy="21" r="2.3" fill="'+(i?'#32dda4':'#47a6ff')+'"/>':'')+'</g></svg>'
+}
+function canReplace(id){return !!((data.issued|data.found)&1<<id)}
+function weaponCard(id){
+ const [name,desc,need]=gearList[0][id],active=data.gear[0]===id,have=available(id);
+ const sold=!have&&canReplace(id),price=replacementPrice[id];
+ let detail=active?'Equipped':have?'Equip':sold?'Buy':need;
+ const disabled=active||(!have&&(!sold||wallet()<price));
+ const badge=sold?'<span>'+tr(detail)+'</span><span class="cost"><i></i>'+price+'</span>':tr(detail);
+ const gauge=have?weaponGauge(id):sold?'<strong class="shards">'+tr('Broken')+'</strong>':'';
+ const rank=data.forge[id]?' <bdi>+'+data.forge[id]+'</bdi>':'';
+ return '<button data-item="'+id+'" class="piece arm '+(active?'equipped':sold?'replace':'')+'" '+(disabled?'disabled':'')+'><div class="weaponArt">'+weaponIcon(id)+'</div><div class="weaponDetail"><span>'+tr(name)+'</span>'+rank+'<small>'+tr(desc)+'</small>'+gauge+'</div><em>'+badge+'</em></button>'
+}
+function chooseWeapon(id){
+ if(data.gear[0]===id)return;
+ if(!available(id)){
+  let cost=replacementPrice[id];
+  if(!canReplace(id)||wallet()<cost)return;
+  data.spent+=cost;data.stock[id]=usesPerWeapon[id]
+ }
+ equipWeapon(id);sound(2,.4,1.29);gearView()
+}
+function openWeapons(){
+ if(mode!=='play'||trip)return;
+ gearTab=0;openGear()
+}
+$('#durability').onclick=openWeapons;
 function wound(f,a,n,id=data.gear[0]){
  if(f.boss){hitBoss(f,n,id);return}
  if(!f.life)return;
@@ -5568,7 +5811,7 @@ function visit(){
  $('#hud').classList.add('inside');$('#kick').hidden=true;$('#equipBow').hidden=false;
  $('#cycle').hidden=true;$('#world').hidden=true;$('#tasks').hidden=true;$('#challenge').hidden=false;
  $('#marker').hidden=true;$('#board').hidden=true;$('#prompt').hidden=true;
- labelHall();sound(2,.55,1.12);messageTime=0;$('#message').style.opacity=0
+ paintGauge();labelHall();sound(2,.55,1.12);messageTime=0;$('#message').style.opacity=0
 }
 function leaveHall(silent=false){
  if(!room)return;
@@ -5581,6 +5824,7 @@ function leaveHall(silent=false){
  Object.assign(player,{hp:health,x:d.x,z:d.z+2.16,dir:0,vx:0,vy:0,vz:0,atk:0,kick:0,dash:0,hurt:1.2,hello:0});
  yaw=PI;pitch=.27;camY=0;camLen=8;climb=side=lift=0;
  room=outside=null;doorLock=.78;
+ if(!available(data.gear[0]))equipWeapon(0);else paintGauge();
  player.y=floorAt(player.x,player.z,2);player.ground=true;
  $('#hud').classList.remove('inside');$('#kick').hidden=false;$('#equipBow').hidden=true;
  $('#cycle').hidden=false;$('#world').hidden=false;$('#tasks').hidden=false;$('#challenge').hidden=true;
@@ -5695,6 +5939,7 @@ function nextChamber(stage){
  room=halls.get(key);scene=room.scene;solids=room.solids;platforms=room.platforms;
  for(let h of [...heroes,shadow,swing])scene.add(h.g||h);
  spawn(0,stage===2?15:8);player.hp=hp;player.revived=revived;player.hello=0;
+ if(!available(data.gear[0])){data.gear[0]=0;save()}
  doorLock=.4;pitch=.21;messageTime=0;$('#message').style.opacity=0;
  if(stage===2){
   room.open=false;room.portal.light.color.set(0xff704c);
@@ -5702,7 +5947,7 @@ function nextChamber(stage){
  }else{
   beginDuel();say(tr(names[1-data.hero])+(he?' מִצְטָרֵף לַקְּרָב!':' joins the fight!'),1.8)
  }
- sound(2,.55,stage===2?1.3:.8);labelHall();updateUI()
+ sound(2,.55,stage===2?1.3:.8);applyKit();updateUI()
 }
 function buildChamber(type,stage){
  const prev={scene,solids,platforms};
@@ -5878,8 +6123,9 @@ function hitBoss(b,power,id){
  player.hp=maxHP();sound(2,.88,1.24);
  const doorId=outside.door.id,fresh=!data.bossWins.includes(doorId);
  if(fresh){
-  data.bossWins.push(doorId);weaponDrop(b.x,b.z,id,3)
+  data.bossWins.push(doorId)
  }
+ weaponDrop(b.x,b.z,id,fresh?3:0,true);
  save();updateUI();labelHall();
  say(fresh?'Team victory! • 25 coins • Full hearts!':'Rematch won! • Full hearts!',3.65)
 }
@@ -6190,7 +6436,7 @@ function loose(){
  let d=b?dist(p,b):25,h=b?(room?b.y:b.type===2?1.99:1.25):y,t=max(.035,d/speed);
  let g=arrowModel();scene.add(g);g.position.set(p.x,y,p.z);
  arrows.push({g,x:p.x,y,z:p.z,a,vy:(h-y)/t+4.9*t,ttl:1.04,power:strikePower(6,2)});
- sound(0,.73,1.44)
+ sound(0,.73,1.44);useWeapon(6)
 }
 function trailing(b,t){
  if(b.wind>0||b.stun>0||dist(b,player)<3||dist(b,player)>10.6)return 0;
@@ -6226,8 +6472,10 @@ function arrowTick(dt){
 }
 function toggleBow(){
  if(mode!=='play'||trip)return;
- if(ride)setRide(0);player.atk=drawTime=0;
- data.gear[0]=data.gear[0]===6?0:6;applyKit();save();labelHall();sound(1,.41);
+ const next=data.gear[0]===6?0:6;
+ if(!available(next)){say('Find a bow or buy one in Gear');return}
+ if(ride)setRide(0);player.atk=0;
+ equipWeapon(next);sound(1,.41);
  say(data.gear[0]===6?'Bow ready!':'School sword',1.35)
 }
 $('#equipBow').onclick=toggleBow;$('#door').onclick=visit;
@@ -6244,13 +6492,14 @@ function attack(){
  let f=targets[0];if(f)p.dir=Math.atan2(f.x-p.x,f.z-p.z);
  if(id===2||id===5){
   fire(p.x,p.z,p.y+1.4,p.dir,false,f,power,reach+1,id===2?0x83edff:0x60ffa7);
-  if(id===2)return
  }
+ useWeapon(id);
+ if(id===2)return;
  for(let f of targets){
   if(id===5&&dist(p,f)>3.35)continue;
   let a=Math.atan2(f.x-p.x,f.z-p.z);
   if(id===3&&cos(a-p.dir)<.82)continue;
-  wound(f,a,power);if(!id)break
+  wound(f,a,power,id);if(!id)break
  }
  if(id===1||id===4)for(let j=0;j<10;j++)burst(p.x+sin(j*.628)*reach*.73,.12,p.z+cos(j*.628)*reach*.73,[id===1?gold:0xcc77ff],2)
 }
@@ -6304,7 +6553,7 @@ function advanceShots(dt){
 
 // The first four slots hold a weapon, jacket, headwear and shorts set.
 const gearList=[
- [['School sword','Fast single strikes'],['Thunder maul','Heavy ground slam','2 chests'],['Frost staff','Homing ice bolts','3 wins'],['Sun spear','Pierces a line','1 goal'],['Moon axe','Wide spin attack','7 chests'],['Grove blade','Emerald sword beams','Whisper Wood'],['Bow & arrows','Auto-aim · unlimited arrows']],
+ [['School sword','Fast single strikes'],['Thunder maul','Heavy ground slam','2 chests'],['Frost staff','Homing ice bolts','3 wins'],['Sun spear','Pierces a line','1 goal'],['Moon axe','Wide spin attack','7 chests'],['Grove blade','Emerald sword beams','Whisper Wood'],['Bow & arrows','Auto-aim']],
  [['School hoodie','Original colors'],['Flame','Scarlet jacket'],['Ice racer','Sky blue','1 chest'],['Nightfall','Midnight violet','3 wins'],['Sunrise','Honey gold','2 stations'],['Ranger','Pine green','Whisper Wood'],['Rose','Cherry pink','12 chests']],
  [['No hat','Original hair'],['Team cap','Blue & gold'],['Snow hat','Pom-pom','2 chests'],['Wizard','Stars & brim','5 wins'],['Royal crown','Castle treasure','Win the crown'],['Comet cap','Extra coin reach','Star Fair'],['Fox ears','Forest spirit','8 stations']],
  [['School shorts','Original shoes'],['Track set','Navy & gold'],['Forest set','Moss & cocoa','2 chests'],['Plum set','Purple & pink','2 wins'],['Cloud set','White & cyan','4 stations'],['Ruby set','Red & black','10 wins']]
@@ -6329,7 +6578,7 @@ function unlockNote(){
  if(i>=0)return skills[i][0]+' unlocked! '+skills[i][1];
 }
 function maxHP(){return 5+data.levels[0]}
-function wallet(){return 25*data.bossWins.length+10*(data.gems.length+data.ranges.length)+data.coins.length+data.won.length*3+data.opened.length*5+(data.goals?8:0)-data.levels.reduce((s,n,i)=>s+upgrades[i][2]*n*(n+1)/2,0)}
+function wallet(){return -data.spent+25*data.bossWins.length+10*(data.gems.length+data.ranges.length)+data.coins.length+data.won.length*3+data.opened.length*5+(data.goals?8:0)-data.levels.reduce((s,n,i)=>s+upgrades[i][2]*n*(n+1)/2,0)}
 function moveSpeed(){return ride?(ride===1?18.7:13.1)*(1+.1*data.levels[3]):7.9*(1+.06*data.levels[2])}
 function gliding(){return skill(3)&&!trip&&!ride&&!!key.Space&&player.vy<0&&!player.ground}
 function dash(){
@@ -6413,6 +6662,7 @@ function addEquipment(h){
  combineHero(b);b.visible=false
 }
 function applyKit(){
+ checkLoadout();
  const [wep,coat,hat,pants]=data.gear;
  for(let h of heroes){
   h.quiver.visible=wep===6;h.weapons.forEach((m,i)=>m.visible=i===wep);h.hats.forEach((m,i)=>{if(m)m.visible=i===hat});
@@ -6574,11 +6824,11 @@ const bag=$('#locker');
 function gearView(){
  const tabs=['Weapons','Hoodies','Hats','Shorts','Skills','Upgrades'];
  let list=gearTab<4?gearList[gearTab]:gearTab===4?skills:upgrades;
- bag.innerHTML='<div class="bagTop"><strong>Gear</strong><span>● '+wallet()+' coins</span><button aria-label="Close" data-win="exit"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button></div><div class="tabs">'+tabs.map((name,i)=>'<button data-tab="'+i+'" class="'+(i===gearTab?'active':'')+'">'+name+'</button>').join('')+'</div><div class="gearlist">'+(gearTab===0?[0,6,1,2,3,4,5]:list.map((_,i)=>i)).map(i=>{let [name,info,need]=list[i];
+ bag.innerHTML='<div class="bagTop"><strong>Gear</strong><span>● '+wallet()+' coins</span><button aria-label="Close" data-win="exit"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button></div><div class="tabs">'+tabs.map((name,i)=>'<button data-tab="'+i+'" class="'+(i===gearTab?'active':'')+'">'+name+'</button>').join('')+'</div><div class="gearlist">'+(gearTab===0?[0,6,1,2,3,4,5]:list.map((_,i)=>i)).map(i=>{if(gearTab===0)return weaponCard(i);let [name,info,need]=list[i];
   const buy=gearTab===5,level=buy?data.levels[i]:0,price=buy?need*(level+1):0,active=gearTab===4?skill(i):buy?level===3:data.gear[gearTab]===i;
   const free=buy?level<3&&wallet()>=price:unlocked(need);
   let detail=active?(buy?'Highest':gearTab===4?'Learned':gearTab?'Worn':'Equipped'):buy?price+' coins':free?'Equip':need;
-  return '<button data-item="'+i+'" class="piece '+(active?'equipped':'')+'" '+(!free||gearTab===4||active?'disabled':'')+'>'+(gearTab===1||gearTab===3?'<i style="background:#'+(colors[gearTab===1?0:1][i]||0x26aa9e).toString(16).padStart(6,'0')+'"></i>':'')+'<div><span>'+name+'</span>'+(!gearTab&&data.forge[i]?' <bdi>+'+data.forge[i]+'</bdi>':'')+(buy?' · '+level+'/3':'')+'<small>'+info+'</small></div><em>'+detail+'</em></button>'
+  return '<button data-item="'+i+'" class="piece '+(active?'equipped':'')+'" '+(!free||gearTab===4||active?'disabled':'')+'>'+(gearTab===1||gearTab===3?'<i style="background:#'+(colors[gearTab===1?0:1][i]||0x26aa9e).toString(16).padStart(6,'0')+'"></i>':'')+'<div><span>'+name+'</span>'+(buy?' · '+level+'/3':'')+'<small>'+info+'</small></div><em>'+detail+'</em></button>'
  }).join('')+'</div><button data-win="exit" class="primary">Back to game</button>';translateTree(bag);
 }
 function openGear(){
@@ -6586,7 +6836,7 @@ function openGear(){
  inspectHero();heroUI.classList.add('changing');bag.hidden=false;turn=.37;gearView()
 }
 function closeGear(){
- bag.hidden=true;heroUI.classList.remove('changing');exitPreview(false);updateUI();save()
+ bag.hidden=true;drawUpdate();heroUI.classList.remove('changing');exitPreview(false);updateUI();save()
 }
 bag.onclick=e=>{
  let b=e.target.closest('button');if(!b)return;
@@ -6595,6 +6845,7 @@ bag.onclick=e=>{
  if(tab!=null){gearTab=+tab;gearView();return}
  if(item==null)return;
  let idx=+item;
+ if(!gearTab){chooseWeapon(idx);return}
  if(gearTab===5){
   let n=data.levels[idx];if(n>=3||wallet()<(n+1)*upgrades[idx][2])return;
   data.levels[idx]++;if(idx===0)player.hp++
@@ -7408,6 +7659,7 @@ function updateUI(){
 }
 function say(s,t=2){$('#message').textContent=tr(s);messageTime=t;$('#message').style.opacity=1}
 function progress(text){
+ issueWeapons();
  let note=unlockNote();
  if(!data.master&&data.finished&&data.won.length===foes.length&&data.opened.length===chests.length){
   data.master=true;save();updateUI();dialog('master');return
@@ -7425,7 +7677,7 @@ function switchTo(i){
 }
 function initialize(){
  if(room)leaveHall(true);doorLock=0;clearArrows();clearDrops();
- resetTrip();applyKit();
+ resetTrip();checkLoadout();applyKit();
  spawn();player.hello=openingPreview?0:1.92;switchTo(data.hero);follow=null;manual=false;hintTime=5;
  for(let [i,c] of chests.entries()){
   c.open=data.opened.includes(i);c.lid.rotation.x=c.open?-1.44:0;c.star.visible=!c.open
@@ -7806,7 +8058,7 @@ function dialog(name){
  else if(name==='help'){
   const lines=touch?[['Move / Look','Stick / swipe'],['Jump / Glide','Tap / hold Jump'],['Fight / Dash','Hold Attack / tap Dash'],['Kick','Kick near the ball'],['Gear / Ride','Bag / bike buttons'],['Train','Board at a station']]:[['Move / Look','WASD / drag or Q & E'],['Jump / Glide','Space / hold Space'],['Attack / Dash','Hold J / Shift'],['Kick','K near the ball'],['Gear / Ride','G / B'],['Train','T to find or board'],['Map / Pause','M / Esc'],['View hero','H or portrait']];
   lines.push(['Door / Bow',touch?'Tap Enter / Bow':'F / R']);
-  html='<h2>How to play</h2><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Open a chest for double jump. Defeat an enemy for dash. Every 5 coins heal you. Chests give 5 coins and wins give 3. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p>'+primary('Got it',home?'resume':'pause')
+  html='<h2>How to play</h2><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Open a chest for double jump. Defeat an enemy for dash. Every 5 coins heal you. Chests give 5 coins and wins give 3. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Monsters sometimes drop weapons. Bosses always do. Tap Equip or find them in Gear. The bar shows uses left. When a weapon breaks, you use a spare or the school sword. You can buy replacements in Gear. Target practice is free.</p><p class="explain">Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p>'+primary('Got it',home?'resume':'pause')
  }else if(name==='map'){
   html=mapHTML();
  
@@ -7927,7 +8179,7 @@ function frame(now){
 }
 requestAnimationFrame(frame);
 
-$('#language').onclick=changeLanguage;$('#resetHome').onclick=()=>dialog('reset');localize();
+checkLoadout();$('#language').onclick=changeLanguage;$('#resetHome').onclick=()=>dialog('reset');localize();
 if(openingPreview)$('#start').click();
 
 </script>
