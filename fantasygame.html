@@ -4612,12 +4612,17 @@ const pick=a=>a[Math.floor(rand()*a.length)], range=(a,b)=>a+(b-a)*rand();
 const touch=matchMedia('(pointer:coarse)').matches||navigator.maxTouchPoints>0;
 if(touch)$('#hud').classList.add('touch');
 const saveKey='recess.quest.v1', names=['Leo','Max'];
-function empty(){return {hero:0,opened:[],won:[],goals:0,coins:[],finished:false,mute:false,gear:[0,0,0,0],levels:[0,0,0,0],rides:[],master:false,ranges:[],gems:[],bossWins:[],forge:[0,0,0,0,0,0,0],stock:[0,0,0,0,0,0,0],issued:0,found:0,spent:0,dry:-1}}
+function empty(){return {hero:0,opened:[],won:[],goals:0,coins:[],finished:false,mute:false,gear:[0,0,0,0],levels:[0,0,0,0],rides:[],master:false,ranges:[],gems:[],bossWins:[],forge:[0,0,0,0,0,0,0],stock:[0,0,0,0,0,0,0],issued:0,found:0,spent:0,dry:-1,trees:{}}}
 let data=empty(),canSave=true;
 try{Object.assign(data,JSON.parse(localStorage.getItem(saveKey))||{})}catch{canSave=false}
 function save(){try{localStorage.setItem(saveKey,JSON.stringify(data))}catch{canSave=false}}
 // Visible strings use one vocabulary across the menus, game, canvas and signs.
-const wordPairs=`Durability|עֲמִידוּת
+const wordPairs=`Hit the tree|הַכּוּ בָּעֵץ
+Apple! +1 heart|תַּפּוּחַ! קִבַּלְתֶּם לֵב!
+Walk to the apple for a heart|גְּשׁוּ לַתַּפּוּחַ כְּדֵי לְקַבֵּל לֵב
+Full hearts! The apple will wait|כָּל הַלְּבָבוֹת מְלֵאִים! הַתַּפּוּחַ יְחַכֶּה לָכֶם
+Hit a tree three times to knock it down. Its apple restores one heart. The tree grows back after 24 hours.|הַכּוּ בָּעֵץ שָׁלוֹשׁ פְּעָמִים כְּדֵי לְהַפִּיל אוֹתוֹ. הַתַּפּוּחַ מַחֲזִיר לֵב אֶחָד. הָעֵץ צוֹמֵחַ מֵחָדָשׁ אַחֲרֵי 24 שָׁעוֹת.
+Durability|עֲמִידוּת
 Practice|אִמּוּן
 Unbreakable|לֹא נִשְׁבֶּרֶת
 Weapon found!|מְצָאתֶם נֶשֶׁק!
@@ -5114,23 +5119,26 @@ environmentMat.onBeforeCompile=shader=>{
 function bake(g,cast=false){
  g.updateWorldMatrix(true,true);
  const inv=g.matrixWorld.clone().invert(),mat=new T.Matrix4(),norm=new T.Matrix3(),v=new V();
- let xyz=[],colors=[],ns=[],ids=[],src=[];
+ let xyz=[],colors=[],ns=[],ids=[],src=[],trunks=[];
  g.traverse(m=>{
   if(!m.isMesh||!m.material.isMeshLambertMaterial||m.material.map||m.material.vertexColors)return;
   const a=m.geometry.attributes,idx=m.geometry.index,c=m.material.color,base=xyz.length/3;
+  const trunk=m.parent.trunk;
+  if(trunk&&trunk.base===undefined){trunk.base=base;trunk.first=ids.length;trunks.push(trunk)}
   mat.multiplyMatrices(inv,m.matrixWorld);norm.getNormalMatrix(mat);
   for(let i=0;i<a.position.count;i++){
    v.fromBufferAttribute(a.position,i).applyMatrix4(mat);xyz.push(v.x,v.y,v.z);
    v.fromBufferAttribute(a.normal,i).applyNormalMatrix(norm);ns.push(v.x,v.y,v.z);colors.push(c.r,c.g,c.b);
   }
   for(let i=0;i<(idx?idx.count:a.position.count);i++)ids.push(base+(idx?idx.getX(i):i));
+  if(trunk){trunk.limit=xyz.length/3;trunk.end=ids.length}
   src.push(m)
  });
  if(!src.length)return;
  src.forEach(m=>m.removeFromParent());
  const out=new T.BufferGeometry();
  for(const [k,list] of [['position',xyz],['normal',ns],['color',colors]])out.setAttribute(k,new T.Float32BufferAttribute(list,3));
- out.setIndex(ids);const outMesh=mesh(g,out,vertexMat,0,0,0);outMesh.castShadow=cast;return outMesh
+ out.setIndex(ids);const outMesh=mesh(g,out,vertexMat,0,0,0);outMesh.castShadow=cast;for(let t of trunks)t.batch=outMesh;return outMesh
 }
 function tex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);let t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t}
 let shadeMat;
@@ -5267,18 +5275,22 @@ function terrainTile(d){
   if(hypot(a-cacheX,b-cacheZ)<7||abs(z)<7||abs(a-cx)<5||abs(b)<3||abs(a)<24||(!Z&&abs(abs(b)-31)<4)||nearRail(x,z)||secretSites.some(o=>hypot(x-o.x,z-o.z)<9))continue;
   let h=range(3.9,10.3),w=h*.27;
   if(j%6===0){rock(g,dark,a,h*.23,b,w*1.6,h*.49,w*1.5);place(a,b,w*2.2,h*.71,w*2.2)}
-  else if(!k||k===1||k===7){
-   cyl(g,wood,a,h*.21,b,.21,.44,h*.48,6);
-   for(let t=0;t<3;t++)cyl(g,t%2?light:dark,a,(.4+t*.21)*h,b,.06,w*(1-.21*t),h*.51,6);
-   place(a,b,.74,h,.74)
+  else{
+   const trunk=group(g,a,0,b);
+   if(!k||k===1||k===7){
+   cyl(trunk,wood,0,h*.21,0,.21,.44,h*.48,6);
+   for(let t=0;t<3;t++)cyl(trunk,t%2?light:dark,0,(.4+t*.21)*h,0,.06,w*(1-.21*t),h*.51,6);
+   markTree(trunk,x,z,.74,h)
   }else if(k===2||k===4){
-   cyl(g,wood,a,h*.41,b,.26,.45,h*.82,7);
-   for(let l=0;l<6;l++){let ang=l*PI/3;let f=rock(g,l%2?0x2ba85e:0x7ad34d,a+cos(ang)*w*.72,h*.83,b+sin(ang)*w*.72,w,.42,.71);f.rotation.y=-ang}
-   place(a,b,.77,h,.77)
+   cyl(trunk,wood,0,h*.41,0,.26,.45,h*.82,7);
+   for(let l=0;l<6;l++){let ang=l*PI/3;let f=rock(trunk,l%2?0x2ba85e:0x7ad34d,cos(ang)*w*.72,h*.83,sin(ang)*w*.72,w,.42,.71);f.rotation.y=-ang}
+   markTree(trunk,x,z,.77,h)
   }else{
-   cyl(g,wood,a,h*.35,b,.29,.56,h*.69,7);
-   for(let t=0;t<3;t++)rock(g,t?dark:light,a+(t-1)*w*.69,h*(.64+.19*cos(t*3)),b,w,w,w);
-   place(a,b,.93,h,.93)
+   cyl(trunk,wood,0,h*.35,0,.29,.56,h*.69,7);
+   for(let t=0;t<3;t++)rock(trunk,t?dark:light,(t-1)*w*.69,h*(.64+.19*cos(t*3)),0,w,w,w);
+   markTree(trunk,x,z,.93,h)
+  }
+  shadows.push([a-h*.14,b-h*.13,max(2.1,h*.29+.62)])
   }
  }
  for(let j=0;j<250;j++){
@@ -6423,14 +6435,15 @@ function shootBow(){
   let d=dist(p,o),a=Math.atan2(o.x-p.x,o.z-p.z),score=d+4*(1-cos(a-p.dir));
   if(d<31&&score<rank){rank=score;best=o}
  }
+ if(!best)best=targetTree(p);
  if(best)p.dir=Math.atan2(best.x-p.x,best.z-p.z);
  p.aim=best;sound(0,.3,.8)
 }
 function loose(){
  let p=player,b=p.aim,speed=31,a=p.dir,y=p.y+1.54;
  if(b){
-  let travel=dist(p,b)/speed,lead=room?0:trailing(b,travel);
-  let x=b.x-p.x+lead*sin(b.g.rotation.y),z=b.z-p.z+lead*cos(b.g.rotation.y);
+  let travel=dist(p,b)/speed,lead=room||b.tree?0:trailing(b,travel);
+  let dir=b.tree?0:b.g.rotation.y,x=b.x-p.x+lead*sin(dir),z=b.z-p.z+lead*cos(dir);
   a=Math.atan2(x,z);p.dir=a
  }
  let d=b?dist(p,b):25,h=b?(room?b.y:b.type===2?1.99:1.25):y,t=max(.035,d/speed);
@@ -6452,7 +6465,8 @@ function arrowTick(dt){
   let o=arrows[i],step=dt*31; o.ttl-=dt;
   o.x+=sin(o.a)*step;o.z+=cos(o.a)*step;o.y+=o.vy*dt;o.vy-=9.8*dt;
   o.g.position.set(o.x,o.y,o.z);o.g.rotation.set(-Math.atan2(o.vy,31),o.a,0,'YXZ');
-  const blocked=o.y<0||solids.some(b=>abs(b.x-o.x)<b.w&&abs(b.z-o.z)<b.d&&b.h>o.y);
+  const blocked=o.y<0||solids.find(b=>abs(b.x-o.x)<b.w&&abs(b.z-o.z)<b.d&&b.h>o.y);
+  if(blocked?.tree)chop(blocked.tree,o.a);
   if(blocked)o.ttl=0;
   if(!blocked&&room&&room.stage!==3){
    for(let t of room.targets)if(!t.lit&&dist(t,o)<1.04&&abs(t.y-o.y)<1.17){
@@ -6489,11 +6503,13 @@ function attack(){
  const p=player,id=data.gear[0],reach=[3.25,4.1,17,6.4,5.25,14][id],power=strikePower(id,[1,3,2,2,2,4][id]);
  p.swingTime=p.atk=[.44,.86,.61,.49,.57,.43][id];sound(0,.74,range(.9,1.1));
  let targets=opponents().filter(f=>f.life&&dist(f,p)<reach+(f.boss?1:0)&&p.y<(id===2||id===5?14:3)).sort((a,b)=>dist(a,p)-dist(b,p));
- let f=targets[0];if(f)p.dir=Math.atan2(f.x-p.x,f.z-p.z);
+ let f=targets[0],oak=f?null:targetTree(p),aim=f||oak;
+ if(aim)p.dir=Math.atan2(aim.x-p.x,aim.z-p.z);
  if(id===2||id===5){
   fire(p.x,p.z,p.y+1.4,p.dir,false,f,power,reach+1,id===2?0x83edff:0x60ffa7);
  }
  useWeapon(id);
+ if(oak&&id!==2&&id!==5)chop(oak,p.dir);
  if(id===2)return;
  for(let f of targets){
   if(id===5&&dist(p,f)>3.35)continue;
@@ -6539,6 +6555,11 @@ function fight(dt){
  }
  advanceShots(dt)
 }
+function projectileTree(s){
+ let cell=solids.find(b=>abs(b.x-s.x)<b.w&&abs(b.z-s.z)<b.d&&b.h>s.y);
+ if(cell?.tree)chop(cell.tree,s.dir);
+ return !!cell
+}
 function advanceShots(dt){
  const p=player;
  for(let j=shots.length-1;j>=0;j--){
@@ -6546,6 +6567,7 @@ function advanceShots(dt){
   if(t?.life){s.dir=Math.atan2(t.x-s.x,t.z-s.z);s.y+=(1.44-s.y)*min(1,step/max(.001,dist(s,t)))}
   s.x+=step*sin(s.dir);s.z+=step*cos(s.dir);s.g.position.set(s.x,s.y,s.z);s.g.rotation.y=s.dir;s.g.rotation.z+=dt*10;s.range-=step;
   if(s.foe){if(s.range>0&&dist(p,s)<.94&&p.y<1.32){s.range=0;hurt(s.dir);if(!shots.length)return}}
+  else if(!room&&!s.target&&s.y>0&&s.y<3.1&&projectileTree(s)){s.range=0}
   else for(let f of opponents())if(f.life&&dist(f,s)<(f.boss?1.8:1.23)&&s.y<3.1){wound(f,s.dir,s.power,s.id);s.range=0;break}
   if(s.range<=0){s.g.removeFromParent();shots.splice(j,1)}
  }
@@ -7124,6 +7146,165 @@ function puzzles(){
  trail(1,32,20,30,5);trail(0,29,0,7,5);trail(0,7,0,-8,5);trail(0,-10,-11,-19,3);trail(0,-10,24,-23,6);trail(0,-15,0,-41,6);
  knight(0,-13);knight(-15,-33);knight(8,-32)
 }
+// Trees share one draw call with their district. Only a moving tree gets its own mesh.
+// The save key uses fixed map coordinates so a later change in draw order is harmless.
+const forest=[], movingTrees=new Set(), felled=new Set(), treeCells=new Map();
+const growDelay=24*60*60*1000;
+let appleArt,forestCheck=0;
+function markTree(root,x,z,w,h){
+ const key=x.toFixed(3)+','+z.toFixed(3),cell=Math.floor(x/8)+','+Math.floor(z/8);
+ const t={key,x,z,rootX:root.position.x,rootZ:root.position.z,tree:true,hits:0,down:false,age:0};
+ solid(x,z,w,w,h);t.block=solids.at(-1);t.block.tree=t;t.height=h;
+ if(!treeCells.has(cell))treeCells.set(cell,[]);
+ treeCells.get(cell).push(t);
+ root.trunk=t;forest.push(t)
+}
+function targetTree(p){
+ if(room||trip||p.y>2.7)return null;
+ let best=null,rank=Infinity,ix=Math.floor(p.x/8),iz=Math.floor(p.z/8);
+ for(let x=ix-1;x<=ix+1;x++)for(let z=iz-1;z<=iz+1;z++){
+  let cell=treeCells.get(x+','+z);if(!cell)continue;
+  for(let t of cell){
+   if(t.down)continue;
+   let d=dist(t,p);if(d>3.22)continue;
+   let score=d+.84*(1-cos(Math.atan2(t.x-p.x,t.z-p.z)-p.dir));
+   if(score<rank){rank=score;best=t}
+  }
+ }
+ return best
+}
+function setStanding(t,on){
+ let idx=t.batch.geometry.index;
+ if(on){
+  if(!t.faces)return;
+  idx.array.set(t.faces,t.first);t.faces=null
+ }else{
+  if(t.faces)return;
+  t.faces=idx.array.slice(t.first,t.end);idx.array.fill(t.base,t.first,t.end)
+ }
+ idx.addUpdateRange(t.first,t.end-t.first);idx.needsUpdate=true
+}
+function movingModel(t){
+ if(t.model)return;
+ setStanding(t,false);
+ let g=new T.BufferGeometry(),src=t.batch.geometry;
+ for(let k of ['position','normal','color']){
+  let a=src.attributes[k].array.slice(3*t.base,3*t.limit);
+  g.setAttribute(k,new T.Float32BufferAttribute(a,3))
+ }
+ g.setIndex(Array.from(t.faces,i=>i-t.base));g.translate(-t.rootX,0,-t.rootZ);
+ t.model=mesh(scene,g,environmentMat,t.x,0,t.z);
+ movingTrees.add(t)
+}
+function stopTree(t){
+ if(t.model){t.model.removeFromParent();t.model.geometry.dispose();t.model=null}
+ movingTrees.delete(t);
+ if(!t.down)setStanding(t,true)
+}
+function chop(t,a){
+ if(room||trip||!t||t.down)return;
+ t.hits++;t.age=0;t.axis=new V(cos(a),0,-sin(a));
+ movingModel(t);
+ burst(t.x,1.32,t.z,[0xffdb8f,0xc97841,0xffefbb],8);
+ sound(3,.56,1.08-.13*t.hits);
+ if(t.hits<3)data.trees[t.key]={hits:t.hits};
+ else{
+  data.trees[t.key]={backAt:Date.now()+growDelay,picked:false};
+  t.down=true;t.block.h=-1;felled.add(t);
+  if(t.batch.castShadow)renderer.shadowMap.needsUpdate=true
+ }
+ save()
+}
+function appleModel(){
+ if(!appleArt){
+  const g=new T.Group();
+  // Five gentle lobes, indented crown, stem, leaf, and two highlights.
+  surface(g,0xf22230,32,18,(u,v)=>{
+   let a=u*TAU,b=v*PI,r=.455*sin(b)**.76*(1+.14*cos(b))*(1+.045*cos(5*a));
+   return [r*cos(a),.47*cos(b)-.154*Math.exp(-b*b*6)+.06*Math.exp(-6*(PI-b)**2),r*sin(a)]
+  });
+  rod(g,0x71351c,[0,.27,0],[.105,.68,.025],.047,9);
+  let tip=orb(g,0x6bd833,-.12,.57,.01,.26,.101,.135,12);tip.rotation.z=-.43;
+  rod(g,0xc3f575,[.045,.51,.084],[-.286,.646,.09],.014);
+  orb(g,0xffdfc0,-.195,.212,.386,.079,.114,.038,10).rotation.z=-.49;
+  orb(g,0xfff9c3,-.286,.071,.346,.036);
+  bake(g);appleArt=g
+ }
+ return appleArt.clone()
+}
+function addFruit(t,pop){
+ if(t.fruit)return;
+ const g=t.fruit=appleModel();scene.add(g);g.position.set(t.x,1.24,t.z);
+ t.shade=blob(t.x,.006,t.z,.84);
+ t.halo=ring(scene,lemon,t.x,.085,t.z,.72,.035,24);t.halo.rotation.x=-PI/2;t.pop=pop?0:1
+}
+function clearFruit(t){
+ t.fruit?.removeFromParent();t.shade?.removeFromParent();t.halo?.removeFromParent();t.fruit=t.shade=t.halo=null
+}
+function restoreTree(t){
+ t.hits=0;t.down=false;t.block.h=t.height;
+ stopTree(t);clearFruit(t);felled.delete(t);
+ if(t.batch.castShadow)renderer.shadowMap.needsUpdate=true
+}
+function loadForest(){
+ const now=Date.now();forestCheck=0;
+ for(let t of forest){
+  if(t.hits||t.down)restoreTree(t);
+  const item=data.trees[t.key];if(!item)continue;
+  if(item.hits){t.hits=item.hits;continue}
+  if(!(item.backAt>now)){delete data.trees[t.key];continue}
+  t.down=true;t.hits=3;t.block.h=-1;setStanding(t,false);felled.add(t);
+  if(!item.picked)addFruit(t,false)
+ }
+ renderer.shadowMap.needsUpdate=true
+}
+function forestTick(dt){
+ for(let t of movingTrees){
+  let age=t.age+=dt;
+  if(!t.down){
+   if(age>=.32){stopTree(t);continue}
+   t.model.quaternion.setFromAxisAngle(t.axis,.103*sin(age*22)*(1-age/.32));continue
+  }
+  const u=min(1,age/.73),bounce=clamp((age-.73)/.24,0,1);
+  t.model.quaternion.setFromAxisAngle(t.axis,1.29*(.14*u+.86*u*u)-.115*sin(bounce*PI));
+  if(age>=.73&&!t.fruit){
+   addFruit(t,true);sound(3,.59,.54);
+   burst(t.x,1.22,t.z,[0xffd45c,0xfff4ae,0x6fdb44],14);
+   burst(t.x-2.65*t.axis.z,.9,t.z+2.65*t.axis.x,[leaf,0x88e44d,0xffc959],15)
+  }
+  if(age>.91)t.model.scale.setScalar(1-clamp((age-.91)/.4,0,1)**2);
+  if(age>=1.31)stopTree(t)
+ }
+ if(!felled.size)return;
+ let now=0;
+ if((forestCheck-=dt)<=0){forestCheck=.5;now=Date.now()}
+ for(let t of felled){
+  let item=data.trees[t.key],p=player,d=dist(t,p);
+  // A tree never regrows through a player standing on its roots.
+  if(now>=item.backAt&&d>t.block.w+1.04){
+   delete data.trees[t.key];restoreTree(t);save();continue
+  }
+  if(!t.fruit)continue;
+  const fruit=t.fruit;fruit.visible=t.shade.visible=t.halo.visible=d<53;
+  if(!fruit.visible)continue;
+  t.pop=min(1,t.pop+dt*1.45);
+  fruit.rotation.y=yaw+.36*sin(clock*2.5);fruit.rotation.z=.12*sin(clock*3);
+  fruit.position.y=1.24+.103*sin(clock*3.75)+1.05*sin(PI*t.pop);
+  fruit.scale.setScalar(.4+.75*min(1,t.pop*4));
+  if(!trip&&t.pop>=1&&d<1.39&&p.y<1.64&&p.hp<maxHP()){
+   p.hp++;item.picked=true;clearFruit(t);sound(2,.57,1.49);
+   burst(t.x,1.18,t.z,[0xff4158,white,0x9aff46],12);
+   updateUI();save();say('Apple! +1 heart',1.65)
+  }
+ }
+}
+function forestHint(){
+ if(player.y>2.7||room||trip)return '';
+ for(let t of felled)if(t.fruit&&dist(t,player)<4)return player.hp<maxHP()?'Walk to the apple for a heart':'Full hearts! The apple will wait';
+ let t=targetTree(player);
+ return t?tr('Hit the tree')+' · '+t.hits+'/3':''
+}
+
 function tree(x,z,s,magic){
  let g=group(land,x,0,z);g.scale.setScalar(s);
  cyl(g,magic?0x73466d:0x955433,0,1.6,0,.25,.48,3.4,8);
@@ -7134,7 +7315,7 @@ function tree(x,z,s,magic){
   rock(g,c[k%2],dx,3.5+rand()*.72,dz,1.9,1.8,1.79)
  }
  rock(g,c[1],0,5,0,2.45,2.03,2.4);rock(g,c[2],-.25,5.97,.27,1.7,1.4,1.8);
- if(abs(x)<46&&abs(z)<56)solid(x,z,.78*s,.78*s,5*s)
+ markTree(g,x,z,.78*s,5*s)
 }
 function mushroom(x,z,s){
  let g=group(land,x,0,z);g.scale.setScalar(s);
@@ -7678,7 +7859,7 @@ function switchTo(i){
 function initialize(){
  if(room)leaveHall(true);doorLock=0;clearArrows();clearDrops();
  resetTrip();checkLoadout();applyKit();
- spawn();player.hello=openingPreview?0:1.92;switchTo(data.hero);follow=null;manual=false;hintTime=5;
+ spawn();loadForest();player.hello=openingPreview?0:1.92;switchTo(data.hero);follow=null;manual=false;hintTime=5;
  for(let [i,c] of chests.entries()){
   c.open=data.opened.includes(i);c.lid.rotation.x=c.open?-1.44:0;c.star.visible=!c.open
  }
@@ -7964,11 +8145,13 @@ function view(dt){
  const ballDist=dist(p,goalBall);
  const scaling=platforms.some(o=>o.h>=.95&&abs(p.x-o.x)<o.w+3.2&&abs(p.z-o.z)<o.d+3.2);
  climb+=((scaling?1:0)-climb)*ease(4,dt);
- const closeDist=min(ballDist,...foes.filter(f=>f.life).map(f=>dist(f,p)));
+ let fruitDist=Infinity;
+ if(!trip)for(let t of felled)if(t.fruit||t.model)fruitDist=min(fruitDist,dist(t,p));
+ const closeDist=min(fruitDist,ballDist,...foes.filter(f=>f.life).map(f=>dist(f,p)));
  const active=closeDist<7;
  const amt=clamp((8-closeDist)/5,0,1);
  lift+=(amt-lift)*ease(4.3,dt);
- const angle=pitch+lift*max(0,(ballDist<7.9?.55:.77)-pitch)+climb*max(0,.55-pitch)*(1-lift);
+ const angle=pitch+lift*max(0,(fruitDist<5.6?.93:ballDist<7.9?.55:.77)-pitch)+climb*max(0,.55-pitch)*(1-lift);
  side+=((active?(camera.aspect<.9?1.04:1.55):0)-side)*ease(6,dt);
  const height=camY+2.53-lift*.52,aim=new V(p.x+side*cos(yaw),height,p.z-side*sin(yaw)),d=new V(sin(yaw)*cos(angle),sin(angle),cos(yaw)*cos(angle));
  let wish=(camera.aspect<.85?9.58:8.35)+max(lift,climb)*.96+(trip?6:ride?1.8:0);
@@ -8006,6 +8189,7 @@ function markerUI(dt){
  else if(!near&&follow?.kind==='train')info='Head to '+follow.name+' station';
  else if(!near&&zoneAt(p)&&platforms.some(o=>o.h>7&&dist(o,p)<14))info=skill(0)?'Jump again in midair for extra height':'Open a chest for double jump';
  hintTime-=dt;
+ if(!near&&!trip&&d>3)info=forestHint()||info;
  if(closestDoor())info='';area=tr(area);info=tr(info);if($('#place').textContent!==area)$('#place').textContent=area;
  $('#prompt').hidden=!info||messageTime>0;
  if($('#prompt').textContent!==info)$('#prompt').textContent=info;
@@ -8058,7 +8242,7 @@ function dialog(name){
  else if(name==='help'){
   const lines=touch?[['Move / Look','Stick / swipe'],['Jump / Glide','Tap / hold Jump'],['Fight / Dash','Hold Attack / tap Dash'],['Kick','Kick near the ball'],['Gear / Ride','Bag / bike buttons'],['Train','Board at a station']]:[['Move / Look','WASD / drag or Q & E'],['Jump / Glide','Space / hold Space'],['Attack / Dash','Hold J / Shift'],['Kick','K near the ball'],['Gear / Ride','G / B'],['Train','T to find or board'],['Map / Pause','M / Esc'],['View hero','H or portrait']];
   lines.push(['Door / Bow',touch?'Tap Enter / Bow':'F / R']);
-  html='<h2>How to play</h2><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Open a chest for double jump. Defeat an enemy for dash. Every 5 coins heal you. Chests give 5 coins and wins give 3. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Monsters sometimes drop weapons. Bosses always do. Tap Equip or find them in Gear. The bar shows uses left. When a weapon breaks, you use a spare or the school sword. You can buy replacements in Gear. Target practice is free.</p><p class="explain">Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p>'+primary('Got it',home?'resume':'pause')
+  html='<h2>How to play</h2><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Open a chest for double jump. Defeat an enemy for dash. Every 5 coins heal you. Chests give 5 coins and wins give 3. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Monsters sometimes drop weapons. Bosses always do. Tap Equip or find them in Gear. The bar shows uses left. When a weapon breaks, you use a spare or the school sword. You can buy replacements in Gear. Target practice is free.</p><p class="explain">Hit a tree three times to knock it down. Its apple restores one heart. The tree grows back after 24 hours.</p><p class="explain">Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p>'+primary('Got it',home?'resume':'pause')
  }else if(name==='map'){
   html=mapHTML();
  
@@ -8094,7 +8278,7 @@ $('#card').onclick=e=>{
  }
  else dialog(cmd)
 };
-function menuLabel(){$('#startText').textContent=tr(data.coins.length+data.opened.length+data.won.length+data.goals+data.ranges.length+data.gems.length+data.rides.length+data.bossWins.length||data.comet?'Continue':'Play now')}
+function menuLabel(){$('#startText').textContent=tr(data.coins.length+data.opened.length+data.won.length+data.goals+data.ranges.length+data.gems.length+data.rides.length+data.bossWins.length||data.comet||Object.keys(data.trees).length?'Continue':'Play now')}
 menuLabel();
 $('#help').onclick=()=>dialog('help');$('#pause').onclick=()=>dialog('pause');$('#world').onclick=$('#tasks').onclick=()=>dialog('map');
 $('#start').onclick=async()=>{
@@ -8166,7 +8350,7 @@ for(let [id,fn] of [['jump',()=>jumpQueue=.17],['attack',()=>{slicing=true;attac
  if(id==='attack')btn.onlostpointercapture=()=>slicing=false
 }
 function tick(dt){
- clock+=dt;tickDrops(dt);doorLock=max(0,doorLock-dt);if(room){insideStep(dt);return}turnWheels(dt);if(trip){driveTrain(dt);moveSparks(dt);return}walk(dt);fight(dt);arrowTick(dt);soccerTick(dt);collect(dt);moveSparks(dt)
+ clock+=dt;tickDrops(dt);doorLock=max(0,doorLock-dt);if(room){insideStep(dt);return}forestTick(dt);turnWheels(dt);if(trip){driveTrain(dt);moveSparks(dt);return}walk(dt);fight(dt);arrowTick(dt);soccerTick(dt);collect(dt);moveSparks(dt)
 }
 function frame(now){
  requestAnimationFrame(frame);
