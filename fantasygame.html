@@ -254,6 +254,37 @@ html[lang=he] #startText,html[lang=he] #board{direction:rtl}
 @media(max-height:400px) and (min-width:571px){
 #hud.inside #place{display:none}
 }
+/* Damage feedback and indoor stage strip */
+#lostHeart{position:absolute;left:62%;top:84%;display:flex;align-items:center;gap:3px;opacity:0;color:#ff405b;background:#431937ed;box-shadow:0 2px 5px #20091d60;border:2px solid #ffbeca;border-radius:1.2em;padding:.1em .48em;font:1.32em Lilita}
+#lostHeart b{color:#fff;font-weight:400}
+#lostHeart svg{width:1.2em;height:1.2em}
+#vitals.hit #lostHeart{animation:loss 1.08s ease-out}
+#vitals.hit #hp{animation:heartPop .6s ease-out}
+@keyframes loss{0%{opacity:0;transform:scale(.8)}13%,72%{opacity:1;transform:translateY(.23em)}100%{opacity:0;transform:translateY(.65em)}}
+@keyframes heartPop{18%{background:#b51d4b;box-shadow:0 0 15px #ff6475;transform:scale(1.1)}}
+#challenge{gap:.38em;padding:.4em .8em}
+#challenge svg{width:1.4em;height:1.4em}
+#challenge .stageNo{font-weight:400;color:#ffdc6c;font-size:.85em}
+#challenge .bossTrack{width:clamp(68px,12vw,155px);border-radius:10px;height:.69em;background:#1b142e;overflow:hidden}
+.bossTrack b{display:block;background:linear-gradient(#ff8c7d,#fa3558);height:100%;transition:width .16s}
+#challenge .bossName{font-size:.9em}
+#hud.inside #place{pointer-events:none}
+@media(max-width:690px){#challenge .stageNo:has(+ svg + .bossName){display:none}#challenge .bossTrack{width:66px}#challenge .bossName{font-size:.83em}}
+@media(max-width:570px){#hud.inside #door,#hud.inside #door:hover,#hud.inside #door:active{top:calc(var(--safe) + 98px);font-size:14px}}
+#upgrade{position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--safe) + 4em);padding:.34em .76em;border:2px solid #fff2ac;background:#122444ec;color:#ffe26f;border-radius:2em;display:flex;align-items:center;gap:.38em;font:1.18em Lilita;white-space:nowrap}
+#upgrade svg{width:1.44em;height:1.44em}
+#upgrade.show{animation:forgeIn .35s ease-out}
+@keyframes forgeIn{from{opacity:0;transform:translate(-50%,.5em) scale(.9)}}
+@media(max-width:570px){
+ #hud.inside #place,html[lang=he] #hud.inside #place{display:none}
+ #challenge{top:calc(var(--safe) + 4.15em);font-size:14px}
+ #upgrade{top:calc(var(--safe) + 7.4em);font-size:14px}
+}
+@media(max-height:520px) and (min-width:571px){
+ #upgrade{top:calc(var(--safe) + 3em)}
+ #challenge .bossName{font-size:.82em}
+}
+@media(prefers-reduced-motion:reduce){#vitals.hit #hp,#upgrade.show{animation:none}}
 </style>
 <!-- Noto Sans Hebrew subset, Copyright 2010, 2012–2020 Google Inc., 2015–2020 Google LLC.
 SIL Open Font License 1.1
@@ -642,7 +673,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div id="preferences"><button id="language" data-skip>עִבְרִית</button><button id="resetHome"><svg class="icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 9M3 3v7h7"/></svg>Reset</button></div><div class="tools"><button id="sound" class="round" aria-label="Turn sound off" data-i="sound"></button><button id="help" class="round" aria-label="How to play">?</button></div>
 </main>
 <section id="hud" hidden>
-<div id="vitals"><button id="mini" aria-label="View hero in 3D" title="View hero (H)"><i class="face"></i></button><div><div class="glass" id="hp"></div><div id="coins"><b></b><span>0</span></div></div></div>
+<div id="upgrade" role="status" hidden></div><div id="vitals"><div id="lostHeart" aria-hidden="true"><b>−1</b><span data-i="heart"></span></div><button id="mini" aria-label="View hero in 3D" title="View hero (H)"><i class="face"></i></button><div><div class="glass" id="hp"></div><div id="coins"><b></b><span>0</span></div></div></div>
 <button id="tasks" class="glass" aria-label="View quest map"><span data-i="chest"></span><span id="cCount"></span><i></i><span data-i="sword"></span><span id="eCount"></span><i></i><span data-i="ball"></span><span id="gCount"></span></button>
 <div id="challenge" class="glass" hidden></div><button id="door" class="primary" hidden></button><div id="place"></div>
 <div class="tools"><button id="world" class="round" aria-label="Map" data-i="map"></button><button id="pause" class="round" aria-label="Pause" data-i="pause"></button></div>
@@ -4501,12 +4532,36 @@ const pick=a=>a[Math.floor(rand()*a.length)], range=(a,b)=>a+(b-a)*rand();
 const touch=matchMedia('(pointer:coarse)').matches||navigator.maxTouchPoints>0;
 if(touch)$('#hud').classList.add('touch');
 const saveKey='recess.quest.v1', names=['Leo','Max'];
-function empty(){return {hero:0,opened:[],won:[],goals:0,coins:[],finished:false,mute:false,gear:[0,0,0,0],levels:[0,0,0,0],rides:[],master:false,ranges:[],gems:[]}}
+function empty(){return {hero:0,opened:[],won:[],goals:0,coins:[],finished:false,mute:false,gear:[0,0,0,0],levels:[0,0,0,0],rides:[],master:false,ranges:[],gems:[],bossWins:[],forge:[0,0,0,0,0,0,0]}}
 let data=empty(),canSave=true;
 try{Object.assign(data,JSON.parse(localStorage.getItem(saveKey))||{})}catch{canSave=false}
 function save(){try{localStorage.setItem(saveKey,JSON.stringify(data))}catch{canSave=false}}
 // Visible strings use one vocabulary across the menus, game, canvas and signs.
-const wordPairs=`Recess Quest|הַרְפַּתְקָה בַּהַפְסָקָה
+const wordPairs=`Star stairs|מַדְרְגוֹת הַכּוֹכָבִים
+Boss gate|שַׁעַר הַבּוֹס
+Team battle|קְרָב זוּגוֹת
+Jelly King|מֶלֶךְ הַגֵּ'לִי
+Iron Giant|עֲנַק הַבַּרְזֶל
+Night Wing|כְּנַף הַלַּיְלָה
+Flame Wizard|קוֹסֵם הָאֵשׁ
+Walk through the glowing gate straight ahead|לְכוּ יָשָׁר דֶּרֶךְ הַשַּׁעַר הַזּוֹהֵר
+Climb the stairs and collect all 3 stars|עֲלוּ בַּמַּדְרֵגוֹת וְאִסְפוּ שְׁלוֹשָׁה כּוֹכָבִים
+Walk through the gate at the top|עִבְרוּ בַּשַּׁעַר שֶׁבְּרֹאשׁ הַמַּדְרֵגוֹת
+Jump out of the red circle!|קִפְצוּ מִחוּץ לַמַּעְגָּל הָאָדֹם!
+Dodge the fireballs!|הִתְחַמְּקוּ מִכַּדּוּרֵי הָאֵשׁ!
+Hold Attack to help your friend|הַחֲזִיקוּ אֶת כַּפְתּוֹר הַתְּקִיפָה כְּדֵי לַעֲזֹר לַחָבֵר
+Hold J to help your friend|לַחֲצוּ בִּרְצִיפוּת עַל ח כְּדֵי לַעֲזֹר לַחָבֵר
+One more hit!|עוֹד מַכָּה אַחַת!
+Team victory!|נִצַּחְתֶּם בְּיַחַד!
+25 coins|25 מַטְבְּעוֹת
+Full hearts!|כָּל הַלְּבָבוֹת הִתְמַלְּאוּ!
+Rematch won!|נִצַּחְתֶּם שׁוּב!
+Boss gate open!|שַׁעַר הַבּוֹס נִפְתַּח!
+Try again together!|נַסּוּ שׁוּב בְּיַחַד!
+To the next building!|קָדִימָה לַבִּנְיָן הַבָּא!
+Bosses|בּוֹסִים
+Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.|כָּל נִצָּחוֹן מְחַזֵּק אֶת הַנֶּשֶׁק שֶׁבּוֹ הִשְׁתַּמַּשְׁתֶּם. עִבְרוּ בַּשַּׁעַר הַזּוֹהֵר, אִסְפוּ שְׁלוֹשָׁה כּוֹכָבִים בַּמַּדְרֵגוֹת וְהִלָּחֲמוּ בְּיַחַד. הַנִּצָּחוֹן הָרִאשׁוֹן בְּכָל בִּנְיָן מַעֲנִיק 25 מַטְבְּעוֹת וְשָׁלוֹשׁ דַּרְגוֹת לַנֶּשֶׁק.
+Recess Quest|הַרְפַּתְקָה בַּהַפְסָקָה
 CHOOSE YOUR HERO|בִּחֲרוּ גִּבּוֹר
 Leo|לֵאוֹ
 Max|מַקְס
@@ -5355,7 +5410,7 @@ function useStation(){if(room)return;if(trip)arrive();else if(stationNear())dial
 
 const foeNames=['Jelly','Golem','Cave bat','Seed mage'];
 const shots=[];
-function monster(x,z,type,elite,d){
+function monster(x,z,type,elite,d,list=foes){
  const g=group(scene,x,0,z),body=group(g),arm=group(body,0,1,0),suit=group(body);
  const c=[0x75d827,0x586887,0x7b42bf,0xee772b][type],glow=elite?gold:0x5cfbfc;
  if(type===0){
@@ -5398,30 +5453,63 @@ function monster(x,z,type,elite,d){
  let hp=group(g,0,(type===2?3.6:type===3?3.37:2.7)+(elite?1:0),0);
  box(hp,ink,0,0,0,2.04,.227,.06);let bar=box(hp,elite?gold:red,0,0,.04,1.94,.129,.05);
  let warn=mesh(scene,geo('warning',()=>new T.RingGeometry(.92,1,36)),plain(0xff4739,{side:T.DoubleSide}),x,.09,z);warn.rotation.x=-PI/2;
- foes.push({g,body,arm,x,z,ox:x,oz:z,maxHp:life,life,hp,bar,warn,type,elite,shadow:blob(x,0,z,1.25),name:(elite?'Royal ':'')+foeNames[type]+' • '+d.name})
+ list.push({g,body,arm,x,z,ox:x,oz:z,maxHp:life,life,hp,bar,warn,type,elite,shadow:blob(x,0,z,1.25),name:(elite?'Royal ':'')+foeNames[type]+' • '+d.name})
 }
 function clearShots(){for(let s of shots)s.g.removeFromParent();shots.length=0}
 function fire(x,z,y,dir,foe,target,power,range,c){
  let g=group(scene,x,y,z);
  let core=rock(g,c,0,0,0,.243,.243,.41);orb(g,white,0,0,.17,.166,.166,.26,7);
  let halo=ring(g,c,0,0,0,.37,.04,9);halo.rotation.x=.36;g.rotation.y=dir;
- shots.push({g,x,z,y,dir,foe,target,power,range,c,speed:foe?9:26})
+ shots.push({g,x,z,y,dir,foe,target,power,range,c,id:data.gear[0],speed:foe?9:26})
 }
-function wound(f,a,n){
+// The reward is credited on defeat, even if the player leaves before the crystal lands.
+const drops=[];
+let upgradeTime=0;
+function strikePower(id,base){return base+data.levels[1]+Math.sqrt(data.forge[id])}
+function weaponDrop(x,z,id,ranks){
+ data.forge[id]+=ranks;
+ let g=group(scene,x,1.15,z),bright=ranks>1?0xffd657:0x57f3fa;
+ let crystal=mesh(g,geo('crystal',()=>new T.OctahedronGeometry(1)),bright,0,0,0);
+ crystal.scale.set(.38,.68,.38);ring(g,lemon,0,0,0,.74,.065,16);
+ for(let s of [-1,1])box(g,white,0,.04,.43,s===1?.42:.11,s===1?.11:.42,.06);
+ if(ranks>1)g.scale.setScalar(1.5);
+ drops.push({g,x,z,age:0});
+ const ui=$('#upgrade');ui.hidden=false;ui.classList.remove('show');
+ ui.innerHTML=icon(id===6?'bow':'sword')+'<span dir="auto">'+tr(gearList[0][id][0])+'</span><b>+'+ranks+'</b>';
+ void ui.offsetWidth;ui.classList.add('show');upgradeTime=ranks>1?4:2.3
+}
+function clearDrops(){
+ for(let d of drops)d.g.removeFromParent();
+ drops.length=0;upgradeTime=0;$('#upgrade').hidden=true
+}
+function tickDrops(dt){
+ if(upgradeTime>0&&(upgradeTime-=dt)<=0)$('#upgrade').hidden=true;
+ for(let i=drops.length-1;i>=0;i--){
+  let d=drops[i],t=d.age+=dt,u=clamp((t-.65)/.58,0,1),v=u*u*(3-2*u);
+  d.g.rotation.y=t*5;
+  d.g.position.set(d.x+(player.x-d.x)*v,1.2+1.25*sin(min(1,t/.64)*PI)+v*player.y+sin(v*PI),d.z+(player.z-d.z)*v);
+  if(u===1){d.g.removeFromParent();drops.splice(i,1);burst(player.x,player.y+1.3,player.z,[lemon,0x7fffff],9);sound(2,.37,1.59)}
+ }
+}
+function wound(f,a,n,id=data.gear[0]){
+ if(f.boss){hitBoss(f,n,id);return}
  if(!f.life)return;
  f.life=max(0,f.life-n);f.stun=.25;f.wind=0;f.cool=.78;
  f.x=clamp(f.x+.44*sin(a),f.ox-8,f.ox+8);f.z=clamp(f.z+.44*cos(a),f.oz-8,f.oz+8);
  burst(f.x,1.42,f.z,[lemon,0xfffcef,0xff9ad2],8);sound(3,.65,1.15);
  if(!f.life){
   f.g.visible=f.shadow.visible=f.warn.visible=false;burst(f.x,1.23,f.z,[plum,0xd1a6ff,lemon],24);
-  data.won.push(foes.indexOf(f));sound(2,.72);progress((f.type===undefined?'Knight':foeNames[f.type])+' defeated!  +3 coins')
+  weaponDrop(f.x,f.z,id,1);data.won.push(foes.indexOf(f));sound(2,.72);progress((f.type===undefined?'Knight':foeNames[f.type])+' defeated!  +3 coins')
  }
 }
 function hurt(a){
  let p=player;if(p.hurt||p.dash>0)return;
+ const vitals=$('#vitals');
+ vitals.classList.remove('hit');void vitals.offsetWidth;vitals.classList.add('hit');
  p.hurt=1.38;p.hp--;p.vx+=sin(a)*9;p.vz+=cos(a)*9;sound(3,.8,.8);updateUI();burst(p.x,1.42,p.z,[red,0xffafb4],8);
  if(!p.hp){
   if(skill(4)&&!p.revived){p.hp=maxHP();p.revived=true;updateUI();say('Phoenix • Hearts restored!');return}
+  if(room?.stage===3){restartDuel();return}
   let dest=stops.slice().sort((a,b)=>dist(a,p)-dist(b,p))[0];
   setRide(0);if(zoneAt(p))spawn(dest.x,dest.z);else spawn(0,8);
   clearShots();updateUI();say('Back to safety with full hearts!',2.45)
@@ -5468,7 +5556,7 @@ function visit(){
  if(mode!=='play'||trip)return;
  if(room){leaveHall();return}
  let d=closestDoor();if(!d)return;
- setRide(0);clearShots();clearArrows();clearKeys();
+ setRide(0);clearShots();clearArrows();clearKeys();clearDrops();
  outside={scene,solids,platforms,player,particles,yaw,pitch,door:d};
  if(!halls.has(d.type))halls.set(d.type,createHall(d.type));
  room=halls.get(d.type);scene=room.scene;solids=room.solids;platforms=room.platforms;particles=[];
@@ -5484,7 +5572,8 @@ function visit(){
 }
 function leaveHall(silent=false){
  if(!room)return;
- clearKeys();clearShots();clearArrows();
+ clearKeys();clearShots();clearArrows();clearDrops();
+ heroes[1-data.hero].g.visible=false;
  for(let p of particles)p.g.removeFromParent();
  let {door:d}=outside,health=player.hp;
  ({scene,solids,platforms,player,particles}=outside);
@@ -5502,10 +5591,19 @@ function labelHall(){
  if(!room)return;
  let n=room.targets.filter(t=>t.lit).length,d=outside.door;
  $('#challenge').innerHTML=icon('target')+'<span>'+n+'/3</span><i></i>'+icon('gem')+'<span>'+(data.gems.includes(d.id)?1:0)+'/1</span>';
- $('#challenge').ariaLabel=tr('Indoor challenge');
+ const badge=$('#challenge');
+ if(room.stage===2)badge.innerHTML=icon('secret')+'<span>'+room.stars.filter(o=>o.taken).length+'/3</span>';
+ if(room.stage===3){
+  let b=room.enemies[0];
+  badge.innerHTML=icon('crown')+'<span class="bossName">'+tr(b.title)+'</span><div class="bossTrack"><b></b></div>';
+  bossBar(b)
+ }
+ badge.insertAdjacentHTML('afterbegin','<bdi class="stageNo">'+room.stage+'/3</bdi>');
+ badge.ariaLabel=tr('Indoor challenge');
+
  $('#equipBow span').innerHTML=icon(data.gear[0]===6?'sword':'bow');
  $('#equipBow').lastChild.textContent=tr(data.gear[0]===6?'Sword':'Bow');
- $('#place').textContent=tr(d.name)
+ $('#place').textContent=tr(d.name)+(data.bossWins.includes(d.id)?' ✓':'')
 }
 function doorUI(){
  const el=$('#door'),d=closestDoor();
@@ -5516,14 +5614,25 @@ function doorUI(){
 }
 function insideUI(dt){
  doorUI();$('#dash').hidden=!skill(1);$('#dash').classList.toggle('rest',player.reload>0);
- let d=outside.door,done=room.targets.every(t=>t.lit);
- let hint=!done?(data.gear[0]===6?(touch?'Hold Shoot to hit the targets':'Hold J to hit the targets'):(touch?'Tap Bow to equip it':'Press R for the bow')):room.gem.visible?'Climb the steps for the gem':'Practice complete!';
- if(player.z>11)hint='Use Exit to return outside';
+ let hint='Walk through the glowing gate straight ahead';
+ if(room.stage===1){
+  if(player.z>11)hint='Use Exit to return outside';
+  else if(data.gear[0]===6&&!room.targets.every(t=>t.lit))hint=touch?'Hold Shoot to hit the targets':'Hold J to hit the targets';
+  else if(player.x>5&&room.gem.visible)hint='Climb the steps for the gem'
+ }else if(room.stage===2)hint=room.stars.every(o=>o.taken)?'Walk through the gate at the top':'Climb the stairs and collect all 3 stars';
+ else{
+  let b=room.enemies[0];
+  hint=!b.life?'Use Exit to return outside':b.wind>0?(b.spell?'Dodge the fireballs!':'Jump out of the red circle!'):b.life<=1?'One more hit!':touch?'Hold Attack to help your friend':'Hold J to help your friend'
+ }
  $('#prompt').hidden=messageTime>0;$('#prompt').textContent=tr(hint);
  if(messageTime>0){messageTime-=dt;if(messageTime<=0)$('#message').style.opacity=0}
 }
 function insideStep(dt){
  player.reload=max(0,(player.reload||0)-dt);walk(dt);arrowTick(dt);moveSparks(dt);
+ if(room.stage===3){duelTick(dt);return}
+ pulseGate(room.portal);
+ if(room.stage===2){stairTick(dt);return}
+ if(abs(player.x)<1.97&&abs(player.z+7.97)<1.24&&player.y<2.6){nextChamber(2);return}
  for(let t of room.targets){
   t.flash=max(0,t.flash-dt);
   t.g.rotation.y=t.lit?PI*2*(1-t.flash/.5):.13*sin(clock*2+t.x)
@@ -5538,20 +5647,351 @@ function insideStep(dt){
 function hallView(dt){
  const p=player;
  camY+=(p.y-camY)*ease(9,dt);
- let a=pitch+(p.y>.42?.17:0),r=innerWidth<innerHeight?8.55:7.65;
+ if(room.stage===3){arenaView(dt);return}
+ let a=pitch+(room.stage===2?.09:p.y>.42?.17:0),r=room.stage===2?10.7:innerWidth<innerHeight?8.55:7.65;
  let aim=new V(p.x,camY+2.07,p.z),at=new V(sin(yaw)*cos(a),sin(a),cos(yaw)*cos(a));
  camera.position.copy(aim).addScaledVector(at,r);camera.lookAt(aim);camera.updateMatrixWorld();
  focus.copy(puppet.g.position);focus.y+=1.2;focus.applyMatrix4(camera.matrixWorldInverse);
- for(let wall of room.walls)wall.visible=wall.userData.side==='rear'?camera.position.z<13.55:wall.userData.side==='front'?camera.position.z>-13.55:wall.userData.side==='right'?camera.position.x<12.5:camera.position.x>-12.5;
+ for(let wall of room.walls)wall.visible=room.stage===2?wall.position.dot(camera.position)<wall.position.lengthSq()-wall.position.length():wall.userData.side==='rear'?camera.position.z<13.55:wall.userData.side==='front'?camera.position.z>-13.55:wall.userData.side==='right'?camera.position.x<12.5:camera.position.x>-12.5;
  if(room.rotor)room.rotor.rotation.z=clock*.66
 }
+// The gilded portals link three full-size rooms. Geometry is shared by theme,
+// but attempts and first-win rewards belong to the entrance, never the theme.
+function chevron(g,x,y,z){
+ for(let s of [-1,1])rod(g,lemon,[x+s*.76,y,z+.38],[x,y,z-.08],.105)
+}
+function makePortal(x,y,z,title,tone){
+ const root=group(scene,x,y,z),frame=group(root),halo=group(root,0,2.17,.21);
+ for(let s of [-1,1]){
+  box(frame,ink,s*2.42,1.75,0,.63,3.5,.88,.12);
+  for(let h of [.3,3.03])box(frame,gold,s*2.42,h,0,.84,.42,1,.09);
+  orb(frame,lemon,s*2.42,3.54,0,.32)
+ }
+ box(frame,ink,0,2,-.18,4.6,4.04,.28);
+ box(frame,tone,0,2,.013,4.37,3.97,.13);
+ box(frame,gold,0,4.73,0,5.23,1.13,.52,.1);
+ board(frame,0,4.73,.275,5.04,.98,title,'#fff8bf','#172e57',122);
+ const light=plain(0x6bfff7);
+ ring(halo,light,0,0,0,2,.084,48);ring(halo,gold,0,0,0,1.79,.042,48);
+ for(let i=0;i<8;i++){
+  const a=i*PI/4;
+  box(halo,light,1.8*sin(a),1.8*cos(a),0,.26,.26,.26).rotation.z=PI/4
+ }
+ for(let j of [-1,.02])for(let s of [-1,1])rod(frame,lemon,[s*.7,2+j,.21],[0,2.54+j,.21],.13);
+ let threshold=ring(frame,light,0,.08,.32,1.78,.064,36);threshold.rotation.x=PI/2;
+ bake(frame).material=environmentMat;
+ return {root,halo,light}
+}
+function pulseGate(gate){
+ gate.halo.rotation.z=clock*.68;
+ gate.halo.scale.setScalar(.97+.03*cos(clock*3))
+}
+function nextChamber(stage){
+ let d=outside.door,key=d.type+':'+stage,hp=player.hp,revived=player.revived;
+ clearArrows();clearShots();if(stage===3)clearKeys();clearDrops();
+ for(let p of particles)p.g.removeFromParent();
+ particles=[];
+ if(!halls.has(key))halls.set(key,buildChamber(d.type,stage));
+ room=halls.get(key);scene=room.scene;solids=room.solids;platforms=room.platforms;
+ for(let h of [...heroes,shadow,swing])scene.add(h.g||h);
+ spawn(0,stage===2?15:8);player.hp=hp;player.revived=revived;player.hello=0;
+ doorLock=.4;pitch=.21;messageTime=0;$('#message').style.opacity=0;
+ if(stage===2){
+  room.open=false;room.portal.light.color.set(0xff704c);
+  for(let star of room.stars){star.taken=false;star.g.visible=true}
+ }else{
+  beginDuel();say(tr(names[1-data.hero])+(he?' מִצְטָרֵף לַקְּרָב!':' joins the fight!'),1.8)
+ }
+ sound(2,.55,stage===2?1.3:.8);labelHall();updateUI()
+}
+function buildChamber(type,stage){
+ const prev={scene,solids,platforms};
+ scene=new T.Scene();solids=[];platforms=[];
+ const stairs=stage===2,w=stairs?16:18,d=stairs?20:18;
+ const obj={stage,scene,solids,platforms,targets:[],walls:[],stars:[],enemies:[],boundX:w-.95,boundZ:d-.95};
+ let [wall,tone,deep,pop]=type===0?[0xf6cf8f,0x068480,0x214774,0xffab38]:type===1?[0xc5bce7,0x65269a,0x363779,0xffbe38]:themes[type-2];
+ const g=group(scene),nightsky=0x1c284e;
+ scene.background=new T.Color(stairs?wall:deep);
+ scene.add(new T.HemisphereLight(0xfffaff,0xc6cdff,1.9));add(scene,new T.DirectionalLight(0xffedcc,1.85),6,14,9);
+ box(g,nightsky,0,-.47,0,2*w,.8,2*d);
+ for(let x=-w;x<w;x+=2)for(let z=-d;z<d;z+=2)box(g,((x+z)/2)%2?deep:0x435986,x+1,-.11,z+1,1.993,.22,1.993);
+ const h=stairs?19:12;
+ for(let [name,x,z,rot,half] of [['front',0,-d,0,w],['left',-w,0,PI/2,d],['right',w,0,-PI/2,d],['rear',0,d,PI,w]]){
+  let m=group(scene,x,0,z);m.rotation.y=rot;m.userData.side=name;obj.walls.push(m);
+  box(m,deep,0,h/2,-.37,half*2,h,.75);
+  for(let y of [.6,1.1,h-1,h-.6])box(m,y%1===0?gold:wall,0,y,0,half*2,.17,.3);
+  for(let i=-half+3;i<half;i+=6){
+   box(m,nightsky,i,h*.52,0,4.65,h*.69,.45);
+   box(m,tone,i,h*.52,.25,3.89,h*.66,.1);
+   for(let s of [-1,1]){
+    box(m,wall,i+s*2.44,h/2,.27,.6,h,.78);
+    for(let y of [1.3,h-1.1])box(m,gold,i+s*2.44,y,.27,.87,.42,1)
+   }
+   let y=h*.56;
+   box(m,gold,i,y,.42,2.1,2.1,.13).rotation.z=PI/4;
+   box(m,deep,i,y,.53,1.65,1.65,.13).rotation.z=PI/4;
+   box(m,pop,i,y,.63,1,1,.13).rotation.z=PI/4;
+   for(let s of [-1,1])rod(m,gold,[i+s*1.82,y-1.2,.35],[i,y-2.9,.35],.084);
+   for(let j=0;j<3;j++)box(m,lemon,i,y+2.2+j*.48,.39,.21,.21,.22).rotation.z=PI/4
+  }
+  bake(m).material=environmentMat
+ }
+ if(stairs){
+  box(g,tone,0,.03,15,7,.05,10);
+  for(let s of [-1,1])for(let z=-16;z<=16;z+=8){
+   let x=s*11.5,height=3+(16-z)*.21;
+   cyl(g,nightsky,x,height/2,z,1.24,1.69,height,8);
+   cyl(g,gold,x,height,z,1.66,1.4,.34,8);
+   for(let i=-1;i<=1;i++){
+    let crystal=mesh(g,geo('crystal',()=>new T.OctahedronGeometry(1)),i?pop:wall,x+i*.86,height+1.52,z);
+    crystal.scale.set(.62,i?1.44:2.33,.69);crystal.rotation.z=-i*.45
+   }
+  }
+  // Railings guide young players onto the next flight.
+  for(let sign of [-1,1]){
+   const x=sign*4.28;
+   solid(x,-3.42,.38,27,12);
+   for(let i=0;i<3;i++){
+    let base=i*2.28,top=10-i*9;
+    rod(g,gold,[x,base+1.23,top],[x,base+3.51,top-6],.115);
+    rod(g,gold,[x,base+3.51,top-6],[x,base+3.51,top-9],.115);
+    for(let k of [0,2,4,6]){
+     let y=base+k*.38,z=top-k;
+     cyl(g,deep,x,y+.65,z,.12,.12,1.3,8);orb(g,lemon,x,y+1.23,z,.175)
+    }
+   }
+  }
+  // Three flights with flat landings. Each rise is within the walker's step height.
+  for(let flight=0;flight<3;flight++){
+   let top=10-flight*9;
+   for(let j=0;j<6;j++){
+    let y=(flight*6+j+1)*.38,z=top-j-.5;
+    box(g,wall,0,y/2,z,9,y,1);box(g,tone,0,y+.006,z,6.9,.022,.99);
+    for(let s of [-1,1])box(g,gold,s*3.28,y+.026,z,.13,.025,1);
+    if(j%3===1)chevron(g,0,y+.062,z)
+   }
+   let y=(flight+1)*2.28,z=top-7.5;
+   box(g,wall,0,y/2,z,10,y,3);box(g,tone,0,y+.01,z,6.9,.025,3);
+   for(let s of [-1,1]){
+    box(g,deep,s*4.22,y+.82,z,.65,1.7,.72,.09);
+    box(g,gold,s*4.22,y+1.6,z,.81,.29,.83);orb(g,lemon,s*4.22,y+2,z,.34)
+   }
+   // Keep the last star on the landing before the gate.
+   let at=flight===2?z+1:z,star=group(scene,0,y+1.62,at);
+   let outline=new T.Shape();
+   for(let i=0;i<10;i++){
+    let a=i*PI/5,r=i%2?.51:1.04;outline[i?'lineTo':'moveTo'](r*sin(a),r*cos(a))
+   }
+   outline.closePath();
+   mesh(star,geo('starShape',()=>new T.ExtrudeGeometry(outline,{depth:.2,bevelThickness:.08,bevelSize:.08,bevelSegments:2})),gold,0,0,0);
+   ring(star,lemon,0,0,.09,1.34,.057,36);
+   for(let s of [-1,1])orb(star,ink,.21*s,.11,.29,.075,.16,.045);
+   obj.stars.push({g:star,x:0,y,z:at});
+  }
+  plat(0,-18.5,10,3,6.84);box(g,wall,0,3.42,-18.5,10,6.84,3);
+  solid(0,-18.68,10,2.64,18);
+  // The walkable surfaces follow the visible risers and landings.
+  for(let i=0;i<3;i++){
+   for(let j=0;j<6;j++)plat(0,9.5-i*9-j,9,1,(i*6+j+1)*.38);
+   plat(0,2.5-i*9,10,3,(i+1)*2.28)
+  }
+  obj.portal=makePortal(0,6.84,-17.36,'Boss gate',tone);
+  for(let z of [11.5,13.5])chevron(g,0,.106,z)
+ }else{
+  cyl(g,nightsky,0,.012,0,15.4,15.4,.03,64);
+  cyl(g,deep,0,.035,0,13.82,13.82,.03,64);
+  for(let r of [5,5.35,13.6,14,15.3])ring(g,r===5||r===14?gold:wall,0,.061,0,r,.052,64).rotation.x=PI/2;
+  for(let j=0;j<16;j++){
+   let m=group(g);m.rotation.y=j*PI/8;
+   box(m,j%2?pop:gold,0,.063,14.67,.56,.035,.56).rotation.y=PI/4;
+   box(m,tone,0,.056,9.48,.092,.025,7.96)
+  }
+  let species=[0,1,1,2,3,0,2,0,3,3][type];
+  monster(0,-5,species,true,{id:0,name:''},obj.enemies);
+  let b=obj.enemies[0];b.boss=true;b.title=['Jelly King','Iron Giant','Night Wing','Flame Wizard'][species];b.y=2.4;
+  b.g.scale.setScalar([2.33,2.02,1.84,1.73][species]);
+  b.hp.visible=false;b.shadow.scale.set(5.8,5.8,1);
+  b.zone=mesh(scene,geo('bossZone',()=>new T.CircleGeometry(1,48)),plain(0xff2928,{transparent:true,opacity:.32,depthWrite:false,side:T.DoubleSide}),0,.14,0);
+  b.zone.rotation.x=-PI/2;
+  obj.buddyShadow=blob(0,.08,0,.91);
+  obj.buddyRing=ring(scene,plain(0x74fff2),0,.16,0,.92,.059,24);obj.buddyRing.rotation.x=PI/2;
+  obj.slash=mesh(scene,geo('buddySlash',()=>new T.RingGeometry(1.3,2.8,26,1,.1,2.45)),plain(0x7dfcf9,{side:T.DoubleSide,transparent:true}),0,1,0);
+  obj.slash.visible=false;
+  obj.medal=group(scene,0,1.8,0);obj.medal.visible=false;
+  let cup=obj.medal;
+  cyl(cup,gold,0,.45,0,1.08,.36,1.25,12);cyl(cup,gold,0,-.58,0,.21,.25,1,10);
+  cyl(cup,ink,0,-1.08,0,.66,.8,.4,10);ring(cup,lemon,0,1.06,0,1.05,.114).rotation.x=PI/2;
+  for(let s of [-1,1])ring(cup,gold,s*.92,.56,0,.47,.099);
+  box(cup,red,0,.55,.83,.53,.53,.18).rotation.z=PI/4;
+  bake(cup)
+ }
+ bake(g).material=environmentMat;
+ ({scene,solids,platforms}=prev);
+ return obj
+}
+function stairTick(dt){
+ let all=true;
+ for(let star of room.stars){
+  if(star.taken)continue;
+  star.g.rotation.y=.53*sin(clock*3);star.g.position.y=star.y+1.66+.19*sin(clock*4+star.z);
+  if(dist(star,player)<2.05&&abs(player.y-star.y)<2.6){
+   star.taken=true;star.g.visible=false;
+   burst(star.x,star.y+1.72,star.z,[gold,lemon,white],22);sound(2,.62,1+star.y*.098);labelHall()
+  }else all=false
+ }
+ if(all){
+  if(!room.open){sound(2,.94,1.42);say('Boss gate open!',1);room.open=true}
+  room.portal.light.color.set(0x64ffdb);
+  if(player.y>6.1&&abs(player.x)<2&&player.z< -16.23){nextChamber(3);return}
+ }
+}
+// The arena has a separate enemy list so the 99 outdoor victories stay intact.
+function bossBar(b){
+ const fill=$('#challenge .bossTrack b');
+ if(fill)fill.style.width=(100*b.life/b.maxHp)+'%'
+}
+function beginDuel(){
+ const b=room.enemies[0],d=outside.door;
+ const hp=16+Math.floor(d.id/3)*2+(d.type===1?8:0);
+ Object.assign(b,{x:0,z:-5,life:hp,maxHp:hp,cool:1.65,wind:0,stun:0,spell:false,turn:0,flash:0});
+ b.g.position.set(0,0,-5);b.g.visible=b.shadow.visible=true;b.g.rotation.y=0;
+ b.warn.visible=b.zone.visible=room.medal.visible=room.slash.visible=false;
+ room.buddy={x:2.8,z:9,step:0,cool:.4,swing:0,speed:0,dir:PI};
+ room.buddyRing.visible=room.buddyShadow.visible=true;
+ room.aim=new V(0,1.5,3);
+ poseFriend();burst(2.8,1.25,9,[white,lemon,0x72fff2],20)
+}
+function restartDuel(){
+ clearKeys();clearShots();clearArrows();spawn(0,8);player.hello=0;player.hurt=1;
+ player.revived=true;beginDuel();labelHall();updateUI();say('Try again together!',2)
+}
+function hitBoss(b,power,id){
+ if(!b.life)return;
+ b.life=max(0,b.life-power);b.flash=.18;
+ burst(b.x,2.2,b.z,[lemon,white,0x93fdff],9);sound(3,.67,1.03);bossBar(b);
+ if(b.life)return;
+ b.g.visible=b.shadow.visible=b.warn.visible=b.zone.visible=false;
+ b.wind=0;room.slash.visible=false;room.medal.visible=true;
+ room.medal.position.set(b.x,1.85,b.z);
+ for(let s of shots)if(s.foe)s.range=0;
+ burst(b.x,2.75,b.z,[gold,lemon,0x38fff6,0xff6999],56);
+ player.hp=maxHP();sound(2,.88,1.24);
+ const doorId=outside.door.id,fresh=!data.bossWins.includes(doorId);
+ if(fresh){
+  data.bossWins.push(doorId);weaponDrop(b.x,b.z,id,3)
+ }
+ save();updateUI();labelHall();
+ say(fresh?'Team victory! • 25 coins • Full hearts!':'Rematch won! • Full hearts!',3.65)
+}
+function allyStep(dt,b){
+ const a=room.buddy,active=b.life>0;
+ // Run to the boss's flank. When a slam is coming, retreat outside its ring.
+ let face=Math.atan2(player.x-b.x,player.z-b.z),angle=face+1.26;
+ let flee=b.wind>0&&!b.spell;
+ let reach=flee?6.45:2.65;
+ let x=active?b.x+reach*sin(angle):player.x+2.36*cos(yaw);
+ let z=active?b.z+reach*cos(angle):player.z-2.36*sin(yaw);
+ const dx=clamp(x,-16.9,16.9)-a.x,dz=clamp(z,-16.9,16.9)-a.z;
+ let far=hypot(dx,dz),step=min((flee?9:7.5)*dt,far);
+ a.speed=step/dt;a.step+=step*1.81;
+ if(far>.001){a.x+=dx/far*step;a.z+=dz/far*step}
+ a.dir=active&&!flee?Math.atan2(b.x-a.x,b.z-a.z):far>.25?Math.atan2(dx,dz):player.dir;
+ a.cool=max(0,a.cool-dt);a.swing=max(0,a.swing-dt);
+ if(active&&!flee&&dist(a,b)<3.74&&a.cool<=0){
+  a.cool=1.22;a.swing=.44;
+  // Leave the final blow to the person playing.
+  if(b.life>1)hitBoss(b,min(1.6,b.life-1),data.gear[0])
+ }
+}
+function poseFriend(){
+ const a=room.buddy,h=heroes[1-data.hero],q=a.swing/.44;
+ h.g.visible=h.body.visible=h.blade.visible=true;
+ h.wings.visible=h.bike.visible=false;h.skates.forEach(s=>s.visible=false);
+ h.quiver.visible=false;h.weapons.forEach((w,i)=>w.visible=i===0);
+ h.g.position.set(a.x,0,a.z);h.g.rotation.y=a.dir;
+ animateHero(h,clamp(a.speed/7.5,0,1),a.step,false,q,0,clock+.73);
+ room.buddyShadow.position.set(a.x,.095,a.z);room.buddyRing.position.set(a.x,.17,a.z);
+ let slash=room.slash;slash.visible=q>0;
+ if(q>0){
+  slash.position.set(a.x,1.37,a.z);slash.rotation.set(-PI/2,a.dir-PI*.5-1.3+(q-.5)*2.1,.14,'YXZ');
+  slash.material.opacity=.87*sin(q*PI)
+ }
+}
+function duelTick(dt){
+ const b=room.enemies[0],p=player;
+ allyStep(dt,b);
+ if(!b.life){
+  room.medal.rotation.y=clock*1.66;room.medal.position.y=1.82+.15*sin(clock*2.75);
+  for(let s of shots)s.range=0;
+  clearShots();return
+ }
+ advanceShots(dt);
+ if(!b.life)return;
+ const d=dist(b,p),dir=Math.atan2(p.x-b.x,p.z-b.z),fury=b.life<b.maxHp*.5;
+ const radius=[4.7,5.24,4.25,4.54][b.type];
+ b.cool-=dt;b.flash=max(0,b.flash-dt);
+ if(b.wind>0){
+  b.wind=max(0,b.wind-dt);
+  if(!b.wind){
+   b.cool=fury?1.43:1.84;
+   if(b.spell){
+    let spread=b.type===3?2:1;
+    for(let j=-spread;j<=spread;j++)fire(b.x,b.z,1.13,b.g.rotation.y+j*.27,true,null,1,45,0xff4035)
+   }else{
+    for(let j=0;j<18;j++)burst(b.x+radius*sin(j*TAU/18),.3,b.z+radius*cos(j*TAU/18),[red,lemon],2);
+    sound(3,.78,.63);if(d<radius&&p.y<1.15)hurt(dir)
+   }
+  }
+ }else{
+  b.g.rotation.y=dir;
+  if(b.cool<=0&&(d<radius-.35||d>7||b.type===3)){
+   b.spell=d>6.6||((b.type===3||b.type===2)&&b.turn%2===1);
+   b.turn++;b.wind=b.spell?.9:1.03
+  }else if(d>3.05){
+   const step=dt*[3.1,2.79,4.12,3.27][b.type]*(fury?1.22:1);
+   b.x=clamp(b.x+step*sin(dir),-14.5,14.5);b.z=clamp(b.z+step*cos(dir),-14.5,14.5)
+  }
+ }
+ if(d<2.2){
+  p.x=clamp(b.x+2.2*sin(dir),-17,17);p.z=clamp(b.z+2.2*cos(dir),-17,17)
+ }
+ b.g.position.set(b.x,0,b.z);
+ b.body.position.y=b.type===2?.48+.12*sin(clock*5):abs(sin(clock*4))*(b.type===0?.29:.04);
+ b.body.rotation.x=b.flash>0?-.115:b.wind>0?-.15:.025*sin(clock*4);
+ b.arm.rotation.z=b.type===2?.41*sin(clock*12):0;
+ b.arm.rotation.x=b.wind>0?-1.19:b.cool>1.16?1:.12*sin(clock*3);
+ b.shadow.position.set(b.x,.095,b.z);
+ b.warn.visible=b.zone.visible=b.wind>0;
+ let size=b.spell?2.18:radius;
+ b.warn.position.set(b.x,.17,b.z);b.warn.scale.setScalar(size);
+ b.zone.position.set(b.x,.133,b.z);b.zone.scale.setScalar(size*(1.04-b.wind));
+ b.zone.material.opacity=.4+.07*sin(clock*16)
+}
+function arenaView(dt){
+ const b=room.enemies[0],p=player,a=room.buddy;
+ // Frame the party from above without changing the movement axes as the boss passes.
+ const middle=new V((p.x*2+b.x+a.x)/4,1.42+p.y*.25,(p.z*2+b.z+a.z)/4);
+ const dir=new V(sin(yaw),0,cos(yaw)),right=new V(cos(yaw),0,-sin(yaw));
+ const angle=clamp(pitch+.36,.48,1.14),tan=Math.tan(camera.fov*PI/360);
+ let radius=12.4;
+ for(let [o,sz] of [[p,2.25],[a,2],[b,3.85]]){
+  let offset=new V(o.x-middle.x,0,o.z-middle.z),depth=offset.dot(dir);
+  radius=max(radius,cos(angle)*depth+max((abs(offset.dot(right))+sz)/camera.aspect,abs(depth)*sin(angle)+sz+1)/tan)
+ }
+ room.aim.lerp(middle,ease(10,dt));camLen+=(radius-camLen)*ease(9,dt);
+ let aim=room.aim,ray=dir.multiplyScalar(cos(angle));ray.y=sin(angle);
+ camera.position.copy(aim).addScaledVector(ray,max(camLen,radius-.25));camera.lookAt(aim);camera.updateMatrixWorld();
+ focus.copy(puppet.g.position);focus.y+=1.25;focus.applyMatrix4(camera.matrixWorldInverse);
+ for(let m of room.walls)m.visible=m.position.dot(camera.position)<m.position.lengthSq()-m.position.length()
+}
+
 function createHall(type){
  const oldScene=scene,oldSolids=solids,oldPlat=platforms;
  scene=new T.Scene();solids=[];platforms=[];
  const classroom=type===0,royal=type===1,k=type-2;
  const palette=classroom?[0xffedba,0x067675,0x2978a8,0xffbd34]:royal?[0xc5bce7,0x67269a,0x363779,0xffbe38]:themes[k];
  const [wall,tone,deep,pop]=palette;
- let obj={scene,solids,platforms,targets:[],walls:[]},g=group(scene);
+ let obj={scene,solids,platforms,targets:[],walls:[],stage:1,enemies:[]},g=group(scene);
  scene.background=new T.Color(classroom?0xb2def8:deep);
  scene.add(new T.HemisphereLight(0xfffaff,0xc6cdff,1.94));add(scene,new T.DirectionalLight(0xffedcc,1.91),6,14,9);
  let floor=group(scene);
@@ -5654,6 +6094,8 @@ function createHall(type){
    solid(0,-11.1,6.6,1.85,7)
   }
  }
+ obj.portal=makePortal(0,0,-7.97,'Star stairs',tone);
+ for(let z=6;z>=-6;z-=3)chevron(g,0,.056,z);
  // Bookshelves on one side, a four-step climb to a jewel on the other.
  for(let z of [-4.4,4.8]){
   let x=-11.96;
@@ -5729,7 +6171,7 @@ function aimPose(h){
 }
 function shootBow(){
  const p=player;p.atk=p.swingTime=.72;drawTime=.21;
- const targets=room?room.targets.filter(o=>!o.lit):foes.filter(o=>o.life);
+ const targets=room&&room.stage!==3?room.targets.filter(o=>!o.lit):opponents().filter(o=>o.life);
  let best=null,rank=Infinity;
  for(let o of targets){
   let d=dist(p,o),a=Math.atan2(o.x-p.x,o.z-p.z),score=d+4*(1-cos(a-p.dir));
@@ -5747,7 +6189,7 @@ function loose(){
  }
  let d=b?dist(p,b):25,h=b?(room?b.y:b.type===2?1.99:1.25):y,t=max(.035,d/speed);
  let g=arrowModel();scene.add(g);g.position.set(p.x,y,p.z);
- arrows.push({g,x:p.x,y,z:p.z,a,vy:(h-y)/t+4.9*t,ttl:1.04,power:2+data.levels[1]});
+ arrows.push({g,x:p.x,y,z:p.z,a,vy:(h-y)/t+4.9*t,ttl:1.04,power:strikePower(6,2)});
  sound(0,.73,1.44)
 }
 function trailing(b,t){
@@ -5766,7 +6208,7 @@ function arrowTick(dt){
   o.g.position.set(o.x,o.y,o.z);o.g.rotation.set(-Math.atan2(o.vy,31),o.a,0,'YXZ');
   const blocked=o.y<0||solids.some(b=>abs(b.x-o.x)<b.w&&abs(b.z-o.z)<b.d&&b.h>o.y);
   if(blocked)o.ttl=0;
-  if(!blocked&&room){
+  if(!blocked&&room&&room.stage!==3){
    for(let t of room.targets)if(!t.lit&&dist(t,o)<1.04&&abs(t.y-o.y)<1.17){
     t.lit=true;t.flash=.5;t.lamp.material=paint(0x35f682);o.ttl=0;sound(2,.74,1.34);
     burst(t.x,t.y,t.z,[lemon,0x4cffb1,white],18);labelHall();
@@ -5777,7 +6219,7 @@ function arrowTick(dt){
     }break
    }
   }else if(!blocked){
-   for(let f of foes)if(f.life&&dist(o,f)<1.08&&o.y<3.14){wound(f,o.a,o.power);o.ttl=0;break}
+   for(let f of opponents())if(f.life&&dist(o,f)<(f.boss?1.8:1.08)&&o.y<(f.boss?5:3.14)){wound(f,o.a,o.power,6);o.ttl=0;break}
   }
   if(o.ttl<=0){o.g.removeFromParent();arrows.splice(i,1)}
  }
@@ -5790,14 +6232,15 @@ function toggleBow(){
 }
 $('#equipBow').onclick=toggleBow;$('#door').onclick=visit;
 
+function opponents(){return room?room.enemies:foes}
 function attack(){
  if(mode!=='play'||player.atk>0||trip)return;
  if(ride)setRide(0);
  if(data.gear[0]===6){shootBow();return}
- if(room){player.atk=player.swingTime=.44;sound(0,.45);return}
- const p=player,id=data.gear[0],reach=[3.25,4.1,17,6.4,5.25,14][id],power=[1,3,2,2,2,4][id]+data.levels[1];
+ if(room&&room.stage!==3){player.atk=player.swingTime=.44;sound(0,.45);return}
+ const p=player,id=data.gear[0],reach=[3.25,4.1,17,6.4,5.25,14][id],power=strikePower(id,[1,3,2,2,2,4][id]);
  p.swingTime=p.atk=[.44,.86,.61,.49,.57,.43][id];sound(0,.74,range(.9,1.1));
- let targets=foes.filter(f=>f.life&&dist(f,p)<reach&&p.y<(id===2||id===5?14:3)).sort((a,b)=>dist(a,p)-dist(b,p));
+ let targets=opponents().filter(f=>f.life&&dist(f,p)<reach+(f.boss?1:0)&&p.y<(id===2||id===5?14:3)).sort((a,b)=>dist(a,p)-dist(b,p));
  let f=targets[0];if(f)p.dir=Math.atan2(f.x-p.x,f.z-p.z);
  if(id===2||id===5){
   fire(p.x,p.z,p.y+1.4,p.dir,false,f,power,reach+1,id===2?0x83edff:0x60ffa7);
@@ -5845,12 +6288,16 @@ function fight(dt){
   if(f.bar){f.bar.scale.x=1.94*f.life/f.maxHp;f.bar.position.x=(f.bar.scale.x-1.94)/2}
   else f.pips.forEach((b,i)=>b.material.color.set(i<f.life?0xff4278:0x4a346b))
  }
+ advanceShots(dt)
+}
+function advanceShots(dt){
+ const p=player;
  for(let j=shots.length-1;j>=0;j--){
   let s=shots[j],t=s.target,step=dt*s.speed;
   if(t?.life){s.dir=Math.atan2(t.x-s.x,t.z-s.z);s.y+=(1.44-s.y)*min(1,step/max(.001,dist(s,t)))}
   s.x+=step*sin(s.dir);s.z+=step*cos(s.dir);s.g.position.set(s.x,s.y,s.z);s.g.rotation.y=s.dir;s.g.rotation.z+=dt*10;s.range-=step;
-  if(s.foe){if(dist(p,s)<.94&&p.y<1.32){s.range=0;hurt(s.dir);if(!shots.length)return}}
-  else for(let f of foes)if(f.life&&dist(f,s)<1.23&&s.y<3.1){wound(f,s.dir,s.power);s.range=0;break}
+  if(s.foe){if(s.range>0&&dist(p,s)<.94&&p.y<1.32){s.range=0;hurt(s.dir);if(!shots.length)return}}
+  else for(let f of opponents())if(f.life&&dist(f,s)<(f.boss?1.8:1.23)&&s.y<3.1){wound(f,s.dir,s.power,s.id);s.range=0;break}
   if(s.range<=0){s.g.removeFromParent();shots.splice(j,1)}
  }
 }
@@ -5882,7 +6329,7 @@ function unlockNote(){
  if(i>=0)return skills[i][0]+' unlocked! '+skills[i][1];
 }
 function maxHP(){return 5+data.levels[0]}
-function wallet(){return 10*(data.gems.length+data.ranges.length)+data.coins.length+data.won.length*3+data.opened.length*5+(data.goals?8:0)-data.levels.reduce((s,n,i)=>s+upgrades[i][2]*n*(n+1)/2,0)}
+function wallet(){return 25*data.bossWins.length+10*(data.gems.length+data.ranges.length)+data.coins.length+data.won.length*3+data.opened.length*5+(data.goals?8:0)-data.levels.reduce((s,n,i)=>s+upgrades[i][2]*n*(n+1)/2,0)}
 function moveSpeed(){return ride?(ride===1?18.7:13.1)*(1+.1*data.levels[3]):7.9*(1+.06*data.levels[2])}
 function gliding(){return skill(3)&&!trip&&!ride&&!!key.Space&&player.vy<0&&!player.ground}
 function dash(){
@@ -6079,7 +6526,7 @@ function drawMap(){
  }
  function pointOf(o){return o===doors[1]?{x:-6.4,z:-50}:o.target||o}
  function marker(o,r,small=false){
-  let p=pointOf(o),done=complete(o);
+  let p=pointOf(o),done=o.kind==='door'?data.bossWins.includes(o.id):complete(o);
   if(o===follow)dot(p.x,p.z,r*1.35,'#ffe83b');
   dot(p.x,p.z,r,'#192e53');dot(p.x,p.z,r*.83,done?'#30896e':'#fff9dd');
   if(done)label(p.x,p.z,'✓','white',r*1.32);
@@ -6131,7 +6578,7 @@ function gearView(){
   const buy=gearTab===5,level=buy?data.levels[i]:0,price=buy?need*(level+1):0,active=gearTab===4?skill(i):buy?level===3:data.gear[gearTab]===i;
   const free=buy?level<3&&wallet()>=price:unlocked(need);
   let detail=active?(buy?'Highest':gearTab===4?'Learned':gearTab?'Worn':'Equipped'):buy?price+' coins':free?'Equip':need;
-  return '<button data-item="'+i+'" class="piece '+(active?'equipped':'')+'" '+(!free||gearTab===4||active?'disabled':'')+'>'+(gearTab===1||gearTab===3?'<i style="background:#'+(colors[gearTab===1?0:1][i]||0x26aa9e).toString(16).padStart(6,'0')+'"></i>':'')+'<div>'+name+(buy?' · '+level+'/3':'')+'<small>'+info+'</small></div><em>'+detail+'</em></button>'
+  return '<button data-item="'+i+'" class="piece '+(active?'equipped':'')+'" '+(!free||gearTab===4||active?'disabled':'')+'>'+(gearTab===1||gearTab===3?'<i style="background:#'+(colors[gearTab===1?0:1][i]||0x26aa9e).toString(16).padStart(6,'0')+'"></i>':'')+'<div><span>'+name+'</span>'+(!gearTab&&data.forge[i]?' <bdi>+'+data.forge[i]+'</bdi>':'')+(buy?' · '+level+'/3':'')+'<small>'+info+'</small></div><em>'+detail+'</em></button>'
  }).join('')+'</div><button data-win="exit" class="primary">Back to game</button>';translateTree(bag);
 }
 function openGear(){
@@ -6972,10 +7419,12 @@ function spawn(x=0,z=42){
  camY=0;yaw=0;pitch=.26;camLen=8.35;climb=side=lift=0;
 }
 function switchTo(i){
- choose(i);heroes.forEach((h,j)=>h.g.visible=i===j);puppet=heroes[i];save()
+ choose(i);
+ if(room?.stage===3)applyKit();
+ heroes.forEach((h,j)=>h.g.visible=i===j);puppet=heroes[i];save()
 }
 function initialize(){
- if(room)leaveHall(true);doorLock=0;clearArrows();
+ if(room)leaveHall(true);doorLock=0;clearArrows();clearDrops();
  resetTrip();applyKit();
  spawn();player.hello=openingPreview?0:1.92;switchTo(data.hero);follow=null;manual=false;hintTime=5;
  for(let [i,c] of chests.entries()){
@@ -7040,7 +7489,7 @@ function walk(dt){
   p.vy=10.65;p.airJump=false;jumpQueue=0;sound(1,.5,1.3);burst(p.x,p.y+.15,p.z,[0x66ffff,white,lemon],12)
  }
  jumpQueue-=dt;
- const stair=!room&&p.ground&&p.vy<=0&&abs(p.x)<4&&abs(p.z+46)<4?.41:0;
+ const stair=room?.stage===2&&p.ground&&p.vy<=0?.42:!room&&p.ground&&p.vy<=0&&abs(p.x)<4&&abs(p.z+46)<4?.41:0;
  let old=p.y;
  p.vy-=25*dt;if(gliding())p.vy=max(-3.45,p.vy);p.y+=p.vy*dt;
  for(let a of ['x','z']){
@@ -7048,7 +7497,7 @@ function walk(dt){
   for(let b of solids)if(p.y<b.h-.035)resolve(p,a,b,.397);
   for(let b of platforms)if(max(p.y,old)+stair<b.h-.095&&(!b.floating||b.h-max(p.y,old)<3.5))resolve(p,a,b,.285);
  }
- if(room){p.x=clamp(p.x,-12.33,12.33);p.z=clamp(p.z,-13.25,13.23)}else{p.x=clamp(p.x,-260,260);p.z=clamp(p.z,-313.74,313.74)}
+ if(room){let w=room.boundX||12.33,d=room.boundZ||13.23;p.x=clamp(p.x,-w,w);p.z=clamp(p.z,-d,d)}else{p.x=clamp(p.x,-260,260);p.z=clamp(p.z,-313.74,313.74)}
  let floor=floorAt(p.x,p.z,max(old,p.y)+.058+stair);
  p.ground=p.y<=floor&&p.vy<=0;
  if(p.ground){
@@ -7183,6 +7632,7 @@ function inspectHero(){
  if(mode!=='play')return;
  clearKeys();player.hello=0;mode='heroes';previewTime=0;spin=null;
  if(!studio)createStudio();
+ if(room?.stage===3)applyKit();
  for(let h of heroes)studio.add(h.g);
  $('#hud').hidden=true;heroUI.hidden=false;
  preview(data.hero);last=performance.now();
@@ -7234,6 +7684,7 @@ heroUI.onpointermove=e=>{
 heroUI.onlostpointercapture=()=>spin=null;
 
 function pose(){
+ if(room?.stage===3)poseFriend();
  let p=player,h=puppet,k=clamp(hypot(p.vx,p.vz)/7.9,0,1);
  h.g.position.set(p.x,p.y,p.z);h.g.rotation.y=p.dir;
  h.body.visible=p.hurt<.1||Math.floor(p.hurt*12)%2===0;
@@ -7355,12 +7806,12 @@ function dialog(name){
  else if(name==='help'){
   const lines=touch?[['Move / Look','Stick / swipe'],['Jump / Glide','Tap / hold Jump'],['Fight / Dash','Hold Attack / tap Dash'],['Kick','Kick near the ball'],['Gear / Ride','Bag / bike buttons'],['Train','Board at a station']]:[['Move / Look','WASD / drag or Q & E'],['Jump / Glide','Space / hold Space'],['Attack / Dash','Hold J / Shift'],['Kick','K near the ball'],['Gear / Ride','G / B'],['Train','T to find or board'],['Map / Pause','M / Esc'],['View hero','H or portrait']];
   lines.push(['Door / Bow',touch?'Tap Enter / Bow':'F / R']);
-  html='<h2>How to play</h2><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Open a chest for double jump. Defeat an enemy for dash. Every 5 coins heal you. Chests give 5 coins and wins give 3. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p>'+primary('Got it',home?'resume':'pause')
+  html='<h2>How to play</h2><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Open a chest for double jump. Defeat an enemy for dash. Every 5 coins heal you. Chests give 5 coins and wins give 3. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p>'+primary('Got it',home?'resume':'pause')
  }else if(name==='map'){
   html=mapHTML();
  
 }else if(name==='pause'){
-  html='<h2>Game paused</h2><p>'+names[data.hero]+' &nbsp; • &nbsp; '+data.coins.length+' / '+coins.length+' coins &nbsp; • &nbsp; '+data.goals+' goals</p>'+primary('Resume')+option('Switch to '+names[1-data.hero],'switch')+(trip?'':option('Gear & upgrades','gear'))+(room?option('Exit','leave'):option('Quest map','map'))+option('How to play','help')+option(data.mute?'Sound off':'Sound on','sound')+option(he?'Switch to English':'עִבְרִית','lang')+option('Title screen','home','minor')+option('Reset','reset','redReset')+'<p class="explain">'+(canSave?'Quest progress saves on this device.':'Progress lasts until you close this page.')+'</p>'
+  html='<h2>Game paused</h2><p>'+names[data.hero]+' &nbsp; • &nbsp; '+data.coins.length+' / '+coins.length+' coins &nbsp; • &nbsp; '+data.goals+' goals</p><p>'+tr('Bosses')+' · '+data.bossWins.length+'/'+doors.length+'</p>'+primary('Resume')+option('Switch to '+names[1-data.hero],'switch')+(trip?'':option('Gear & upgrades','gear'))+(room?option('Exit','leave'):option('Quest map','map'))+option('How to play','help')+option(data.mute?'Sound off':'Sound on','sound')+option(he?'Switch to English':'עִבְרִית','lang')+option('Title screen','home','minor')+option('Reset','reset','redReset')+'<p class="explain">'+(canSave?'Quest progress saves on this device.':'Progress lasts until you close this page.')+'</p>'
  }else if(name==='reset'){
   html='<h2>Reset game?</h2><p>This will erase all progress on this device, including gear, abilities and rewards. Your language and sound settings will stay.</p>'+primary('Cancel')+option('Erase and restart','erase','redReset')
  
@@ -7391,7 +7842,7 @@ $('#card').onclick=e=>{
  }
  else dialog(cmd)
 };
-function menuLabel(){$('#startText').textContent=tr(data.coins.length+data.opened.length+data.won.length+data.goals+data.ranges.length+data.gems.length+data.rides.length||data.comet?'Continue':'Play now')}
+function menuLabel(){$('#startText').textContent=tr(data.coins.length+data.opened.length+data.won.length+data.goals+data.ranges.length+data.gems.length+data.rides.length+data.bossWins.length||data.comet?'Continue':'Play now')}
 menuLabel();
 $('#help').onclick=()=>dialog('help');$('#pause').onclick=()=>dialog('pause');$('#world').onclick=$('#tasks').onclick=()=>dialog('map');
 $('#start').onclick=async()=>{
@@ -7463,7 +7914,7 @@ for(let [id,fn] of [['jump',()=>jumpQueue=.17],['attack',()=>{slicing=true;attac
  if(id==='attack')btn.onlostpointercapture=()=>slicing=false
 }
 function tick(dt){
- clock+=dt;doorLock=max(0,doorLock-dt);if(room){insideStep(dt);return}turnWheels(dt);if(trip){driveTrain(dt);moveSparks(dt);return}walk(dt);fight(dt);arrowTick(dt);soccerTick(dt);collect(dt);moveSparks(dt)
+ clock+=dt;tickDrops(dt);doorLock=max(0,doorLock-dt);if(room){insideStep(dt);return}turnWheels(dt);if(trip){driveTrain(dt);moveSparks(dt);return}walk(dt);fight(dt);arrowTick(dt);soccerTick(dt);collect(dt);moveSparks(dt)
 }
 function frame(now){
  requestAnimationFrame(frame);
