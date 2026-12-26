@@ -1,0 +1,124 @@
+Morning Briefing — December 26, 2026
+Political violence, Japan’s record budget, and cross-platform coding agents
+
+Maya: Good morning. It's Saturday, December twenty-sixth, twenty twenty-six. Welcome to the Morning Briefing. We'll look at Israel's response to racist political violence, developments in Gaza and the Gulf, the end of the Christmas truce in Ukraine, Japan's budget, new AI infrastructure, three science stories, and the latest changes for platform engineers.
+
+Alex: Let's begin at home. Prime Minister Gadi Eisenkot announced on Friday that his government will convene a special discussion on Sunday about political violence and incitement, led by the National Security Council and involving education officials. The announcement follows attacks against Arab citizens, as well as violence directed at police, journalists and politicians. Opposition leader Benjamin Netanyahu has urged supporters not to engage in violence or racist chants, but at the same time he has accused the police of excessive force and suggested that some provocations have political origins. Those accusations are his claims, not established findings.
+
+Maya: And that distinction matters. People have a right to oppose a government and demonstrate peacefully. That right does not extend to attacking people because of their identity. More than one hundred and thirty former members of the Knesset, including two former prime ministers, signed a public appeal against racist violence. Police have also called for responsible conduct at tonight's planned demonstrations.
+
+Alex: There was another development in the relationship between the prime minister and the opposition leader. Eisenkot met Netanyahu on Friday to brief him on this week's meeting with Donald Trump in the United States. He pledged to restore regular briefings with the leader of the opposition. Israeli law requires such meetings as needed and at least monthly. During Netanyahu's time in office they had become sporadic.
+
+Maya: So that is a political dispute, but also a question about institutions. Even a fierce opposition has a role in national security oversight. Separately, Defense Minister Avigdor Liberman asked the attorney general to examine whether Netanyahu exceeded his authority in issuing instructions to prepare military action against Iran before his term ended. Netanyahu and Eisenkot have offered conflicting accounts over what was ordered or communicated during the handover. A request for investigation is not a legal finding.
+
+Alex: In a separate and deeply sad story, the Israel Defense Forces announced the conclusions of an investigation into the death of hostage Tamir Nimrodi. The military concluded that he was most likely killed by Israeli fire in October twenty twenty-three, after being abducted by Hamas. The investigation found that the military did not know hostages were present in the area it struck. The findings have been presented to the family. This is an assessment of high probability rather than absolute certainty.
+
+Maya: Turning to the ongoing conflict, Israel's military and Shin Bet said on Friday that they had destroyed Hamas weapons production and storage facilities in northern Gaza. Palestinian residents described extensive destruction and people losing their homes following the strikes. The military says it is working to prevent Hamas from rebuilding its military capabilities. Those civilian accounts show why a ceasefire agreement does not necessarily translate into safety on the ground.
+
+Alex: In southern Lebanon, Israel reported destroying tunnels it attributed to Hezbollah. The announcement is another illustration of the continued instability despite the ceasefire. Israel says that it acts against threats from Hezbollah; the wider issue is whether the agreements can bring lasting security and allow civilians to return to normal life. These developments should be understood as reported military actions, not evidence that the conflict is resolved.
+
+Maya: The Gulf is also under pressure. The Iran-backed Iraqi group Kataib Hezbollah claimed responsibility for an attack on an American military base in Kuwait. Kuwait's foreign ministry said recent attacks originated from Iraqi territory and urged Baghdad to stop armed groups operating against its neighbors. This is a claim of responsibility from the group; the full extent of what happened remains unclear. The Iraqi government faces pressure to bring armed factions under state control.
+
+Alex: Maritime authorities also reported that another tanker had been struck in the Gulf region. Talks between the United States and Iran remain stalled despite the memorandum announced earlier in the year. The safety of commercial shipping is a continuing concern. Even where negotiations are advancing elsewhere, uncertainty about energy transport can create wider economic risks.
+
+Maya: Let's move to Eastern Europe. During the first of the planned holiday truces between Russia and Ukraine, United States European Command said no major long-range attacks had been reported. That did not mean the war had stopped entirely. Both sides accused one another of breaches along the front, and Ukrainian officials reported civilian harm.
+
+Alex: When the Christmas pause ended, Kyiv mayor Vitali Klitschko reported renewed attacks on the capital. The agreement provided some respite, but the next planned holiday pauses are not the same thing as a permanent ceasefire. President Volodymyr Zelenskyy and European leaders have called for an uninterrupted pause covering the holiday period. Moscow has not agreed to that extension.
+
+Maya: Another troubling development concerned Finland. On Friday, Finnish President Alexander Stubb said an object intercepted in Finnish airspace was probably a Russian missile. He stressed that authorities had no evidence that Finland itself was deliberately attacked. The difference between an intrusion, a possible error or spillover, and an intentional attack is important. For Finland and other NATO members, these incidents nonetheless raise serious questions about protecting airspace and preventing escalation.
+
+Alex: In the Caribbean, the United States and Cuba are in a period of uncertainty following Donald Trump's remarks that his administration would decide in the coming weeks whether military action was necessary. China responded on Friday by opposing threats of force and declaring support for Cuba's sovereignty. Washington has not announced a decision to intervene. The diplomatic dispute matters well beyond Cuba, because it touches on regional stability, sovereignty and the international response to American policy.
+
+Maya: Finally, a warning from Yemen. A report from United Nations News, citing the United Nations Population Fund, describes pregnant women giving birth without access to professional medical care. Renewed fighting has forced people from their homes and restricted humanitarian access, while reduced funding threatens services for women and survivors of violence.
+
+Alex: This humanitarian emergency is compounded by renewed hostilities between Saudi-backed forces and the Houthis. Reports from Yemen describe further damage and disruption affecting the supply of fuel. It is not just the immediate violence that causes harm. When people cannot access transport, hospitals, water or electricity, routine medical needs can become life-threatening.
+
+Maya: Now to finance and technology. American markets were closed on Friday for Christmas, so there is no new Wall Street session to interpret. The latest trading session ended on a cautiously positive note, while holiday volumes were subdued. We should expect the remainder of the year to be relatively quiet, though low liquidity can amplify market moves.
+
+Alex: The larger questions heading into twenty twenty-seven have not changed. Inflation remains persistent, borrowing costs remain elevated, and investors are concerned about how quickly the enormous spending on AI infrastructure will translate into profits. Semiconductor trade restrictions also continue to create uncertainty, even though the United States and China have agreed to extend their trade truce. So cautiously optimistic, not a clear all-purpose signal.
+
+Maya: Japan, meanwhile, is preparing a record government budget. On Friday, the cabinet approved spending for the next fiscal year equivalent to about nine hundred and thirty-seven billion US dollars. The plan expands public investment and provides temporary tax relief. Tax revenues are projected to be strong enough to limit further borrowing despite the higher spending.
+
+Alex: But as Japan moves away from the era of exceptionally low interest rates, servicing existing debt becomes more expensive. That makes the fiscal picture more delicate. Reuters also reported a separate five-year government investment plan worth about two hundred and thirty-five billion dollars, starting in April twenty twenty-seven, as part of a broader public-private growth program targeting sectors such as AI and semiconductor manufacturing. Those figures refer to different plans and periods. The five-year total should not be added to the annual budget as though it were extra spending next year.
+
+Maya: A development in financial infrastructure from December twenty-first is worth revisiting. Stripe announced final approval from the United States Office of the Comptroller of the Currency for its subsidiary Bridge to operate a federally chartered national trust bank. The planned services involve US dollar-backed stablecoins, custody and converting conventional currencies and supported digital assets. The approval comes with regulatory obligations and does not eliminate the need for other applicable authorizations.
+
+Alex: Why is a payments company interested in a trust bank? It can move closer to the underlying infrastructure that enables settlement, rather than simply provide a payment interface. One possible long-term use is settlement between autonomous AI agents, provided that appropriate controls and authorizations exist. That's a possible application, not proof that autonomous payments are already widespread.
+
+Maya: On the AI infrastructure front, Freedom Holding released an update about its plans in Kazakhstan on December twenty-third, covered again over the following days. It is proposing a sovereign AI computing hub with an estimated investment of two billion dollars and plans to deploy four hundred and thirty-two servers using Nvidia B three hundred accelerators. The company expects public GPU cloud services to become available in twenty twenty-seven.
+
+Alex: The plan includes an expected initial equipment order of roughly four hundred million dollars. The project is supported by a financing initiative involving more than a billion dollars in bonds. The full hub is still a proposal, not completed infrastructure. Kazakhstan is an example of countries outside the traditional American, European and Chinese technology centers seeking more domestic computing capacity. That could spread AI infrastructure geographically, but reliance on American-made accelerator technology remains significant.
+
+Maya: Let's talk science. The first study is a Norwegian randomized clinical trial published in The BMJ earlier this month and highlighted again on December twenty-fifth. Participants living with atrial fibrillation took part in a structured exercise program over a year, alongside their usual care. Compared with usual care alone, their time spent in the irregular heart rhythm was about forty-five percent lower.
+
+Alex: Atrial fibrillation is a common rhythm disorder associated with stroke and heart failure. The trial suggests structured exercise may help reduce the amount of time patients experience the arrhythmia. Participants also improved their fitness and had fewer hospital admissions. Now, this does not mean exercise replaces prescribed medication or anticoagulation, or that every patient will experience that reduction. Exercise should be tailored to the person's condition with their clinical team.
+
+Maya: The second health story concerns semaglutide, the active ingredient in Ozempic and Wegovy. A study highlighted again yesterday examined what happens when treatment is repeatedly stopped and restarted. In mice, repeated interruptions appeared to reduce the drug's effectiveness for losing weight. The researchers suspect that biological adaptations involved in preserving muscle tissue might contribute.
+
+Alex: That is a possible mechanism, not a demonstrated outcome in people. The question is important because patients sometimes interrupt treatment because of cost, side effects or availability. But the same reduction in effectiveness has not been established in humans. Animal studies can help identify questions for future clinical research. They cannot by themselves determine a patient's treatment plan.
+
+Maya: And our space story today concerns the spiral galaxy N G C forty-six ninety-eight. A NASA and European Space Agency Hubble image, originally released earlier this year and featured again yesterday, reveals a peculiar structure. The stars and gas near the center rotate perpendicular to the surrounding galactic disk. It's roughly fifty-five million light years away in the Virgo Cluster.
+
+Alex: Imagine two disks arranged at right angles. Astronomers suspect an ancient encounter with a smaller galaxy may have added material moving on a different trajectory, which then settled into the center. A hydrogen tail provides some support for that idea, but the precise history is not established. This is a useful example of how the angular momentum of incoming matter can reshape a galaxy over time.
+
+Maya: On to DevOps and platform engineering. No newly verified critical breaking changes requiring immediate intervention today. The search coverage was limited over the holiday, so no report of a major change should be taken as proof that none exists. There are three earlier December developments worth looking at.
+
+Alex: First, Git version two point ninety-eight, released December twenty-first. GitHub and GitLab describe faster connectivity checks during transfers and better handling of repository objects shared using alternates. Connectivity checks ensure that the objects needed to complete a push or fetch are available and connected. Better performance is particularly interesting when continuous integration runners make frequent Git operations on large repositories.
+
+Maya: The practical recommendation is low urgency. Benchmark the new release in representative pipelines and shared repository caches before rolling it out broadly. The benefits will depend on repository structure and the environment rather than automatically appearing everywhere. Git is also approaching its planned three point zero transition. Keep an eye on compatibility as the project prepares for new defaults.
+
+Alex: Second, Microsoft's December eighth Azure DevOps sprint update included stronger authentication for extensions, general availability of malicious dependency alerts in GitHub Advanced Security for Azure DevOps, and a move to the dot net ten runtime for dependency scanning. The extension change binds authentication requests more closely to the identity of the extension making them.
+
+Maya: That is especially relevant when custom extensions share an application registration. The official notes ask extensions using nested app authentication to configure extension-specific redirect addresses, retaining their existing redirect configuration until the new one has been tested. Review that change before it becomes a disruption for users.
+
+Alex: The malware alerts are separate from ordinary vulnerability alerts. A dependency might be deliberately malicious even when it is not an ordinary software vulnerability. Microsoft says malware detection requires dependency scanning to be configured and a separate opt-in. And the scanner now executes using dot net ten. For self-hosted agents with restricted outbound connectivity, plan to make the compatible runtime available rather than rely on a download during a pipeline. This is a medium-priority compatibility and security review.
+
+Maya: Third, Azure DevOps integration with the standalone GitHub Copilot app was announced in public preview on December eighth. Microsoft's release notes confirm that the app can connect to Azure Repos, delegate coding tasks, create branches, make commits and open pull requests. It also describes parallel agent sessions and agent-assisted pull request maintenance. Work-item integration is an area Microsoft intends to expand during the preview.
+
+Alex: So the native integration is not evidence that every work-item operation, enterprise permission configuration or pipeline workflow is already supported. Before investing in a custom connector, investigate how much requirement context the agent actually receives, whether changes and results are traceable to the original work item, which identities and permissions apply, and whether existing repository and pipeline rules work as intended. Use tests with controlled access and normal repository protections.
+
+Maya: There is also a methodology lesson here. The platform hosting requirements and backlogs doesn't necessarily have to be the platform hosting the agent. Think of four separate layers. Azure DevOps can hold requirements and work items. An agent can implement a tightly scoped task. A separate verification layer can run tests, enforce policy and inspect infrastructure plans. Finally, delivery systems handle the pull request, approvals and deployment.
+
+Alex: That's an architectural proposal, not a claim that the Copilot preview already implements the entire chain. It lets organizations keep established work management and delivery procedures while trying new execution environments. The verification layer is especially important because the agent should not be the sole judge of whether its own change complies with the original requirements. A deterministic check of a Terraform plan can reject unintended changes regardless of whether an agent says the result is correct.
+
+Maya: The research priority is to evaluate native Azure DevOps and Copilot integration before investing in bespoke cross-platform orchestration. Medium priority is to review extension authentication and dependency scanning compatibility. Low priority is benchmarking Git two point ninety-eight. There was no other significant verified release in the limited search today across AKS, Terraform, Helm, Argo CD, Kyverno, KEDA, Backstage, Azure Functions, private endpoints, workload identity, Key Vault CSI, or OpenTelemetry.
+
+Alex: That's the Saturday briefing. The political violence stories underline the importance of institutional accountability. Japan's budget illustrates the balancing act between investment and rising debt costs. Kazakhstan's planned AI capacity shows just how global demand has become, and the Azure DevOps updates challenge engineering teams to keep verification independent of the agent.
+
+Maya: And for an immediately practical science takeaway, the atrial fibrillation trial strengthens the case for structured physical activity alongside medical care, not in place of it. Thanks for listening. Have a good Saturday, and we'll be back with the next Morning Briefing.
+
+Public sources and context:
+https://www.timesofisrael.com/eisenkot-calls-special-meeting-to-tackle-racist-violence-amid-wave-of-anti-arab-attacks/amp/
+https://www.timesofisrael.com/liveblog_entry/netanyahu-continues-attacks-on-eisenkot-golan-as-he-presses-campaign-to-bring-down-government/
+https://www.timesofisrael.com/over-130-former-lawmakers-including-2-ex-pms-condemn-anti-arab-violence-and-pogroms/
+https://www.timesofisrael.com/liberman-seeks-criminal-probe-of-netanyahu-over-last-minute-iran-strike-directive/
+https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/december-26-pr/summary-of-the-investigation-into-the-circumstances-of-the-death-of-staff-sergeant-tamir-nimrod/
+https://www.timesofisrael.com/liveblog_entry/idf-rocket-and-explosive-manufacturing-sites-weapons-depot-destroyed-in-gaza-yesterday/
+https://www.arabnews.com/middle-east/israeli-strikes-across-gaza-leave-some-families-homeless-3017749
+https://www.timesofisrael.com/idf-says-it-demolished-5-hezbollah-tunnels-deep-in-its-south-lebanon-buffer-zone/
+https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/
+https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?entryId=139085141&id=139085063
+https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/
+https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/
+https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia
+https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6
+https://m.aa.com.tr/en/asia-pacific/china-urges-us-to-immediately-stop-threat-of-force-against-cuba/4170749
+https://www.globalissues.org/news/2026/12/25/44930
+https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a
+https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/
+https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/
+https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/
+https://stripe.com/newsroom/news/bridge-national-trust-bank-receives-final-occ-approval
+https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1365.pdf
+https://ir.freedomholdingcorp.com/press-releases/detail/138/freedom-holding-corp-details-planned-400-million-nvidia
+https://www.bmj.com/content/395/bmj-2026-091648
+https://www.sciencedaily.com/releases/2026/12/261219011215.htm
+https://www.sciencedaily.com/releases/2026/12/261218015849.htm
+https://science.nasa.gov/uncategorized/nasas-hubble-spots-an-out-of-sync-galaxy/
+https://www.sciencedaily.com/releases/2026/12/261213035439.htm
+https://blog.github.com/open-source/git/highlights-from-git-2-98/
+https://about.gitlab.com/blog/whats-new-in-git-2-98-0/
+https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/sprint-283-update
+https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/ghazdo/sprint-283-update
+
+Editorial note: Freedom Holding's financing agreement is for up to $1.16 billion of bonds across seven projects, not an allocation of the whole amount to the proposed hub. The proposed hub and equipment delivery remain subject to conditions and approvals. The science stories are reports highlighted December 25, not necessarily research first published that date.

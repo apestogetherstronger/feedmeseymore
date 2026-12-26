@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-26",
+      "title": "Political violence, Japan’s record budget, and cross-platform coding agents",
+      "description": "Maya and Alex cover Israel and world news, Japan’s fiscal plans, stablecoin banking and Kazakhstan’s proposed AI hub, three research stories, and Git and Azure DevOps updates.",
+      "seconds": 1255
+    },
+    {
       "date": "2026-12-25",
       "title": "Holiday diplomacy, AI oversight and platform engineering",
       "description": "Maya and Alex cover Israeli and global news, Christmas diplomacy, trade and chip restrictions, the METR assessment, open banking, two science stories and OpenTelemetry, External Secrets, OpenTofu and Claude Code updates.",
@@ -36,12 +42,6 @@
       "title": "Tel Aviv protests, AI hiring, and agent telemetry",
       "description": "Maya and Alex cover Israel and world news, holiday markets and AI hiring, two science stories, and the OpenTelemetry change for GitHub Agentic Workflows.",
       "seconds": 828
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Gaza’s competing plans, Huawei’s chip targets, and Argo CD security fixes",
-      "description": "Maya and Alex cover Israel and world news, the broader market rebound, the AI chip supply chain, two research stories, and updates for platform teams.",
-      "seconds": 851
     }
   ]
 }
