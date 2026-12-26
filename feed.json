@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:25:37.934Z",
+  "updated": "2026-12-26T01:25:51.484Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,23 @@
     }
   ],
   "items": [
+    {
+      "title": "Judith Katz: Why willpower alone doesn't change your life",
+      "source": "https://www.youtube.com/watch?v=BpPXNMOUCqo",
+      "platform": "YouTube",
+      "duration": "1:54:06",
+      "type": "WATCH",
+      "channel": "דניאל דושי (Daniel Dushy)",
+      "published": "2026-12-24",
+      "hook": "Positive-psychology author Judith Katz discusses why willpower alone is insufficient for habit change, how immediate rewards and environment influence behavior, and approaches to uncertainty, loneliness, perfectionism and life priorities. Start at 21:31 for willpower and 33:37 for her four-question exercise.",
+      "relevance": {
+        "score": 800,
+        "scale": 1000,
+        "reason": "A practical discussion of habit formation, attention and personal growth, with chapters that allow selective listening."
+      },
+      "trello": "https://trello.com/c/ZWJoamVn/530-judith-katz-why-willpower-alone-doesnt-change-your-life",
+      "added": "2026-12-26"
+    },
     {
       "title": "No one believed this would happen — הדרך הקלה",
       "source": "https://www.youtube.com/watch?v=z7JimcbNukY",
