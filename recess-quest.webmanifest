@@ -1,0 +1,19 @@
+{
+  "id": "./fantasygame.html",
+  "name": "Recess Quest",
+  "short_name": "Recess Quest",
+  "description": "Explore the school and a magical kingdom, win sword fights and score goals.",
+  "lang": "en",
+  "start_url": "./fantasygame.html",
+  "scope": "./fantasygame.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#152c4a",
+  "theme_color": "#152c4a",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "./recess-quest-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./recess-quest-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./recess-quest-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
