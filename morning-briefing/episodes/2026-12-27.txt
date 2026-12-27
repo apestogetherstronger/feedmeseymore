@@ -1,0 +1,147 @@
+Morning Briefing | December 27, 2026
+Political violence, AI-assisted proofs, and the GitHub billing deadline
+
+Maya: Good morning. It's Sunday, December twenty seventh, twenty twenty six. Today the political situation in Israel is escalating, the Lebanese ceasefire faces renewed pressure, and China's industrial economy is increasingly divided between artificial intelligence and traditional manufacturing. Later, we'll look at a remarkable mathematical proof claim, new research into heart regeneration, and a looming GitHub billing data deadline.
+
+Alex: Let's start with Israel. Thousands of people rallied in Tel Aviv against Prime Minister Gadi Eisenkot's government. The demonstrations were called by former Prime Minister Benjamin Netanyahu, and parts of the protest descended into violence. Police reported clashes, damage to property and major traffic disruption. Early police figures cited twenty nine arrests; later reporting by the Times of Israel put the number of arrests at approximately one hundred. Those are different reporting snapshots, not necessarily contradictory final totals. Police and civilians were injured.
+
+Maya: And this was not an isolated political argument. The new government was sworn in on December tenth with outside parliamentary support from Arab-led parties. That arrangement has become a central target of opposition rhetoric. Some previous demonstrations featured racist chants and assaults, and this latest round intensified concerns about whether legitimate protest can be separated from intimidation and violence.
+
+Alex: Eisenkot warned about incitement and reported that people suspected of threatening elected officials, including alleged murder plots, had been arrested. Those are allegations and arrests, not convictions. He and Public Security Minister Yair Golan are scheduled to discuss political violence in an emergency meeting. Netanyahu has urged supporters to keep protesting until the government falls, arguing that reliance on Arab parties undermines democracy. He also explicitly called for nonviolent protest and against racist chants.
+
+Maya: It is important to keep those two claims distinct. Parliamentary confidence is an institutional question; the accusation that reliance on Arab-led parties makes a government illegitimate is a political position, not an established legal conclusion. Nor does a call to avoid violence resolve the question of what effects inflammatory rhetoric may have. The test now is how the government, opposition, police and courts respond within the law, while preserving the right to peaceful dissent.
+
+Alex: Next, Lebanon. Israel says it targeted Hezbollah's military chief of staff, known as Bilal Abu Issa, in the Beirut region. Early Israeli assessments were uncertain, but Hezbollah subsequently confirmed the death of a senior commander identified by that name, Mohammad Ali Sharaf. Israeli officials described his role as central to Hezbollah's military rebuilding. An Israeli official told the Jerusalem Post that Washington had been informed beforehand; that does not establish that Washington had given permission.
+
+Maya: This is a significant development because the strike was the first close to the Lebanese capital since Eisenkot took office. Israel argues that Hezbollah's rearmament threatens its citizens; the Lebanese ceasefire has been under strain. The risk is a renewed cycle of military action and political paralysis, but neither a broader war nor a particular response is inevitable. Those next steps remain unknown.
+
+Alex: In Gaza, the Israeli military and Shin Bet confirmed the killing of Shakib al-Awiwi, identified as the Hamas commander responsible for its West Bank operations. Hamas also acknowledged his death. Israeli authorities said his role involved organizing attacks against Israel and attributed previous deadly attacks to him. Those are the authorities' account of his responsibilities. The event comes as negotiations over Hamas disarmament and the future of Gaza remain unresolved.
+
+Maya: Meanwhile, the other major Lebanese story concerns the authority of the state rather than a military operation. Hezbollah supporters continued protests against government decisions restricting the group's military activities and referring a weapons seizure to the courts. Disruption in Beirut has affected access to the international airport. Airport authorities announced a six-hour suspension of flights, citing the inability of staff to reach work. The effect on ordinary travelers and economic activity is real, whatever the political outcome.
+
+Alex: That's the tension in Lebanon in miniature. The state wants its own institutions to determine security policy, while Hezbollah retains considerable capacity to mobilize supporters. The airport interruption demonstrates how an internal dispute can affect international travel and the functioning of national institutions. The military strike and the civilian disruption are separate stories; we shouldn't assume one caused the other.
+
+Maya: Further south, Saudi authorities blamed the Iranian-aligned Houthis in Yemen for an attack that led to civilian deaths and injuries in Riyadh. The reports describe debris falling after Saudi defenses intervened. This marks another escalation in the renewed fighting involving the Houthis and Saudi-backed Yemeni forces. It is a reminder that the conflict in Yemen has consequences beyond its borders, and of the danger facing ordinary civilians.
+
+Alex: Moving to Europe, Russia's war against Ukraine has again disrupted civilian energy services following the Christmas ceasefire. President Volodymyr Zelensky said at least three thousand apartment buildings in Kyiv were without heating following the latest and earlier attacks. With temperatures near freezing, this is a humanitarian problem, not merely a question of infrastructure damage. Some residents also lost electricity and water. The city has set up warming centers and worked to restore essential services.
+
+Maya: Zelensky has also said Ukrainian intelligence indicates preparations for additional major attacks before the New Year. That's an assessment and a warning, not confirmation of a future event. Russia says its military operations have resumed after the ceasefire. The broader point is that a short ceasefire can create a moment of relief without resolving the underlying war or protecting civilian services over time.
+
+Alex: A separate incident has heightened concern among NATO members. Poland's military reported a Russian unmanned aircraft entering Polish airspace and crashing in southeastern Poland. Officials reported no injuries or damage, and said initial indications suggested it may have been diverted during the fighting in Ukraine. Investigations are continuing. The cause and intent have not been established.
+
+Maya: This follows other recent airspace incidents on NATO's eastern flank, including Finland. A military object crossing the border is serious whether deliberate or accidental. But an intrusion alone is not proof of a deliberate attack on the alliance, and that distinction matters for any response.
+
+Alex: Across the Atlantic, tensions between Cuba and the United States are rising. A US naval vessel was reported near Cuba, and President Donald Trump has said he is considering whether military action is necessary. Cuban President Miguel Diaz-Canel has indicated a willingness to talk to Washington while rejecting pressure to abandon Cuban sovereignty or its political system. There is no confirmed decision to intervene militarily.
+
+Maya: Cuba's economic crisis and the restrictions imposed by the United States provide the context for this diplomatic confrontation. The developments to watch are concrete decisions, official negotiations, or changes to sanctions, rather than treating military speculation as an established outcome.
+
+Alex: In South Asia, Bangladesh's former Prime Minister Sheikh Hasina says she intends to return on Monday, December twenty eighth, following more than two years in exile in India. She faces a death sentence in Bangladesh. Her party has announced plans for her return, but the government has dismissed the announcement and says she would have to face existing judicial and travel procedures.
+
+Maya: Security has been tightened along the border amid concern about political unrest. As of this briefing, her arrival has not occurred. The underlying challenge is ending a period of severe political division through lawful institutions rather than street violence. India's diplomatic response also matters given the long relationship between the two countries.
+
+Alex: Now a public-health emergency in the Democratic Republic of the Congo. Figures released by the health ministry indicate that the country's Ebola outbreak has surpassed seven thousand deaths. Fighting in eastern Congo has obstructed treatment, contact tracing and access by medical teams. The World Health Organization has appealed for a humanitarian pause so health personnel can work and communities can get assistance.
+
+Maya: An Ebola response depends on early identification, isolation and treatment, safe care and the trust of local communities. Armed conflict undermines those basics, including the ability to safely reach those at risk. This is why a humanitarian pause can make an enormous difference to disease containment. The outbreak is a medical crisis made substantially harder by insecurity.
+
+Alex: Serbia holds its presidential election today. The campaign has been overshadowed by a devastating industrial explosion near Belgrade, whose cause remains under investigation. A presidential frontrunner cautioned against prematurely assigning responsibility. The presidency is largely ceremonial, but the election provides an important signal of public opinion after the parliamentary election brought a change in the country's political direction. There are no election results yet.
+
+Maya: Let's move to finance. Traditional markets were largely closed for the Christmas holiday and weekend, so a lack of fresh market moves should not be mistaken for stability under active trading. Cryptocurrencies have shown signs of an uneven recovery after recent concerns about quantum computing and cryptographic security. Holiday liquidity is thin, which can magnify swings. The wider mood is cautiously positive, but uncertainties about the returns on AI investment and restrictions on semiconductor trade haven't disappeared.
+
+Alex: China's official industrial profit data are especially interesting. November growth slowed substantially compared with October. Across the first eleven months of twenty twenty six, profits among computer, communications and other electronics equipment makers rose one hundred and three point one percent from the same period a year earlier. In other words, that sector's profits more than doubled.
+
+Maya: And in the very same January through November period, automotive manufacturing profits declined twenty eight point five percent, whereas furniture manufacturing was down forty one point seven percent. The periods are important: those sector figures are year-to-date comparisons, not November-only results. They come from the National Bureau of Statistics and Reuters' reporting of its sector breakdown.
+
+Alex: So the headline that China is recovering doesn't describe every industry equally. Computing equipment, intelligent devices, automation and components benefit from increasing AI demand. More traditional manufacturers are exposed to sluggish consumption and other pressures. Strong technology exports can support the economy, but reliance on them also increases exposure to chip export controls and geopolitical disagreements. A trade truce does not remove those structural risks.
+
+Maya: On the technology side, there is an interesting story about Amazon. The Financial Times reports that the company is discussing potential agreements with OpenAI and Meta that would give external AI assistants access to its shopping platform. Negotiations are not completed, and neither agreement has been announced. This follows a period in which Amazon resisted third-party shopping agents.
+
+Alex: There is already a concrete example of its changing approach. Amazon announced a partnership with Instinct that allows its assistant to make recommendations drawing on Amazon's product catalog. Customers still complete the actual purchase through Amazon. So it is a more limited arrangement than handing over the entire transaction flow.
+
+Maya: Why is this a difficult business decision? Product discovery is a major part of online retail. When someone searches inside Amazon, the company can show sponsored listings and earn revenue for directing shoppers toward products. If the shopper asks an external agent instead, that agent may become the place where the decision is made.
+
+Alex: Exactly. The marketplace could remain the merchant and the fulfillment network, but the assistant could control discovery and recommendations. The question is how much commercial value follows the customer interface. From Amazon's perspective, opening up could protect transaction volume and access to customers, while retaining too much control could drive consumers elsewhere. The terms of any agreement, including access to customer and product data, will matter.
+
+Maya: Also in technology, Bank of India disclosed a suspected cyber incident involving possible compromise of some customer credentials. In its December twenty fourth disclosure, the bank said it had temporarily suspended digital transfers and the addition of new payment beneficiaries across retail internet banking, mobile banking and corporate internet banking. It said it had acted to protect affected customers and, on preliminary findings, did not see material effects on its financial performance, domestic operations or business continuity.
+
+Alex: That illustrates a distinction between the scope of an incident and its operational effects. Even where substantial financial losses have not been established, compromised digital identities can force an organization to restrict transactions. Identity protection and incident containment are operational resilience issues, not just cybersecurity statistics. This is a reported and still-developing incident, not evidence of a confirmed widespread financial loss.
+
+Maya: Turning to science, a fascinating story from mathematics. On November twentieth, mathematician Levent Alpoge announced a claimed proof of the Riemann hypothesis and a wider form known as the generalized Riemann hypothesis, working with Anthropic's Claude. The release consists of more than seventeen million lines of Lean code. It was revisited in a science report on December twenty sixth, so this is not a new claim made yesterday.
+
+Alex: What's the Riemann hypothesis about? Broadly, it connects the behavior of certain complex mathematical functions with the distribution of prime numbers. The generalized version extends the idea to a wider family of related functions. These problems have resisted mathematicians for more than a century. A correct solution would be enormously important.
+
+Maya: The source brief said human mathematicians have not yet established its correctness. There is a distinction here worth making. The Lean community reports that independent machine checkers have verified the proof of the standard Riemann hypothesis and compared its statement with the carefully reviewed Mathlib definition. That is substantially stronger evidence than an AI model merely claiming a solution. Researchers are also working on checking and explaining the generalized result. Traditional expert understanding and acceptance of the huge argument remain works in progress.
+
+Alex: So we shouldn't say that no independent verification exists. Nor should we declare all mathematical questions settled or conflate automated verification with a short, comprehensible explanation. The critical distinction is between the artifact produced by artificial intelligence, the precise formal statement it claims to establish, the trusted independent checker, and the eventual human understanding of why the argument works.
+
+Maya: And the same principle applies outside mathematics. If an agent claims success, an executable, independently maintained verifier can test a specific property. That doesn't guarantee the property was the right one to test. Humans still need to define the desired outcome and judge the assumptions. This may be one of the most important shifts in research and software engineering alike.
+
+Alex: The next science item concerns why the heart has such limited regenerative capacity. A study from Spain's National Centre for Cardiovascular Research, published in Nature Cardiovascular Research in November and highlighted again on December twenty sixth, found that the ongoing contraction of cardiac muscle cells actively limits their ability to proliferate. The machinery that keeps a heart beating may also constrain its repair.
+
+Maya: The researchers tested this in several systems, including human stem-cell-derived heart cells, engineered heart tissue, living cardiac tissue slices, and mice. When contraction was reduced, structures involved in contraction changed, and the cells showed more activity related to division. In living mice there was more cell-cycle activity, but no clear evidence that heart muscle cells completed division. The work identifies a biological tradeoff, not a treatment available to patients.
+
+Alex: That matters because after a heart attack, lost cardiac muscle is poorly replaced. Understanding why natural regeneration is suppressed could someday help develop therapies that improve repair. But turning a laboratory finding into a safe treatment for a living human heart would be a substantial challenge. A heart needs to keep functioning while any attempt at regeneration is being made.
+
+Maya: Finally, astronomers have set a new distance record for a known quasar. The source report says James Webb discovered it, but the European Space Agency's original announcement gives a more precise picture. Euclid first found the candidate and several observatories, including Webb and the Large Binocular Telescope, helped confirm it. The quasar existed just six hundred and thirty million years after the Big Bang.
+
+Alex: Webb measurements indicate a central black hole approximately three hundred and sixty million times the mass of our Sun. A quasar is an extremely luminous galactic nucleus, powered by material flowing toward a supermassive black hole. That this one already existed so early in cosmic history makes conventional gradual growth difficult to explain.
+
+Maya: Researchers can use the observation to constrain possible ways of forming black holes, including unusually massive initial seeds or unusually rapid periods of growth. It doesn't prove which of those explanations is correct. The finding was originally announced in November; the story reappeared on December twenty sixth. That distinction helps avoid treating a new article about an older discovery as a new discovery.
+
+Alex: Time for DevOps and platform engineering. It's a quiet post-Christmas weekend in terms of new releases, but we have a very actionable GitHub change. Originally announced on December second, effective January first, twenty twenty seven, GitHub's billing usage report REST API endpoints will be limited to data from the preceding twenty four months. That's five days from now.
+
+Maya: This applies across subscription plans, including GitHub Enterprise Cloud accounts and enterprise customers with data residency. GitHub says the policy aligns the retention of general billing reports with existing limits on reports for AI credits and premium requests. The main practical recommendation is straightforward: if you need older historical usage data, export it using the relevant endpoints before January first. Ideally validate your exports, dates and totals, and store them securely with appropriate access and retention.
+
+Alex: It's particularly important if a platform team uses historical billing data to analyze changes in costs and AI adoption over several years. Once the API no longer provides that older data, you can't depend on using it for a retrospective comparison. Export only data you legitimately need, not indiscriminately, and document its source and collection date.
+
+Maya: We also have the official Argo CD release roadmap for twenty twenty seven. The planned general availability dates are version three point seven on February second, three point eight on May fourth, three point nine on August third, and version four point zero on November second. These are published planning milestones, not guarantees. The roadmap doesn't tell us what breaking changes four point zero will contain.
+
+Alex: For teams managing GitOps across clusters, these dates provide a useful basis for reserving compatibility testing time. Test actual release candidates and migration notes rather than assuming that an upgrade will be straightforward. The project generally releases a candidate about seven weeks before its planned general availability and supports the three most recent minor versions. A major version change deserves a careful check of integrations, manifests, permissions and rollback paths.
+
+Maya: What about wider ecosystem releases? No additional significant new releases or critical advisories were verified in this weekend's source review for Azure Kubernetes Service, Azure networking, Terraform, Helm, Kyverno, KEDA, Backstage, Azure Functions, the Key Vault CSI driver or OpenTelemetry. No major new agentic tooling release was identified either. That is a coverage limitation, not a guarantee that nothing has changed.
+
+Alex: The bigger architectural takeaway from the GitHub announcement is to treat historical operational data as an organizational asset. Think about a scheduled collection service that gathers records from approved GitHub billing and Copilot usage endpoints and from Azure cost reports. The collector validates the records and writes minimal, timestamped snapshots to an organization-controlled store.
+
+Maya: From there, dashboards for financial operations and engineering analytics query those historical snapshots. Keep explicit retention and privacy rules, protect access, track schemas, and account for corrections from upstream systems without silently rewriting history. The proposed approach is vendor-independent in the sense that your long-term analysis is not limited by a vendor's decision to shorten its reporting window. This is a proposed practice, not a newly released product.
+
+Alex: It also provides a much better foundation for assessing artificial intelligence adoption. Token use and lines of generated code tell us about activity, not necessarily the outcome. Historical snapshots can help correlate spend with deployment frequency, completed tasks, remediation costs and the rate at which a human had to intervene. Correlation isn't causation, so define the comparison carefully and avoid surveillance of individual developers.
+
+Maya: In summary, export required GitHub data before the first of January. Use the Argo CD roadmap for compatibility planning. And consider independent historical data collection with clear privacy and retention controls. In the broader briefing, the themes are accountability and verification: in public life, in the economy, in mathematical research and in platform engineering.
+
+Alex: That's the briefing for Sunday, December twenty seventh. Take care, and we'll see you tomorrow.
+
+Public source notes (December 27, 2026)
+Israel protests — AP: https://apnews.com/article/800ad886efb36794abfc27de93e7c364
+Later arrest count and political debate — Times of Israel: https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/
+Earlier count — AFP: https://www.afp.com/en/thousands-rally-against-israels-new-govt-sparking-clashes-police
+Political meeting — ABC: https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874
+Hezbollah confirmation — Arab News: https://www.arabnews.com/middle-east/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-3017873
+US notification — Jerusalem Post: https://www.jpost.com/israel-news/defense-news/article-919420
+Gaza — Times of Israel: https://www.timesofisrael.com/liveblog_entry/idf-confirms-killing-hamas-official-in-charge-of-west-bank-terror-efforts-in-gaza-strike/
+Hamas confirmation: https://www.timesofisrael.com/liveblog_entry/hamas-confirms-head-of-its-west-bank-terror-efforts-killed-in-israeli-strike-in-gaza/
+Beirut airport — AFP: https://www.philstar.com/world/2026/12/27/2579400/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade-roads/amp/
+Riyadh — AP: https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818
+Kyiv — AFP: https://www.afp.com/en/zelensky-warns-russia-strikes-new-year-thousands-without-heating-kyiv
+City services: https://unn.ua/en/news/in-kyiv-up-to-3000-buildings-are-without-heat-as-a-result-of-enemy-strikes
+Poland — Reuters: https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/
+Cuba — AFP: https://www.afp.com/en/cuban-president-says-will-not-surrender-face-us-aggression
+Cuba — Al Jazeera: https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far
+Bangladesh — Reuters: https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-2026-12-26/
+DR Congo — AP: https://apnews.com/article/d5c75fa14b524ec7af9db9d58806757c
+Serbia — Reuters: https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/
+Serbia investigation: https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/
+Crypto — December 24: https://ca.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5028859
+China — National Bureau of Statistics: https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html
+Reuters: https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/
+Amazon — Financial Times: https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191
+Bank of India — official stock exchange disclosure: https://nsearchives.nseindia.com/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf
+Mathematics — Lean community: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+Community verification/cleanup: https://github.com/leanprover-community/riemann-hypothesis
+Waterloo mathematical exposition: https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+Heart — original study: https://www.nature.com/articles/s44161-026-00912-5
+Re-report: https://www.sciencedaily.com/releases/2026/12/261214215231.htm
+Quasar — European Space Agency: https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years
+Re-report: https://www.sciencedaily.com/releases/2026/12/261214215237.htm
+GitHub: https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/
+Argo CD: https://argo-cd.readthedocs.io/en/stable/developer-guide/release-process-and-cadence/
+Cuba dialogue — Europa Press: https://www.europapress.es/internacional/noticia-diaz-canel-insiste-dialogo-solucion-diferencias-eeuu-20261226225020.html
+Political violence meeting and statements: https://www.timesofisrael.com/liveblog_entry/eisenkot-to-discuss-violence-with-nsc-education-minister-amid-racist-assaults-at-protests/

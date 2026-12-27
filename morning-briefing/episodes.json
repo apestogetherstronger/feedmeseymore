@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-27",
+      "title": "Political violence, AI-assisted proofs, and the GitHub billing deadline",
+      "description": "Maya and Alex cover Israel and world news, China's industrial divergence, AI shopping agents and banking security, formal mathematical verification, heart regeneration, quasars, and GitHub and Argo CD planning.",
+      "seconds": 1524
+    },
+    {
       "date": "2026-12-26",
       "title": "Political violence, Japan’s record budget, and cross-platform coding agents",
       "description": "Maya and Alex cover Israel and world news, Japan’s fiscal plans, stablecoin banking and Kazakhstan’s proposed AI hub, three research stories, and Git and Azure DevOps updates.",
@@ -36,12 +42,6 @@
       "title": "Ben Gurion’s security breach, AI oversight, and AKS isolation",
       "description": "Maya and Alex cover Israel and world news, cautious markets and AI financing, OpenAI's agent oversight reports, the science of tiny sparks, and what AKS, Kyverno and Argo CD users should check.",
       "seconds": 890
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Tel Aviv protests, AI hiring, and agent telemetry",
-      "description": "Maya and Alex cover Israel and world news, holiday markets and AI hiring, two science stories, and the OpenTelemetry change for GitHub Agentic Workflows.",
-      "seconds": 828
     }
   ]
 }
