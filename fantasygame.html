@@ -8385,20 +8385,20 @@ function chestPuzzle(n,used){
   const others=quizShuffle(ids.filter(i=>i!==answer)).slice(0,3);
   return {picture:true,answer,options:quizShuffle([answer,...others])}
  }
- // Warm up with ones, then work up to two digits without negative answers.
+ // Both numbers always have two digits. Start without carrying or borrowing.
  const int=(lo,hi)=>lo+Math.floor(Math.random()*(hi-lo+1));
- const minus=n%4===3,level=n<5?0:n<9?1:n<13?2:int(0,3);
+ const minus=n%4===3;
  let a,b;
- if(!level){a=int(2,9);b=int(1,minus?a:10-a)}
- else if(level===1){a=int(10,19);b=int(1,9)}
- else if(level===2){
+ if(n<9||Math.random()<.5){
   const tens=int(2,minus?9:7),units=int(0,9);
-  a=tens*10+units;b=int(1,minus?tens-1:9-tens)*10+int(0,minus?units:9-units)
- }else{a=int(20,minus?99:89);b=int(10,minus?a:99-a)}
+  a=tens*10+units;
+  b=int(1,minus?tens-1:9-tens)*10+int(0,minus?units:9-units)
+ }else{
+  a=int(20,minus?99:89);
+  b=int(10,minus?a:99-a)
+ }
  const answer=minus?a-b:a+b;
  const others=quizShuffle([1,-1,2,-2,3,-3,...(answer>9?[10,-10,5,-5]:[])].map(x=>x+answer).filter(x=>x>=0&&x<=99&&(!minus||x<=a)));
- // A small minuend may have fewer than four answers in its natural range.
- for(let x=0;others.length<3;x++)if(x!==answer&&!others.includes(x))others.push(x);
  return {picture:false,expression:a+(minus?' − ':' + ')+b,answer,options:quizShuffle([answer,...others.slice(0,3)])}
 }
 function showRiddle(c,i,river){
