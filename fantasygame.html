@@ -802,6 +802,27 @@ html[lang=he] #appInfo>*{font-family:Ivrit,Nunito,sans-serif;direction:rtl;font-
 #rqGrid i svg{width:.92em;height:.92em;stroke-width:3.5}
 
 </style>
+<style>
+#climbAction{position:absolute;bottom:5.6em;left:50%;translate:-50% 0;z-index:2;border-radius:28px;padding:.48em 1em .5em;min-height:43px;font-size:clamp(16px,2.6vmin,22px);white-space:nowrap}
+#climbAction .icon{width:1.25em;height:1.25em;fill:none;stroke-width:2.5}
+#climbAction kbd{font-size:.78em}
+#hud.scaling #climbAction{background:linear-gradient(#a2eaff,#48bcff);text-shadow:0 1px #a4d8ef;box-shadow:0 4px #1657a1,0 6px #112846}
+#hud.scaling #climbAction .icon{transform:rotate(180deg)}
+#hud.scaling :is(#dash,#cycle,#kick,#attack,#equipBow,#marker,#board,#door,#keys){display:none!important}
+#hud.touch #climbAction{bottom:3.8em}
+#hud.touch #climbAction.nearEntry{bottom:8.8em}
+#hud:not(.touch) #climbAction.nearEntry{bottom:10.2em}
+html[lang=he] #climbAction{direction:rtl;font-family:Ivrit,Arial,sans-serif;font-weight:900}
+@media(max-height:520px) and (orientation:landscape){
+ #hud.touch #climbAction{bottom:3.2em}
+ #hud.touch #climbAction.nearEntry,#hud:not(.touch) #climbAction.nearEntry{bottom:9em}
+}
+@media(max-width:570px) and (orientation:portrait){
+ #hud.touch #climbAction{bottom:9.2em}
+ #hud.touch #climbAction.nearEntry{bottom:15.8em}
+}
+
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:fixed" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -873,6 +894,7 @@ html[lang=he] #appInfo>*{font-family:Ivrit,Nunito,sans-serif;direction:rtl;font-
 <button hidden class="primary" id="board">Board train</button>
 <div id="message" role="status"></div>
 <div id="marker"><div><span></span><span></span></div><b></b></div>
+<button class="primary" id="climbAction" data-skip hidden><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 19l7-7 7 7M5 11l7-7 7 7"/></svg><span></span><kbd>C</kbd></button>
 <div id="prompt" hidden></div>
 <div id="keys"><kbd>WASD</kbd><span>Move</span><kbd>Drag</kbd><span>Look</span><kbd>Space</kbd><span>Jump</span><kbd>J</kbd><span>Attack</span><kbd>R</kbd><span>Bow</span><kbd>G</kbd><span>Gear</span><div class="outsideKeys"><kbd>K</kbd><span>Kick</span><kbd>B</kbd><span>Ride</span><kbd>T</kbd><span>Train</span><kbd>M</kbd><span>Map</span></div></div>
 <div id="pad"><i></i></div><div id="moves">
@@ -5338,7 +5360,7 @@ function board(g,x,y,z,w,h,text,color='#243969',bg='#fff5d3',size=94){
  let map=tex(768,160,()=>{}),o={tex:map,text,color,bg,size};signboards.push(o);writeSign(o);
  const p=mesh(g,new T.PlaneGeometry(w,h),plain(0xffffff,{map}),x,y,z);return p
 }
-function solid(x,z,w,d,h){solids.push({x,z,w:w/2,d:d/2,h})}
+function solid(x,z,w,d,h,wall='',taper=null){solids.push({x,z,w:w/2,d:d/2,h,wall,taper})}
 function plat(x,z,w,d,h,floating=false){platforms.push({x,z,w:w/2,d:d/2,h,floating})}
 // 24 districts around the original school. Batch each tile and cull it beyond the fog.
 const themes=[
@@ -5367,7 +5389,10 @@ function terrainTile(d){
  const center=!X?16:X>0?-9:9,zc=Z?-13:-18;
  let main=group(g,center,0,zc);
  const shadows=[];
- const place=(a,z,w,h,depth)=>{solid(X+a,Z+z,w,depth,h);shadows.push([a-h*.14,z-h*.13,max(2.1,w*.78+h*.29)])};
+ const place=(a,z,w,h,depth)=>{const boulder=w===depth&&w<6&&h<8;
+  const taper=boulder?{start:h*.32,amount:.74}:k===2?{start:0,amount:.81}:
+   {start:h*.63,amount:.72};
+  solid(X+a,Z+z,w,depth,h,k===6&&!boulder?'':'wall',taper);shadows.push([a-h*.14,z-h*.13,max(2.1,w*.78+h*.29)])};
  const roof=(y,r,h,c,n=8)=>cyl(main,c,0,y+h/2,0,.04,r,h,n);
  const gem=(g,x,y,z,r,c)=>mesh(g,geo('crystal',()=>new T.OctahedronGeometry(1)),c,x,y,z).scale.set(r,r*1.75,r);
  let rank=Math.floor(id/8);
@@ -5680,7 +5705,7 @@ function setRide(v){
  let desc=['Ride bike','Wear skates','Walk'][v];$('#cycle').ariaLabel=tr(desc);$('#cycle').title=tr(desc+' (B)');
  if(v)player.atk=player.kick=0
 }
-function cycleRide(){if(!trip&&!room&&!player.swim){setRide((ride+1)%3);say(['On foot','Bike • Attack while riding','Skates • Attack to dismount'][ride],1.5);sound(1,.39,1.2)}}
+function cycleRide(){if(!player.grip&&!trip&&!room&&!player.swim){setRide((ride+1)%3);say(['On foot','Bike • Attack while riding','Skates • Attack to dismount'][ride],1.5);sound(1,.39,1.2)}}
 function rideUI(){
  const st=stationNear();
  $('#hud').classList.toggle('onRail',!!trip);
@@ -5698,7 +5723,7 @@ function turnWheels(dt){
  player.reload=max(0,(player.reload||0)-dt);
  secretsTick(dt);
 }
-function useStation(){if(room)return;if(trip)arrive();else if(stationNear())dialog('train');else{follow=stops.slice().sort((a,b)=>dist(player,a)-dist(player,b))[0];manual=true;say('Follow the train marker')}}
+function useStation(){if(room||player.grip)return;if(trip)arrive();else if(stationNear())dialog('train');else{follow=stops.slice().sort((a,b)=>dist(player,a)-dist(player,b))[0];manual=true;say('Follow the train marker')}}
 
 const foeNames=['Jelly','Golem','Cave bat','Seed mage'];
 const shots=[];
@@ -5991,7 +6016,7 @@ function makeDoors(){
  bake(arch).material=environmentMat;
 }
 function closestDoor(){
- if(room||trip||player.y>2.25||doorLock>0)return null;
+ if(room||trip||player.grip||player.y>2.25||doorLock>0)return null;
  return doors.find(d=>abs(player.x-d.x)<3.3&&player.z>d.z-1.42&&player.z<d.z+4.6)
 }
 function visit(){
@@ -6700,7 +6725,7 @@ $('#equipBow').onclick=toggleBow;$('#door').onclick=visit;
 
 function opponents(){return room?room.enemies:foes}
 function attack(){
- if(mode!=='play'||player.atk>0||trip||player.swim)return;
+ if(mode!=='play'||player.atk>0||trip||player.swim||player.grip)return;
  if(ride===2)setRide(0);
  if(data.gear[0]===6){shootBow();return}
  if(room&&room.stage!==3){player.atk=player.swingTime=.44;sound(0,.45);return}
@@ -6809,7 +6834,7 @@ function wallet(){return 10*data.river.length-data.quiz.discount-data.spent+25*d
 function moveSpeed(){return ride?(ride===1?18.7:13.1)*(1+.1*data.levels[3]):7.9*(1+.06*data.levels[2])}
 function gliding(){return !player.swim&&skill(3)&&!trip&&!ride&&!!key.Space&&player.vy<0&&!player.ground}
 function dash(){
- let p=player;if(p.swim||!skill(1)||trip||p.reload>0||mode!=='play')return;
+ let p=player;if(p.grip||p.swim||!skill(1)||trip||p.reload>0||mode!=='play')return;
  p.dash=.215;p.reload=1.45;p.hurt=max(.33,p.hurt);sound(0,.56,1.4);burst(p.x,1,p.z,[white,0x85ecff],9)
 }
 function makeWeapon(root,i){
@@ -7103,7 +7128,7 @@ function build(){
  sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-77,right:77,top:77,bottom:-77,near:.3,far:215});sun.shadow.camera.updateProjectionMatrix();sun.shadow.normalBias=.045;sun.shadow.bias=-.00025;
  land=group(scene);scenery=group(scene);
  landscape();school();soccer();castle();puzzles();decorate();bake(land,true).material=environmentMat;bake(scenery).material=environmentMat;
- buildLands();buildLine();makeDoors();buildRiver();heroes=[hero(0),hero(1)];heroes.forEach(addEquipment);;shadow=blob(0,0,0,.8);
+ buildLands();buildLine();makeDoors();buildRiver();registerSurfaces();heroes=[hero(0),hero(1)];heroes.forEach(addEquipment);;shadow=blob(0,0,0,.8);
  swing=mesh(scene,new T.RingGeometry(1.1,2.2,32,1,.05,2.5),plain(0xfffcb2,{transparent:true,side:T.DoubleSide,depthWrite:false}),0,0,0);
  swing.visible=false;
  chests.forEach((c,i)=>waypoints.push({kind:'chest',name:['School path','Book stacks','The old oak','Crystal steps','Toadstool grove','Castle wall'][i]||c.name,target:c,id:i,x:c.x,z:c.z,y:c.y+1.3}));
@@ -7167,7 +7192,7 @@ function flag(x,y,z,c=red,size=1){
 function school(){
  const x=-17,z=15,g=group(land,x,0,z),brick=0xcc6242,roof=0x355884;
  box(g,brick,0,3.84,0,21,7.66,8);
- solid(x,z,21.15,8.2,9.9);
+ solid(x,z,21.15,8.2,9.95,'school');
  for(let y of [.4,3.7,7.58])box(g,white,0,y,0,21.46,.28,8.46);
  for(let i of [-9.5,-6,-2.8,2.8,6,9.5])box(g,0xe68a59,i,3.8,4.09,.38,7.2,.3);
  for(let i of [-8,-4.45,4.45,8])for(let y of [2.1,5.7])for(let s of [-1,1]){
@@ -7184,7 +7209,7 @@ function school(){
    box(g,white,s*10.8,y,i,.085,2.12,.08)
   }
  }
- box(g,0xe67849,0,5.9,3.9,5.1,11.8,3.3);solid(x,z+4,5.3,3.4,12);
+ box(g,0xe67849,0,5.9,3.9,5.1,11.8,3.3);solid(x,z+4,5.3,3.4,14.64,'clock',{start:11.8,amount:.79});
  for(let y of [4,6.1,11.76])box(g,white,0,y,3.9,5.55,.26,3.66);
  box(g,roof,0,3.98,5.63,5.85,.48,1.3);
  box(g,white,0,1.85,5.68,3.77,3.7,.32);
@@ -7255,7 +7280,7 @@ function castle(){
  const stone=0xffe1b6,shade=0xd8a591;
  function tower(x,z,h,r){
   cyl(land,stone,x,h/2,z,r,r+.33,h,12);
-  solid(x,z,r*1.82,r*1.82,h+4);
+  solid(x,z,r*1.82,r*1.82,h+2.78*r,'tower',{start:h,amount:.84});
   for(let y of [.69,h*.65,h-.46])cyl(land,shade,x,y,z,r+.18,r+.22,.4,12);
   cyl(land,white,x,h-.12,z,r+.58,r+.35,.53,12);
   for(let k=-1;k<3;k++){
@@ -7266,7 +7291,7 @@ function castle(){
   }
   orb(land,gold,x,h+r*3,z,.33);flag(x,h+r*3,z,0xff416a,1.4)
  }
- box(land,stone,0,5,-54,27,10,6);solid(0,-54,27,6,10);
+ box(land,stone,0,5,-54,27,10,6);solid(0,-54,27,6,10.22,'castle');
  box(land,shade,0,9.9,-54,27.8,.64,6.35);
  for(let x=-12;x<=12;x+=2)box(land,stone,x,10.78,-51.6,1.25,1.4,1.2);
  tower(-13,-51.5,14,3.1);tower(13,-51.5,14,3.1);tower(0,-56,20,3.7);tower(-7,-56,14,2.1);tower(7,-56,14,2.1);
@@ -8082,6 +8107,10 @@ function checkpoint(){
  if(!player||!renderer||$('#home').hidden===false||mode==='building'||mode==='home'||mode==='heroes')return;
  const {x,y,z,dir,hp,vy,ground,airJump,swim,dive,air}=player;
  const loc={x,y,z,dir,hp,vy,ground,airJump,swim,dive,air,ride,yaw,pitch};
+ if(player.grip){
+  const {b,...path}=player.grip;
+  loc.grip={...path,index:b.index}
+ }
  if(room){
   loc.door=outside.door.id;loc.stage=room.stage;
   if(room.stage===1)loc.lit=room.targets.map(t=>t.lit);
@@ -8125,6 +8154,10 @@ function restorePosition(){
  Object.assign(player,{x:l.x,y:l.y,z:l.z,dir:l.dir,hp:min(maxHP(),l.hp),vy:l.vy,hello:0,
   ground:!!l.ground,airJump:!!l.airJump,grace:l.ground?.11:0,swim:!!l.swim,dive:!!l.dive,air:clamp(l.air,0,AIR)});
  yaw=l.yaw;pitch=l.pitch;waterCam=l.swim?1:0;camY=l.swim?l.y-1:max(l.y,0);
+ if(!room&&!trip&&l.grip){
+  const {index,...path}=l.grip,b=facesToClimb[index];
+  if(b&&!b.tree?.down&&dist(b,player)<max(b.w,b.d,b.leaves||0)+4&&Object.values(path).every(Number.isFinite))player.grip={...path,b}
+ }
  follow=null;manual=false;updateUI();swimUI()
 }
 
@@ -8257,10 +8290,239 @@ function swimUI(){
  $('#airTip').textContent=btn.disabled?(he?'נוֹשְׁמִים…':'Refilling…'):(touch?'':'K · ')+(low?(he?'לַעֲלוֹת לִנְשֹׁם!':'Rise for air!'):btn.lastChild.textContent)
 }
 
+// Reachable peaks, positioned in clearings away from tracks and quest objects.
+// The skyline beyond the world limits is scenery. These slopes have a solid
+// radius at every elevation and a flat, walkable summit.
+const peaks=[],facesToClimb=[],cragCells=new Map();
+function peakRadius(b,y){return b.w+(b.cap-b.w)*clamp(y/b.h,0,1)}
+function makePeaks(){
+ const sites=[[-36,43,6,11],[34,-20,7,15],[-59,-39,9,20],[-129,-172,11,24],
+  [-196,-73,11,30],[-139,-233,11,22],[-46,-274,9,21],[91,-181,11,25],
+  [196,-179,10,23],[232,45,9,20],[196,69,10,22],[125,294,10,24],
+  [72,165,11,22],[-38,296,12,27],[-91,178,11,25],[-231,76,11,24],[-246,234,10,28]];
+ for(const [x,z,r,h] of sites){
+  const g=group(scene,x,0,z),cap=min(3.3,r*.4),n=16;
+  const b={x,z,w:r,d:r,h,cap,peak:true};peaks.push(b);solids.push(b);
+  const snow=z<0||h>=25;
+  const colors=snow?[0x4e6595,0x6682b7,0x8298c5,0x92b8dc,0xd0e8fc,0xf4fcff]:
+    [0x86504b,0xae6955,0xd98658,0xf1ac68,0x6aa841,0xa4dc58];
+  // Stagger the seams of the rock strata, using the same taper as collision.
+  const rows=[0,.21,.46,.69,.9,.965,1].map((v,j)=>Array.from({length:n},(_,i)=>{
+   const a=i*TAU/n, y=h*(v+(j&&j<5?(.04+.015*cos(j))*sin(4.7*i+1.9*j):0));
+   const radius=peakRadius(b,y)+(j>0&&j<5?.18*sin(3*i+2*j):0);
+   return [radius*sin(a),y,radius*cos(a)]
+  }));
+  for(let j=0;j<6;j++){
+   let pos=[];
+   for(let i=0;i<n;i++){
+    const k=(i+1)%n,a=rows[j][i],l=rows[j][k],u=rows[j+1][i],v=rows[j+1][k];
+    pos.push(...a,...l,...u,...u,...l,...v)
+   }
+   let layer=new T.BufferGeometry();layer.setAttribute('position',new T.Float32BufferAttribute(pos,3));layer.computeVertexNormals();
+   mesh(g,layer,colors[j],0,0,0)
+  }
+  cyl(g,colors[5],0,h-.08,0,cap,cap+.08,.16,n);
+  for(let j=0;j<9;j++){
+   const a=j*TAU/9;
+   for(let i=0;i<6;i++){
+    const y=h*(i+.6+.18*sin(j+i))/7,u=peakRadius(b,y);
+    const stone=mesh(g,geo('gripRock',()=>new T.DodecahedronGeometry(1)),colors[min(4,i+1)],u*sin(a),y,u*cos(a));
+    stone.scale.set(.36,.14,.23);stone.rotation.y=a
+   }
+  }
+  // Split-tail summit pennant.
+  cyl(g,0x69433d,0,h+1.52,0,.065,.09,3.05,8);orb(g,gold,0,h+3.1,0,.16);
+  box(g,0xff4a4a,.68,h+2.46,0,1.33,.86,.06);
+  box(g,lemon,.65,h+2.46,0,.38,.38,.092).rotation.z=PI/4;
+  for(const s of [-1,1])box(g,0xd82e47,1.51,h+2.46+s*.27,0,.57,.28,.055).rotation.z=s*.28;
+  bake(g).material=environmentMat;chunks.push({x,z,g,r:145})
+ }
+}
+function registerSurfaces(){
+ makePeaks();
+ for(const b of [...solids,...platforms]){
+  if(!b.tree&&!b.peak&&!b.wall&&!(b.floating===false&&b.h>=2.15))continue;
+  if(b.tree){
+   const t=b.tree,points=t.batch.geometry.attributes.position;
+   let y=0,r=0;
+   for(let i=t.base;i<t.limit;i++){
+    y=max(y,points.getY(i));r=max(r,hypot(points.getX(i)-t.rootX,points.getZ(i)-t.rootZ))
+   }
+   b.crown=max(y-.22,t.height*.77);b.leaves=r;b.cap=clamp(r*.48,.64,1.85)
+  }
+  b.index=facesToClimb.length;facesToClimb.push(b);
+  const w=max(b.w,b.cap||0)+2.4,d=max(b.d,b.cap||0)+2.4;
+  for(let x=Math.floor((b.x-w)/12);x<=Math.floor((b.x+w)/12);x++)
+   for(let z=Math.floor((b.z-d)/12);z<=Math.floor((b.z+d)/12);z++){
+    const key=x*100+z;
+    if(!cragCells.has(key))cragCells.set(key,[]);
+    cragCells.get(key).push(b)
+   }
+ }
+}
+const emptyCell=[];
+function surfacesAt(x,z){return cragCells.get(Math.floor(x/12)*100+Math.floor(z/12))||emptyCell}
+function topAt(b,x,z){
+ if(b.tree)return b.crown;
+ if(b.wall==='school')return 9.95-.505*abs(z-b.z);
+ return b.h
+}
+// Moving along the taper keeps a falling player outside a tower roof.
+function wallScale(b,y){
+ return 1-b.taper.amount*clamp((y-b.taper.start)/(b.h-b.taper.start),0,1)
+}
+function slideFromRoof(p,b){
+ const t=wallScale(b,p.y),w=b.w*t+.397,d=b.d*t+.397;
+ const x=p.x-b.x,z=p.z-b.z;
+ if(abs(x)>=w||abs(z)>=d)return;
+ if(w-abs(x)<d-abs(z)){p.x=b.x+(x<0?-w:w);p.vx=0}
+ else{p.z=b.z+(z<0?-d:d);p.vz=0}
+}
+function ledgeFloor(x,z,top,floor){
+ for(const b of surfacesAt(x,z)){
+  if(b.tree?.down||b.floating!==undefined)continue;
+  const dx=abs(x-b.x),dz=abs(z-b.z);
+  const scale=b.taper?1-b.taper.amount:1;
+  if(b.cap ? dx*dx+dz*dz>(b.cap+.12)**2 : dx>b.w*scale+.08||dz>b.d*scale+.08)continue;
+  const y=topAt(b,x,z);
+  if(y>floor&&y<=top+(b.wall==='school' ? .21 : .055))floor=y
+ }
+ return floor
+}
+function pushOutOfPeak(p,b){
+ if(abs(p.x-b.x)>b.w+.5||abs(p.z-b.z)>b.w+.5||p.y>=b.h-.04)return;
+ const length=dist(p,b),r=peakRadius(b,p.y)+.39;
+ if(length>=r)return;
+ const nx=length?(p.x-b.x)/length:0,nz=length?(p.z-b.z)/length:1;
+ p.x=b.x+nx*r;p.z=b.z+nz*r;
+ const inwards=min(0,p.vx*nx+p.vz*nz);p.vx-=nx*inwards;p.vz-=nz*inwards
+}
+function nearestGrip(p){
+ if(!p||room||trip||ride||p.swim||p.dash>0||p.grip||p.releaseTime>0)return null;
+ let nearest=null,best=Infinity;
+ for(const b of surfacesAt(p.x,p.z)){
+  if(b.tree?.down||topAt(b,p.x,p.z)<p.y+.38)continue;
+  if(b.taper&&p.y>b.taper.start+.25)continue;
+  let x=clamp(p.x,b.x-b.w,b.x+b.w),z=clamp(p.z,b.z-b.d,b.z+b.d);
+  let dx=p.x-x,dz=p.z-z,d=hypot(dx,dz);
+  if(b.peak||b.tree){
+   dx=p.x-b.x;dz=p.z-b.z;
+   const r=hypot(dx,dz)||1;dx/=r;dz/=r;
+   d=r-(b.peak?peakRadius(b,p.y):b.w);
+   x=b.x;z=b.z
+  }else{
+   if(d<.001)continue;
+   dx/=d;dz/=d
+  }
+  if(d>1.72||d<-.12)continue;
+  const score=d+.25*(dx*sin(p.dir)+dz*cos(p.dir));
+  if(score<best){
+   best=score;nearest={b,nx:dx,nz:dz,x,z,fromX:p.x,fromZ:p.z,fromY:p.y}
+  }
+ }
+ return nearest
+}
+function gripPoint(g,y){
+ const {b,nx,nz}=g;
+ let x=g.x,z=g.z,d=.63;
+ if(b.peak)d=peakRadius(b,y)+.55;
+ else if(b.tree){
+  // Reach out onto the widest branches, then pull in toward the crown.
+  const f=clamp((y+1.05)/b.crown,0,1);
+  const spread=Math.sin(PI*clamp((f-.26)/.74,0,1));
+  d=b.w+.52+max(0,b.leaves-b.w-.36)*spread;
+ }else if(b.taper){
+  const scale=wallScale(b,y);
+  x=b.x+(x-b.x)*scale;z=b.z+(z-b.z)*scale
+ }
+ const t=clamp((y-g.fromY)/1.15,0,1);
+ return {x:g.fromX+(x+nx*d-g.fromX)*t,z:g.fromZ+(z+nz*d-g.fromZ)*t}
+}
+function startGrip(){
+ if(mode!=='play')return;
+ const p=player;if(p.grip){releaseGrip(p,false);return}
+ const g=nearestGrip(p);if(!g)return;
+ const {b,nx,nz}=g;
+ const margin=b.peak?b.cap-.91:b.tree ? .18 : b.wall==='castle'?1.7:.82;
+ g.endX=b.cap?b.x+nx*margin:clamp(g.x-nx*margin,b.x-b.w+.25,b.x+b.w-.25);
+ g.endZ=b.cap?b.z+nz*margin:clamp(g.z-nz*margin,b.z-b.d+.25,b.z+b.d-.25);
+ if(b.taper){
+  g.endX+=(b.x-g.endX)*b.taper.amount;g.endZ+=(b.z-g.endZ)*b.taper.amount
+ }
+ g.top=topAt(b,g.endX,g.endZ);g.pull=0;
+ p.grip=g;p.ground=false;p.airJump=true;
+ p.vx=p.vz=p.vy=p.atk=p.kick=p.hello=p.grace=jumpQueue=drawTime=0;slicing=false;
+ p.dir=Math.atan2(-nx,-nz);
+ const diff=p.dir+PI-yaw;
+ if(cos(diff)<-.15)yaw=p.dir+PI;
+ sound(1,.35,1.1);gripUI()
+}
+function releaseGrip(p,jump){
+ const g=p.grip;if(!g)return;
+ if(!g.b.peak&&!g.b.tree&&p.y<g.b.h){
+  const b=g.b,k=b.taper?wallScale(b,p.y):1;
+  p.x=b.x+(g.x-b.x)*k+g.nx*.6;
+  p.z=b.z+(g.z-b.z)*k+g.nz*.6
+ }
+ p.grip=null;p.releaseTime=.32;p.ground=false;p.grace=0;jumpQueue=0;
+ p.vy=jump?10.4:-1;p.vx=g.nx*(jump?8.4:3);p.vz=g.nz*(jump?8.4:3);
+ p.dir=Math.atan2(g.nx,g.nz);
+ if(jump)sound(1,.52);gripUI()
+}
+function scaleFace(p,dt){
+ const g=p.grip,b=g.b;
+ p.hurt=max(0,p.hurt-dt);
+ if(jumpQueue>0||b.tree?.down){releaseGrip(p,jumpQueue>0);return}
+ const diff=p.dir+PI-yaw;yaw+=Math.atan2(sin(diff),cos(diff))*ease(6,dt);
+ const speed=b.tree?3.8:b.peak?5.6:4.5;
+ p.step+=dt*8.8;
+ const lip=g.top+(b.wall==='castle'?1.2:.13);
+ if(p.y<lip&&!g.pull){
+  p.y=min(lip,p.y+dt*speed);
+  const at=gripPoint(g,p.y);p.x=at.x;p.z=at.z;return
+ }
+ g.pull=min(1,g.pull+dt*2.63);
+ const f=g.pull*g.pull*(3-2*g.pull),edge=gripPoint(g,lip);
+ p.x=edge.x+(g.endX-edge.x)*f;p.z=edge.z+(g.endZ-edge.z)*f;
+ p.y=lip+(g.top-lip)*f+.39*sin(PI*f);
+ if(g.pull<1)return;
+ p.grip=null;p.ground=true;p.grace=.12;p.vy=0;p.y=g.top;
+ if(b.peak){burst(p.x,p.y+.3,p.z,[white,gold,sea],14);say(he?'הִגַּעְתֶּם לַפִּסְגָּה!':'Summit reached!',1.6)}
+ gripUI()
+}
+function gripPose(h,p){
+ const wave=sin(p.step),lift=p.grip.pull;
+ h.blade.visible=h.wings.visible=shadow.visible=false;
+ h.body.rotation.set(-.035+lift*.22,.08*wave,.045*wave);
+ h.head.rotation.x=-.31+.19*lift;
+ for(let j=0;j<2;j++){
+  const sign=j?1:-1,k=wave*sign;
+  h.arms[j].rotation.set(-1.73-.57*k+lift*.53,0,sign*.24);
+  h.elbows[j].rotation.set(-.84+.4*k,0,0);
+  h.legs[j].rotation.set(-.89+.5*k,0,sign*.22);
+  h.knees[j].rotation.x=1.08-.52*k
+ }
+}
+function gripUI(){
+ const el=$('#climbAction'),p=player;
+ const active=!!p?.grip;
+ $('#hud').classList.toggle('scaling',active);
+ el.hidden=!(active||nearestGrip(p));
+ if(el.hidden)return;
+ const text=active?(he?'לָרֶדֶת':'Drop'):(he?'לְטַפֵּס':'Climb');
+ if(el.dataset.label!==text){
+  el.dataset.label=text;
+  el.querySelector('span').textContent=text;
+  el.querySelector('kbd').hidden=touch;
+  el.ariaLabel=text
+ }
+}
+$('#climbAction').onclick=startGrip;
+
 function floorAt(x,z,top){
  let floor=room?0:abs(z)>=6?0:abs(x)<=3.32||[76,119,178,223].some(a=>abs(abs(x)-a)<3.45)?.04:-6;
  for(let p of platforms)if(p.h<=top+.055&&p.h>floor&&abs(x-p.x)<p.w+.18&&abs(z-p.z)<p.d+.18)floor=p.h;
- return floor
+ return room?floor:ledgeFloor(x,z,top,floor)
 }
 function resolve(p,axis,ob,r){
  const other=axis==='x'?'z':'x',d=axis==='x'?ob.w:ob.d,perp=axis==='x'?ob.d:ob.w;
@@ -8274,12 +8536,14 @@ function resolve(p,axis,ob,r){
 }
 function walk(dt){
  const p=player;
+ if(p.grip){scaleFace(p,dt);return}
+ p.releaseTime=max(0,(p.releaseTime||0)-dt);
  if(key.KeyQ)yaw+=dt*2.48;if(key.KeyE)yaw-=dt*2.48;
  let u=(key.KeyD||key.ArrowRight?1:0)-(key.KeyA||key.ArrowLeft?1:0)+stick.x,
  v=(key.KeyS||key.ArrowDown?1:0)-(key.KeyW||key.ArrowUp?1:0)+stick.y;
  if(p.hello>0)p.hello=(hypot(u,v)>.05||p.atk||p.kick||jumpQueue>0)?0:max(0,p.hello-dt);
  let mag=hypot(u,v),speed=(p.swim?(p.dive?5.6:6.25):moveSpeed())/max(1,mag),dx=(u*cos(yaw)+v*sin(yaw))*speed,dz=(v*cos(yaw)-u*sin(yaw))*speed;
- let weight=ease(p.ground?(ride===2?6:ride===1?11:20):12,dt);
+ let weight=p.releaseTime>.11?0:ease(p.ground?(ride===2?6:ride===1?11:20):12,dt);
  p.vx+=(dx-p.vx)*weight;p.vz+=(dz-p.vz)*weight;
  if(p.dash>0){p.dash-=dt;p.vx=sin(p.dir)*27;p.vz=cos(p.dir)*27}
  if(mag>.05&&(ride===1||p.atk<.18)&&p.kick<.15){
@@ -8303,16 +8567,23 @@ function walk(dt){
    if((p.dive||p.y<FLOAT-.12)&&(abs(p.z)>5.28||floorAt(p.x,p.z,.28)>-6))p[a]=before;
    continue
   }
-  for(let b of solids)if(p.y<b.h-.035)resolve(p,a,b,.397);
+  for(let b of solids){
+   if(b.peak)continue;
+   if(p.y>=b.h-.035)continue;
+   if(b.wall==='school'&&p.y+.21>=topAt(b,p.x,p.z))continue;
+   if(b.taper&&p.y>b.taper.start-.35){slideFromRoof(p,b);continue}
+   resolve(p,a,b,.397)
+  }
   for(let b of platforms)if(max(p.y,old)+stair<b.h-.095&&(!b.floating||b.h-max(p.y,old)<3.5))resolve(p,a,b,.285);
  }
+ if(!room&&!p.swim)for(const b of peaks)pushOutOfPeak(p,b);
  if(room){let w=room.boundX||12.33,d=room.boundZ||13.23;p.x=clamp(p.x,-w,w);p.z=clamp(p.z,-d,d)}else{p.x=clamp(p.x,-260,260);p.z=clamp(p.z,-313.74,313.74)}
  let floor=floorAt(p.x,p.z,p.swim?.28:max(old,p.y)+.058+stair);
  if(floor===-6&&p.y<-.92){
   swimStep(p,dt);if(player!==p)return;
  }else{p.swim=p.dive=false}
  if(!p.dive&&(!p.swim||p.y>=FLOAT-.12))p.air=min(AIR,p.air+dt*6);
- p.ground=p.y<=floor&&p.vy<=0;
+ p.ground=(p.y<=floor||p.ground&&floor>7&&old-floor<.18)&&p.vy<=0;
  if(p.ground){
   p.y=floor;p.vy=0;
   if(floor===0&&abs(p.z)>7.3){p.safeX=p.x;p.safeZ=p.z}
@@ -8323,7 +8594,7 @@ function walk(dt){
 }
 
 function kick(){
- if(room)return; if(mode!=='play'||player.kick>.04)return;
+ if(room||player.grip)return; if(mode!=='play'||player.kick>.04)return;
  if(player.swim){diveOrRise();return}
  if(trip)return;if(ride)setRide(0);const b=goalBall,p=player;p.kick=.37;
  if(dist(p,b)>2.52||abs(b.y-p.y) >1.6||b.reset>0){sound(0,.45,1.27);say('Get close to the soccer ball',1.32);return}
@@ -8631,7 +8902,7 @@ function pose(){
   h.elbows[1].rotation.z=smile*(1.29+.3*sin(11*p.hello));
   h.arms[0].rotation.z-=smile*.13
  }else h.elbows[1].rotation.z=0;
- mountPose(h,p,k);aimPose(h);if(p.swim)swimPose(h,p,k);swing.visible=a>0&&![2,6].includes(data.gear[0]);
+ mountPose(h,p,k);aimPose(h);if(p.swim)swimPose(h,p,k);if(p.grip)gripPose(h,p);swing.visible=a>0&&![2,6].includes(data.gear[0]);
  if(a>0){
   swing.position.set(p.x,p.y+1.25,p.z);swing.rotation.set(-PI/2,(ride===1?p.strikeDir:p.dir)-PI*.5-1.3+(a-.5)*2.1,.14,'YXZ');
   swing.material.opacity=.74*sin(a*PI);swing.scale.setScalar(.83+.27*sin(a*PI))
@@ -8645,13 +8916,13 @@ function view(dt){
  river.material.opacity=.64-waterCam*(.27+clamp((FLOAT-p.y)/3,0,1)*.18);
  camY+=((p.swim?p.y-1:max(p.y,0))-camY)*ease(8,dt);
  const ballDist=dist(p,goalBall);
- const scaling=platforms.some(o=>o.h>=.95&&abs(p.x-o.x)<o.w+3.2&&abs(p.z-o.z)<o.d+3.2);
+ const scaling=p.grip||platforms.some(o=>o.h>=.95&&abs(p.x-o.x)<o.w+3.2&&abs(p.z-o.z)<o.d+3.2);
  climb+=((scaling?1:0)-climb)*ease(4,dt);
  let fruitDist=Infinity;
  if(!trip)for(let t of felled)if(t.fruit||t.model)fruitDist=min(fruitDist,dist(t,p));
  const closeDist=min(fruitDist,ballDist,...foes.filter(f=>f.life).map(f=>dist(f,p)));
- const active=closeDist<7;
- const amt=clamp((8-closeDist)/5,0,1);
+ const active=!p.grip&&closeDist<7;
+ const amt=p.grip?0:clamp((8-closeDist)/5,0,1);
  lift+=(amt-lift)*ease(4.3,dt);
  const angle=waterCam*1.24+(1-waterCam)*(pitch+lift*max(0,(fruitDist<5.6?.93:ballDist<7.9?.55:.77)-pitch)+climb*max(0,.55-pitch)*(1-lift));
  side+=((active&&!p.swim?(camera.aspect<.9?1.04:1.55):0)-side)*ease(6,dt);
@@ -8659,7 +8930,7 @@ function view(dt){
  let wish=(camera.aspect<.85?9.58:8.35)+max(lift,climb)*.96+(trip?6:ride?1.8:0);
  // Shorten the boom when a building or tree would hide the player.
  for(let o of solids){
-  if(o.h<height||abs(o.x-p.x)>o.w+11||abs(o.z-p.z)>o.d+11)continue;
+  if(o===p.grip?.b||o.h<height||abs(o.x-p.x)>o.w+11||abs(o.z-p.z)>o.d+11)continue;
   let t0=.05,t1=wish;
   for(let a of ['x','z']){
    let w=(a==='x'?o.w:o.d)+.18,r=o[a]-p[a],v=d[a]||.00001;
@@ -8674,7 +8945,8 @@ function view(dt){
  scene.getObjectByName('sky').position.copy(camera.position);showLands()
 }
 function markerUI(dt){
- swimUI();
+ swimUI();gripUI();
+ $('#climbAction').classList.toggle('nearEntry',!!closestDoor()||!!stationNear());
  if(room){insideUI(dt);return}doorUI();rideUI(dt);
  const p=player,b=goalBall,d=dist(b,p),near=foes.some(f=>f.life&&dist(f,p)<6);
  let area=abs(p.z)<6?'Starfall River':p.z>0?(p.x>10&&p.x<33&&p.z<40?'Soccer Field':'Sunrise School'):p.z<-38&&abs(p.x)<18?'Crown Castle':p.x>17?'Mushroom Grove':p.x< -9?'Crystal Heights':'Starfall Vale';
@@ -8693,7 +8965,10 @@ function markerUI(dt){
  else if(!near&&zoneAt(p)&&platforms.some(o=>o.h>7&&dist(o,p)<14))info=skill(0)?'Jump again in midair for extra height':'Open a chest for double jump';
  hintTime-=dt;
  if(!near&&!trip&&d>3)info=forestHint()||info;
- if(closestDoor())info='';area=tr(area);info=tr(info);if($('#place').textContent!==area)$('#place').textContent=area;
+ if(closestDoor())info='';
+ if(p.grip)info=he?'קִפְצוּ כְּדֵי לְהִתְרַחֵק':'Jump to leap off';
+ else if(!$('#climbAction').hidden&&!touch)info='';
+ area=tr(area);info=tr(info);if($('#place').textContent!==area)$('#place').textContent=area;
  $('#prompt').hidden=!info||messageTime>0;
  if($('#prompt').textContent!==info)$('#prompt').textContent=info;
  if(messageTime>0){messageTime-=dt;if(messageTime<=0)$('#message').style.opacity=0}
@@ -8746,8 +9021,9 @@ function dialog(name){
  else if(name==='help'){
   const lines=touch?[['Move / Look','Stick / swipe'],['Jump / Glide','Tap / hold Jump'],['Fight / Dash','Hold Attack / tap Dash'],['Kick','Kick near the ball'],['Gear / Ride','Bag / bike buttons'],['Train','Board at a station']]:[['Move / Look','WASD / drag or Q & E'],['Jump / Glide','Space / hold Space'],['Attack / Dash','Hold J / Shift'],['Kick','K near the ball'],['Gear / Ride','G / B'],['Train','T to find or board'],['Map / Pause','M / Esc'],['View hero','H or portrait']];
   lines.push([he?'צְלִילָה / עֲלִיָּה':'Dive / rise',touch?(he?'כַּפְתּוֹר הַחֵץ':'Arrow button'):'K'],['Eat apple',touch?'🍎':'P']);
+  lines.push([he?'טִפּוּס וִירִידָה':'Climb / drop',touch?(he?'לְטַפֵּס / לָרֶדֶת':'Climb / Drop'):'C']);
   lines.push(['Door / Bow',touch?'Tap Enter / Bow':'F / R']);
-  html='<h2>How to play</h2><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Choose the matching picture or solve the equation. Tap an answer or press 1–4. A chest gives 5 coins on land or 10 underwater. A wrong answer earns half. Your first land chest unlocks double jump. Win a fight for dash and 3 coins. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Monsters sometimes drop weapons. Bosses always do. Tap Equip or find them in Gear. The bar shows uses left. When a weapon breaks, you use a spare or the school sword. You can buy replacements in Gear. Target practice is free.</p><p class="explain">Hit a tree three times to knock it down. Its apple restores one heart. The tree grows back after 24 hours.</p><p class="explain">Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p><p class="explain">'+(he?'שְׂחוּ לַטַּבָּעוֹת הַזְּהֻבּוֹת בַּנָּהָר וְצִלְלוּ לַתֵּבוֹת. יֵשׁ אֲוִיר לִ־12 שְׁנִיּוֹת. עֲלוּ לִנְשֹׁם לִפְנֵי שֶׁיֵּרֵד לֵב!':'Swim to the gold rings and dive for bonus chests. Rise within 12 seconds or lose a heart. Tap the apple to use a saved one.')+'</p>'+primary('Got it',home?'resume':'pause')
+  html='<h2>How to play</h2><p>'+(he?'הִתְקָרְבוּ לְעֵץ, לְקִיר אוֹ לְהַר וְלַחֲצוּ עַל לְטַפֵּס. אֶפְשָׁר לִקְפֹּץ בְּאֶמְצַע הַטִּפּוּס!':'Stand near a tree, wall or mountain and tap Climb or press C. Jump to leap off, or climb all the way to the top!')+'</p><p>Find the 6 central chests, defeat 3 castle knights and score a goal to unlock the crown. Explore all 24 districts for the world title!</p>'+lines.map(([a,b])=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>').join('')+'<p class="explain">Choose the matching picture or solve the equation. Tap an answer or press 1–4. A chest gives 5 coins on land or 10 underwater. A wrong answer earns half. Your first land chest unlocks double jump. Win a fight for dash and 3 coins. Spend coins in Gear.</p><p class="explain">Look for gold rings by doors. Open Gear for the bow. Hit all 3 targets and climb to the gem in each building.</p><p class="explain">Monsters sometimes drop weapons. Bosses always do. Tap Equip or find them in Gear. The bar shows uses left. When a weapon breaks, you use a spare or the school sword. You can buy replacements in Gear. Target practice is free.</p><p class="explain">Hit a tree three times to knock it down. Its apple restores one heart. The tree grows back after 24 hours.</p><p class="explain">Each victory strengthens the weapon you used. Walk through the glowing gate, collect three stars on the stairs and fight together. The first win in each building gives 25 coins and three weapon ranks.</p><p class="explain">Two secrets await. Bounce under the block at Star Fair. Bring 3 treasures to the sword in Whisper Wood.</p><p class="explain">'+(he?'שְׂחוּ לַטַּבָּעוֹת הַזְּהֻבּוֹת בַּנָּהָר וְצִלְלוּ לַתֵּבוֹת. יֵשׁ אֲוִיר לִ־12 שְׁנִיּוֹת. עֲלוּ לִנְשֹׁם לִפְנֵי שֶׁיֵּרֵד לֵב!':'Swim to the gold rings and dive for bonus chests. Rise within 12 seconds or lose a heart. Tap the apple to use a saved one.')+'</p>'+primary('Got it',home?'resume':'pause')
  }else if(name==='map'){
   html=mapHTML();
  
@@ -8814,6 +9090,7 @@ addEventListener('keydown',e=>{
  if(e.repeat)return;key[e.code]=true;
  if(e.code==='KeyH')inspectHero();
  if(e.code==='KeyG')openGear();
+ if(e.code==='KeyC')startGrip();
  if(e.code==='KeyB')cycleRide();
  if(e.code==='KeyP')eatApple();
  if(e.code==='KeyT')useStation();
