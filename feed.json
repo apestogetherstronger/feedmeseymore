@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:25:51.484Z",
+  "updated": "2026-12-27T01:25:58.258Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Jesus Anime Full Movie: 3 Hours, Made With AI",
+      "source": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
+      "platform": "YouTube",
+      "duration": "3:10:57",
+      "type": "WATCH",
+      "channel": "Ember (@emberclips_ai)",
+      "published": "2026-12-26",
+      "hook": "Ember's full-length animated retelling of the life of Jesus runs just over three hours. The creator credits Claude Opus 5.6 and Higgsfield's Anime Studio/MCP for production. The opening Japanese transcript includes the Gospel of John prologue and the annunciations to Zechariah and Mary. Worth sampling the opening for long-form AI filmmaking; the description does not disclose costs or a detailed production workflow.",
+      "relevance": {
+        "score": 800,
+        "scale": 1000,
+        "reason": "A feature-length example of agent-assisted AI animation and continuity, relevant to creative tools; sample it rather than committing to the full runtime.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/BICN0PHu/531-jesus-anime-full-movie-3-hours-made-with-ai",
+      "added": "2026-12-27"
+    },
     {
       "title": "Judith Katz: Why willpower alone doesn't change your life",
       "source": "https://www.youtube.com/watch?v=BpPXNMOUCqo",
