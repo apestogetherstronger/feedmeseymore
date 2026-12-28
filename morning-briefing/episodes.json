@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-28",
+      "title": "Lebanon tensions, AI cryptography safeguards, and Kubernetes maintenance",
+      "description": "Lebanon and Israeli domestic security, global headlines, defensive markets, Gemini cryptanalysis safeguards and payment security, HBM4E, lunar soil and fire-resistant coatings, and upstream Kubernetes lifecycle planning.",
+      "seconds": 1525
+    },
+    {
       "date": "2026-12-27",
       "title": "Political violence, AI-assisted proofs, and the GitHub billing deadline",
       "description": "Maya and Alex cover Israel and world news, China's industrial divergence, AI shopping agents and banking security, formal mathematical verification, heart regeneration, quasars, and GitHub and Argo CD planning.",
@@ -36,12 +42,6 @@
       "title": "Eisenkot’s first Trump summit, exclusive frontier AI, and verified agent orchestration",
       "description": "Maya and Alex cover Israeli and international news, markets and frontier AI access, three science stories, and GitHub Agentic Workflows and AKS updates.",
       "seconds": 1036
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Ben Gurion’s security breach, AI oversight, and AKS isolation",
-      "description": "Maya and Alex cover Israel and world news, cautious markets and AI financing, OpenAI's agent oversight reports, the science of tiny sparks, and what AKS, Kyverno and Argo CD users should check.",
-      "seconds": 890
     }
   ]
 }
