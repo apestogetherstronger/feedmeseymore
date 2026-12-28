@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:25:58.258Z",
+  "updated": "2026-12-28T19:25:53.115830Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Why attack Cuba? — הדרך הקלה",
+      "source": "https://www.youtube.com/watch?v=j49_bVKaq8Q",
+      "platform": "YouTube",
+      "duration": "12:51",
+      "type": "WATCH",
+      "channel": "הדרך הקלה (The Easy Way)",
+      "published": "2026-12-28",
+      "hook": "A Hebrew geopolitical explainer on why U.S.–Cuba tensions have escalated. The creator traces Cold War history, Cuba's dependence on Soviet and Venezuelan support, oil trade and U.S.–China competition, and connects the episode to the Monroe Doctrine. Treat the proposed strategic motives as the creator’s interpretation, not established facts.",
+      "relevance": {
+        "score": 800,
+        "scale": 1000,
+        "reason": "A concise, timely explanation of Caribbean geopolitics and how energy markets intersect with great-power competition.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/RGHKUJHw/532-why-attack-cuba-%D7%94%D7%93%D7%A8%D7%9A-%D7%94%D7%A7%D7%9C%D7%94",
+      "added": "2026-12-28"
+    },
     {
       "title": "Jesus Anime Full Movie: 3 Hours, Made With AI",
       "source": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
