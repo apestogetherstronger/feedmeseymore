@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-29",
+      "title": "OpenTofu security, Cuba tensions, and Nvidia’s model strategy",
+      "description": "Maya and Alex lead with OpenTofu patches, GitHub evidence artifacts and local secret detection, then cover world news, markets, Nvidia, science and Israel.",
+      "seconds": 1407
+    },
+    {
       "date": "2026-12-28",
       "title": "Lebanon tensions, AI cryptography safeguards, and Kubernetes maintenance",
       "description": "Lebanon and Israeli domestic security, global headlines, defensive markets, Gemini cryptanalysis safeguards and payment security, HBM4E, lunar soil and fire-resistant coatings, and upstream Kubernetes lifecycle planning.",
@@ -36,12 +42,6 @@
       "title": "Trump and Eisenkot’s summit, cheaper AI, and an urgent policy-engine patch",
       "description": "Maya and Alex cover Israel and world news, market uncertainty, the Claude and Kimi releases, two scientific developments, and checks for OPA, cert-manager and Azure Monitor.",
       "seconds": 1362
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Eisenkot’s first Trump summit, exclusive frontier AI, and verified agent orchestration",
-      "description": "Maya and Alex cover Israeli and international news, markets and frontier AI access, three science stories, and GitHub Agentic Workflows and AKS updates.",
-      "seconds": 1036
     }
   ]
 }
