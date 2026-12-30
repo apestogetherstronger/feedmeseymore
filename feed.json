@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:25:53.115830Z",
+  "updated": "2026-12-30T13:27:36.832275Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,24 @@
     }
   ],
   "items": [
+    {
+      "title": "The productivity-experience paradox with Annie Vella",
+      "source": "https://www.youtube.com/watch?v=K8k1caKJefo",
+      "platform": "YouTube",
+      "duration": "54:29",
+      "type": "WATCH",
+      "channel": "DX · Engineering Enablement",
+      "published": "2026-12-28",
+      "hook": "DX host Brian Houck interviews engineering researcher Annie Vella about her survey-based finding that engineers felt more productive with AI while aspects of their developer experience, especially uninterrupted flow, deteriorated. They discuss shifting from authoring to supervising generated code, review queues, formal verification and redesigning the SDLC rather than bolting on AI. Her study used self-reported data from late 2024 and early 2025, not measured causal productivity gains. Start at 22:32 for review bottlenecks and 26:47 for verification.",
+      "relevance": {
+        "score": 950,
+        "scale": 1000,
+        "reason": "Directly connects developer experience measurement, AI supervision, review bottlenecks and verification-driven engineering.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/O2Zevlwm/533-the-productivity-experience-paradox-with-annie-vella",
+      "added": "2026-12-30"
+    },
     {
       "title": "Why attack Cuba? — הדרך הקלה",
       "source": "https://www.youtube.com/watch?v=j49_bVKaq8Q",
