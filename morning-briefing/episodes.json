@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2026-12-31",
+      "title": "GitHub limits, delivery agents, and the year-end outlook",
+      "description": "Maya and Alex cover GitHub limits, Azure DevOps delivery agents, world news, the year-end economy, Gemini code theft, new research and Israel.",
+      "seconds": 1436
+    },
+    {
       "date": "2026-12-29",
       "title": "OpenTofu security, Cuba tensions, and Nvidia’s model strategy",
       "description": "Maya and Alex lead with OpenTofu patches, GitHub evidence artifacts and local secret detection, then cover world news, markets, Nvidia, science and Israel.",
@@ -30,18 +36,6 @@
       "title": "Holiday diplomacy, AI oversight and platform engineering",
       "description": "Maya and Alex cover Israeli and global news, Christmas diplomacy, trade and chip restrictions, the METR assessment, open banking, two science stories and OpenTelemetry, External Secrets, OpenTofu and Claude Code updates.",
       "seconds": 1311
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Holiday truces, AI cyber risk, and event-driven dependency updates",
-      "description": "Maya and Alex cover Israel and global news, market trends and central-bank blockchain plans, AI investment and cybersecurity, three research stories, and Argo CD, Kyverno and Dependabot updates.",
-      "seconds": 1310
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Trump and Eisenkot’s summit, cheaper AI, and an urgent policy-engine patch",
-      "description": "Maya and Alex cover Israel and world news, market uncertainty, the Claude and Kimi releases, two scientific developments, and checks for OPA, cert-manager and Azure Monitor.",
-      "seconds": 1362
     }
   ]
 }
