@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:27:36.832275Z",
+  "updated": "2027-01-01T19:27:49.064Z",
   "unresolved": [
     {
       "label": "Replacing Silicon with Living Brain Cells",
@@ -7,6 +7,24 @@
     }
   ],
   "items": [
+    {
+      "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "source": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "platform": "YouTube",
+      "duration": "2:39:41",
+      "type": "WATCH",
+      "channel": "Lex Fridman",
+      "published": "2027-01-01",
+      "hook": "Cryptographer Bruce Schneier discusses how AI changes the speed and scale of the security arms race. He argues that faster vulnerability discovery challenges post-release patching and favors finding defects before deployment; he and Lex explore self-healing systems as a possible future rather than an established solution. Later chapters cover cryptography, privacy, infrastructure outages, and AI risk. Start at 0:48 for AI and cybersecurity, 16:07 for cryptography, or 1:21:01 for system outages.",
+      "relevance": {
+        "score": 900,
+        "scale": 1000,
+        "reason": "Connects AI-assisted defensive security with secure software delivery, vulnerability management and resilient infrastructure.",
+        "estimated": true
+      },
+      "trello": "https://trello.com/c/MurLHr2m/534-ai-breaking-cryptography-encryption-security-hacking-spying-privacy-lex-fridman-podcast-508",
+      "added": "2027-01-01"
+    },
     {
       "title": "The productivity-experience paradox with Annie Vella",
       "source": "https://www.youtube.com/watch?v=K8k1caKJefo",
