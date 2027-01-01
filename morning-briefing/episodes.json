@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2027-01-01",
+      "title": "Copilot governance, infrastructure costs, and New Year diplomacy",
+      "description": "Maya and Alex cover Copilot model governance, Kyverno compatibility, world diplomacy, defensive markets, copper and EV policy, AI infrastructure and science, and Israeli news.",
+      "seconds": 1429
+    },
+    {
       "date": "2026-12-31",
       "title": "GitHub limits, delivery agents, and the year-end outlook",
       "description": "Maya and Alex cover GitHub limits, Azure DevOps delivery agents, world news, the year-end economy, Gemini code theft, new research and Israel.",
@@ -30,12 +36,6 @@
       "title": "Political violence, Japan’s record budget, and cross-platform coding agents",
       "description": "Maya and Alex cover Israel and world news, Japan’s fiscal plans, stablecoin banking and Kazakhstan’s proposed AI hub, three research stories, and Git and Azure DevOps updates.",
       "seconds": 1255
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Holiday diplomacy, AI oversight and platform engineering",
-      "description": "Maya and Alex cover Israeli and global news, Christmas diplomacy, trade and chip restrictions, the METR assessment, open banking, two science stories and OpenTelemetry, External Secrets, OpenTofu and Claude Code updates.",
-      "seconds": 1311
     }
   ]
 }
