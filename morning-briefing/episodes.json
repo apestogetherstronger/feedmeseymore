@@ -2,6 +2,12 @@
   "version": 1,
   "episodes": [
     {
+      "date": "2027-01-02",
+      "title": "Agent sandboxes, energy risk, and renewed Iran conflict",
+      "description": "Maya and Alex cover AKS lifecycle and isolated agent runtimes, world news, energy and borrowing risks, AI regulation and River's model, science, and renewed regional conflict.",
+      "seconds": 1357
+    },
+    {
       "date": "2027-01-01",
       "title": "Copilot governance, infrastructure costs, and New Year diplomacy",
       "description": "Maya and Alex cover Copilot model governance, Kyverno compatibility, world diplomacy, defensive markets, copper and EV policy, AI infrastructure and science, and Israeli news.",
@@ -30,12 +36,6 @@
       "title": "Political violence, AI-assisted proofs, and the GitHub billing deadline",
       "description": "Maya and Alex cover Israel and world news, China's industrial divergence, AI shopping agents and banking security, formal mathematical verification, heart regeneration, quasars, and GitHub and Argo CD planning.",
       "seconds": 1524
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Political violence, Japan’s record budget, and cross-platform coding agents",
-      "description": "Maya and Alex cover Israel and world news, Japan’s fiscal plans, stablecoin banking and Kazakhstan’s proposed AI hub, three research stories, and Git and Azure DevOps updates.",
-      "seconds": 1255
     }
   ]
 }
